@@ -174,8 +174,9 @@
   <h2>Drive from Avenue Far into Diouri</h2>
   <p>
     <a href="../../?view=11">Start here</a> and hold W. The car follows the route of a camera that
-    travelled these streets on 27 May 2018. Use S to reverse, Space to brake, and A or D to take over
-    steering. Press [ or ] to visit neighbouring camera positions. H hides the controls.
+    travelled these streets on 27 May 2018. The car slows automatically through tight turns. Use S to
+    reverse, Space to brake, and A or D to take over steering. Press [ or ] to visit neighbouring camera
+    positions. H hides the controls.
   </p>
   <p>
     The game uses 114 street photos and seven landmark photos. The
@@ -189,6 +190,12 @@
     A second <a href="drive-metrics.json">driving test</a> held W through three routes covering 771
     metres. We timed the simulation clock to each photo and compared the images at their original sizes.
     All 114 matched. A normal screen refresh may fall between captures.
+  </p>
+  <p>
+    To check gaps, we also <a href="omitted.json">hid one photo at a time</a> in 91 trials. The game used
+    neighbouring photos at the missing camera angle. The mean absolute colour error was 15.55 on a 0–255
+    scale per channel. All 91 reconstructions differed from the originals. The geometry was calibrated
+    using the full set, so this test only measures the effect of a missing texture.
   </p>
   <div class="grid shorts">
     <div>
