@@ -1,0 +1,470 @@
+[
+  {
+    "name": "k178",
+    "metres": 0,
+    "speed": 0,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k179",
+    "metres": 8.510552220050624,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k180",
+    "metres": 17.22915123961881,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k181",
+    "metres": 25.7517913955879,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k182",
+    "metres": 34.19538515323155,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k183",
+    "metres": 42.669402492080756,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k184",
+    "metres": 51.25664775756183,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k185",
+    "metres": 60.28366222004581,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k186",
+    "metres": 69.65123735782012,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k187",
+    "metres": 78.6169234328775,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k188",
+    "metres": 87.87159817198118,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k189",
+    "metres": 96.28765262264099,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k190",
+    "metres": 103.67673202496603,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k191",
+    "metres": 109.28911215013234,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k192",
+    "metres": 112.91937002115776,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k193",
+    "metres": 116.05788161777568,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k194",
+    "metres": 119.58568320456061,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k195",
+    "metres": 124.2790878043181,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k196",
+    "metres": 124.94803202069123,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k197",
+    "metres": 126.34239294437882,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k198",
+    "metres": 130.54051860636778,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k199",
+    "metres": 135.5754517038569,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k200",
+    "metres": 136.6630026023741,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k201",
+    "metres": 142.94684564246222,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k202",
+    "metres": 147.82606380648195,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k203",
+    "metres": 152.82112815280672,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k204",
+    "metres": 158.28297819793357,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k205",
+    "metres": 165.18097991458913,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k206",
+    "metres": 172.17764483655554,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k207",
+    "metres": 179.61873472897256,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k208",
+    "metres": 186.4902506145783,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k209",
+    "metres": 193.03047943063564,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k210",
+    "metres": 199.6674364133103,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k211",
+    "metres": 205.98244586087893,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k212",
+    "metres": 212.77381622851848,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k213",
+    "metres": 219.26044132501747,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k214",
+    "metres": 227.21815091464057,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k215",
+    "metres": 234.50161050283668,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k216",
+    "metres": 242.51637346895592,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k217",
+    "metres": 250.46939726641423,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k218",
+    "metres": 258.55567520090784,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k219",
+    "metres": 266.27214089857387,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k220",
+    "metres": 273.83051973115346,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k221",
+    "metres": 281.04586574957716,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k222",
+    "metres": 285.28926539593823,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k223",
+    "metres": 288.2379551601751,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k224",
+    "metres": 293.0046898758468,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k225",
+    "metres": 297.5481390621156,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k226",
+    "metres": 302.8071015571344,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k227",
+    "metres": 308.90807093786805,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k228",
+    "metres": 315.4379593092384,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k230",
+    "metres": 330.1940826824239,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  }
+]
