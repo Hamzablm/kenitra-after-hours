@@ -1,0 +1,592 @@
+[
+  {
+    "view": 1,
+    "name": "120699397",
+    "width": 4288,
+    "height": 2848,
+    "pixels": 12212224,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 2,
+    "name": "mi",
+    "width": 1024,
+    "height": 576,
+    "pixels": 589824,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 3,
+    "name": "153918838",
+    "width": 3024,
+    "height": 4032,
+    "pixels": 12192768,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 4,
+    "name": "172113564",
+    "width": 4000,
+    "height": 3000,
+    "pixels": 12000000,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 6,
+    "name": "53530063",
+    "width": 1280,
+    "height": 960,
+    "pixels": 1228800,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 7,
+    "name": "172112732",
+    "width": 4000,
+    "height": 3000,
+    "pixels": 12000000,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 9,
+    "name": "k197",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 10,
+    "name": "k208",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 11,
+    "name": "k178",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 12,
+    "name": "k194",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 13,
+    "name": "120856001",
+    "width": 2999,
+    "height": 2121,
+    "pixels": 6360879,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k179",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k180",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k181",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k182",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k183",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k184",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k185",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k186",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k187",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k188",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k189",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k190",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k191",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k192",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k193",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k195",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k196",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k198",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k199",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k200",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k201",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k202",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k203",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k204",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k205",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k206",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k207",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k209",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k210",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k211",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k212",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k213",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k214",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k215",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k216",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k217",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k218",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k219",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k220",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k221",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k222",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k223",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k224",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k225",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k226",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k227",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k228",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "view": 0,
+    "name": "k230",
+    "width": 1280,
+    "height": 720,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  }
+]
