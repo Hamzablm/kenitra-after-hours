@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kénitra After Hours · Station review</title>
+  <link rel="icon" href="data:," />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 28px 4vw 50px;
+      max-width: 1260px;
+      background: #121b25;
+      color: #faf4e9;
+      font: 16px/1.53 system-ui;
+    }
+    nav,
+    .bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    a {
+      color: #ffc479;
+      text-underline-offset: 4px;
+    }
+    nav > a {
+      background: #ffbb70;
+      color: #172131;
+      padding: 9px 16px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    h1,
+    h2,
+    h3 {
+      line-height: 1.1;
+      margin: 0.6em 0;
+      letter-spacing: -0.03em;
+    }
+    h1 {
+      font-size: clamp(34px, 5vw, 68px);
+    }
+    h2 {
+      font-size: 28px;
+      margin-top: 1.4em;
+    }
+    small,
+    nav b {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      color: #ffbd75;
+      text-transform: uppercase;
+    }
+    p {
+      color: #c3cfd8;
+      max-width: 74ch;
+    }
+    footer {
+      margin-top: 42px;
+      font-size: 14px;
+    }
+    article {
+      border-top: 1px solid #36434f;
+      padding: 22px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+    img,
+    video,
+    svg {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+    }
+    img {
+      background: #0b141f;
+    }
+    .ref {
+      max-height: 225px;
+      object-fit: contain;
+      margin: 0.7em 0;
+    }
+    .info {
+      padding: 18px;
+      border: 1px solid #42505d;
+      border-radius: 9px;
+    }
+    svg {
+      background: #1e2936;
+    }
+    polygon {
+      stroke: #121b25;
+      stroke-width: 1;
+      cursor: pointer;
+    }
+    polygon:hover,
+    polygon.active {
+      fill: #fff;
+      stroke: #ff953f;
+      stroke-width: 3;
+    }
+    select {
+      max-width: 100%;
+      width: 100%;
+      padding: 9px;
+      background: #111b26;
+      color: #fff;
+      font: inherit;
+      border: 1px solid #66788a;
+      border-radius: 5px;
+    }
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+    #wipe {
+      --cut: 44%;
+      position: relative;
+      max-width: 960px;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    #wipe .before {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 calc(100% - var(--cut)) 0 0);
+    }
+    #wipe::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--cut);
+      border-left: 2px solid #ffc479;
+      pointer-events: none;
+    }
+    #wipe input {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      height: 100%;
+      width: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+    }
+    #wipe:focus-within {
+      outline: 3px solid #ffc479;
+    }
+    #wipe small {
+      position: absolute;
+      bottom: 16px;
+      padding: 5px 10px;
+      background: #121b25dd;
+      border-radius: 4px;
+    }
+    #wipe .knob {
+      position: absolute;
+      left: var(--cut);
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 36px;
+      line-height: 36px;
+      background: #ffc479;
+      color: #121b25;
+      text-align: center;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .comparison {
+      margin: 0;
+      min-width: 0;
+    }
+    .comparison img {
+      aspect-ratio: 17/10;
+      object-fit: contain;
+      background: #000;
+    }
+    .comparison figcaption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 8px;
+      color: #c3cfd8;
+    }
+    .comparison button {
+      font: 600 14px system-ui;
+      color: #ffca7c;
+      border: 1px solid #ffca7c88;
+      background: #161c28;
+      border-radius: 6px;
+      cursor: pointer;
+      padding: 7px 12px;
+    }
+    .comparison button:hover {
+      background: #323844;
+    }
+    .shorts {
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      align-items: start;
+    }
+  </style>
+  <nav><b>Kénitra After Hours　/　0.3.3</b><a href="../../">Play on desktop ↗</a></nav>
+  <h1>Do you recognise the station?</h1>
+  <p>
+    Try the drive before looking at the references. Where did you think you were? What was the first
+    detail that felt wrong? Share a view number or a building link with your feedback.
+  </p>
+  <div class="bar">
+    <a href="#views">Compare 15 views ↓</a><a href="#buildings">Find a building ↓</a
+    ><a href="street-0.3.3.mp4">Watch Diouri ↗</a>
+    <a href="#south">Drive towards the station ↓</a>
+    <a href="#turn">Compare the turn ↓</a>
+    <a href="lap-0.3.3.mp4">Watch the full loop ↗</a>
+  </div>
+  <h2 id="south">Looking south on Rue Mohamed Diouri</h2>
+  <div class="grid">
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="south/initial.jpg"
+      src="south/approach.mp4"
+    ></video>
+    <div>
+      <small>View 5 · 3D reconstruction</small>
+      <p>
+        <a href="../../?view=5">Drive to the square</a> with W. You can steer freely here. Compare the
+        grey corner building, cream balconies, billboard and curved street lamps with
+        <a href="https://www.youtube.com/watch?v=r5p22ROYqHg&amp;t=149s" target="_blank" rel="noopener"
+          >Kenitra City’s street video at 2:29 ↗</a
+        >.
+      </p>
+      <p>
+        The camera starts farther back than in <a href="../0.3.2/view5.jpg">the earlier build</a>. The
+        footage shows construction work. The model combines details from that period with later station
+        references. The distances, colours and camera angle are estimates.
+      </p>
+    </div>
+  </div>
+  <h2>Drive from Avenue Far into Diouri</h2>
+  <video controls playsinline preload="none" poster="view11.jpg" src="street-0.3.3.mp4"></video>
+  <p>
+    <a href="../../?view=11">Start here</a> and hold W. The car follows the route of a camera that
+    travelled these streets on 27 May 2018. The car slows automatically through tight turns. Use S to
+    reverse, Space to brake, and A or D to take over steering. Press [ or ] to visit neighbouring camera
+    positions. H hides the controls.
+  </p>
+  <h2 id="turn">The Diouri turn, between photos</h2>
+  <p>
+    Drag the divider or use the arrow keys. Both sides show gameplay at the same point between two
+    photographs. Check the sky on the left as the car turns, then switch to the roof, the palm and the
+    tree on the right as it straightens.
+  </p>
+  <select id="moment" style="max-width: 480px; margin-bottom: 12px" aria-label="Moment in the drive">
+    <option value="sky.jpg">Entering the turn · 13.15 s into the replay</option>
+    <option value="diouri.jpg">Leaving the turn · 1.4 s from view 9</option>
+  </select>
+  <div id="wipe">
+    <img src="sky.jpg" alt="Diouri corner in version 0.3.2" />
+    <img class="before" src="baseline/sky.jpg" alt="Same corner in version 0.3.1" />
+    <small style="left: 12px">0.3.1</small><small style="right: 12px">0.3.2</small>
+    <span class="knob" aria-hidden="true">↔</span>
+    <input
+      type="range"
+      min="0"
+      max="100"
+      value="44"
+      aria-label="Percentage of the earlier version visible"
+    />
+  </div>
+  <p>
+    We rendered each neighbouring photo separately from the midpoint of each road segment. In the areas
+    both covered, the mean absolute difference per colour channel fell from
+    <a href="baseline/overlap.json">12.85</a> to <a href="overlap.json">9.50</a> out of 255. The two
+    views agreed more closely at 108 of 111 midpoints. Three on Al Afghani got slightly worse. The shared
+    area changes with geometry. Agreement alone cannot establish what the street looked like.
+  </p>
+  <h3>How closely does the game match the photos?</h3>
+  <p>
+    The game uses 114 street photos and seven landmark photos. The
+    <a href="metrics.json">native-resolution Chrome test</a> compared 196,741,423 pixels from the 121
+    camera positions with independent decodes of those same photos. All RGB values matched. This checks
+    how the renderer reproduces its inputs. It cannot verify depths or what lies behind an object. In
+    motion, poles, passing vehicles and building edges can stretch or appear twice. These replays use a
+    controlled clock and video compression.
+  </p>
+  <p>
+    A second <a href="drive-metrics.json">driving test</a> held W through three routes covering 771
+    metres. We timed the simulation clock to each photo and compared the images at their original sizes.
+    All 114 matched. A normal screen refresh may fall between captures.
+  </p>
+  <p>
+    To check gaps, we also <a href="omitted.json">hid one photo at a time</a> in 91 trials. The game used
+    neighbouring photos at the missing camera angle. The mean absolute colour error was 14.32 on a 0–255
+    scale per channel. All 91 reconstructions differed from the originals. The geometry was calibrated
+    using the full set, so this test only measures the effect of a missing texture.
+  </p>
+  <div class="grid shorts">
+    <div>
+      <video controls playsinline preload="none" poster="view14.jpg" src="qadissia-0.3.3.mp4"></video>
+      <h3><a href="../../?view=14">Al Qadissia westbound ↗</a></h3>
+      <p>
+        202 m · 24 photos. From the roundabout, look left for the construction site. The photo dates to
+        May 2018.
+      </p>
+    </div>
+    <div>
+      <video controls playsinline preload="none" poster="view15.jpg" src="afghani-0.3.3.mp4"></video>
+      <h3><a href="../../?view=15">Rue Jamal Eddine Al Afghani ↗</a></h3>
+      <p>
+        240 m · 37 photos. Follow the street past the walls and apartment blocks north of the station.
+        Look for changes around Rue Ibn Benna.
+      </p>
+    </div>
+  </div>
+  <details>
+    <summary>Watch the complete driving loop</summary>
+    <video controls playsinline preload="none" poster="view0.jpg" src="lap-0.3.3.mp4"></video>
+    <p>
+      One continuous run with a controlled clock. From Avenue Al Qadissia, turn left into Rue Mohamed
+      Diouri, right onto the eastbound connector, right down Rue Al Maamora and right onto Avenue Far. In
+      the game, press M to follow the orange line.
+    </p>
+  </details>
+  <h2>The three photographed drives</h2>
+  <p>
+    These are the streets as photographed in May 2018. What has changed since then? Compare the peach
+    balconies and café on the first corner, then the storefronts on Avenue Far. Each comparison includes
+    a link to open its camera in the game. The large image is a browser screenshot. The smaller image is
+    the original photograph. Use the comparison button to switch the larger panel between the two.
+    Compression and screen size affect both previews.
+  </p>
+  <div id="street"></div>
+  <h2 id="buildings">The first 300 metres</h2>
+  <p>
+    Select a footprint to see what the model uses. The map follows the game’s orientation with the
+    station below the avenue. Pale blue marks 88 OpenStreetMap outlines. Amber marks 42 additional
+    Microsoft detections. Green marks 13 additional building shapes estimated from street photos. Their
+    widths, depths and positions are approximate. Unmapped land may contain buildings, especially on the
+    eastern return.
+  </p>
+  <div class="grid">
+    <svg viewBox="-320 -320 640 640" aria-label="Selectable station district map" id="district"></svg>
+    <div class="info">
+      <small>Building record</small>
+      <p><select aria-label="Choose a building" id="pick"></select></p>
+      <h3 id="name"></h3>
+      <div aria-live="polite" id="record"></div>
+      <a id="link">Link to this building</a>
+    </div>
+  </div>
+  <p>
+    The only mapped floor count in the circle belongs to the Annexe de la Commune. Model heights refer to
+    the main roof. The station screen uses the
+    <a href="https://cdn.archilovers.com/projects/025ba3f9-a8ad-484b-a44f-4c741d39c660.pdf"
+      >architect’s dimensions</a
+    >
+    of 200 × 12 m. The mapped front edge measures about 177 m. Road widths, planting, shopfronts and
+    building details need local checks.
+  </p>
+  <h2 id="views">Through the player’s eyes</h2>
+  <p>
+    Press R in the game and tap V the indicated number of times. Drag to look around. The panorama links
+    open nearby angles on Google Maps. No Google imagery or geometry is included in the game. The
+    photographs show the landmarks at different times and angles. Views 5 and 8 use the model alone. Both
+    have links to nearby panoramas.
+  </p>
+  <div id="list"></div>
+  <footer>
+    <p>
+      Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
+      <a href="../../map/0.3.2/district.json">Adapted data</a> under
+      <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Supplementary outlines from
+      <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft</a> under
+      <a href="../../map/0.3.2/CDLA-Permissive-2.0.txt">CDLA Permissive 2.0</a>.
+    </p>
+    <p>
+      The station glass uses a cropped, rectified detail of
+      <a href="https://commons.wikimedia.org/wiki/File:Gare_ONCF_TGV_Kenitra.jpg"
+        >Gare ONCF TGV Kenitra by Bertrand SOUBEYRAND</a
+      >, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The old station uses
+      the clock, grille and sign from
+      <a href="https://commons.wikimedia.org/?curid=172113564">RACHID BAYA</a> (CC BY-SA 4.0). The tower
+      uses a detail from <a href="https://commons.wikimedia.org/?curid=53530063">Ashraf Ring</a> (<a
+        href="https://creativecommons.org/licenses/by/3.0/"
+        >CC BY 3.0</a
+      >). The other landmark photos link to Wikimedia Commons.
+    </p>
+    <p>
+      Street photographs and perspective-corrected façade textures from
+      <a href="https://kartaview.org/details/1224381/197"
+        >KartaView contributor 13565, sequence 1224381</a
+      >, 27 May 2018. The images and textures retain
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The drives use frames
+      178–230 from the sequence above, frames 0–23 from
+      <a href="https://kartaview.org/details/1224367/5">1224367</a> and frames 345–386 from
+      <a href="https://kartaview.org/details/1224361/353">1224361</a>, except 360, 373, 375, 381 and 383.
+      Selected details &nbsp;<a href="k178.jpg">178</a> · <a href="k181.jpg">181</a> ·
+      <a href="k185.jpg">185</a> · <a href="k194.jpg">194</a> · <a href="k197.jpg">197</a> ·
+      <a href="k198.jpg">198</a> · <a href="k204.jpg">204</a> · <a href="k208.jpg">208</a> ·
+      <a href="k218.jpg">218</a> · <a href="k222.jpg">222</a> ·
+      <a href="k225.jpg">225</a>
+    </p>
+  </footer>
+  <script type="module">
+    const wipe = document.querySelector('#wipe')
+    wipe
+      .querySelector('input')
+      .addEventListener('input', (e) => wipe.style.setProperty('--cut', e.target.value + '%'))
+
+    document.querySelector('#moment').addEventListener('change', (event) => {
+      const file = event.target.value
+      wipe.querySelector('img').src = file
+      wipe.querySelector('.before').src = 'baseline/' + file
+    })
+    const entries = [
+      [
+        'Station entrance',
+        'Compare the arch sequence, glass doors and bilingual lettering. The opening sizes are estimates.',
+        'https://commons.wikimedia.org/wiki/File:Gare_ONCF_TGV_Kenitra.jpg',
+        'View the exterior photograph',
+        120699397,
+        'Bertrand SOUBEYRAND',
+      ],
+      [
+        'Rue Ibn Tammam',
+        'Facing away from the station. Look at the walls, trees, corner buildings and the gap between them. Compare the height of the walls on either side.',
+        'https://www.google.com/maps/@34.2529484,-6.5820701,3a,90y,335h,90t/data=!3m5!1e1!3m3!1sCIABIhCxa3EUU92yJfGSK8dkQWPR!2e10!3e11',
+        'Look up the street',
+        'mi',
+        'Mapillary · 305029074672702',
+      ],
+      [
+        'Train monument',
+        'Compare the profile of the train and its support with the sculpture on the roundabout.',
+        null,
+        null,
+        153918838,
+        'Slomaslo',
+      ],
+      [
+        'Kénitra-Ville',
+        'The upper grille, clock and lettering use the photograph below. The arcade dimensions are estimates.',
+        null,
+        null,
+        172113564,
+        'RACHID BAYA',
+      ],
+      [
+        'Rue Mohamed Diouri',
+        'Reconstructed from the Kenitra City drive and the opposite-facing photo sequence. Compare the corner, billboard and lamps. The camera position is estimated.',
+        'https://www.google.com/maps/@34.2536482,-6.5811762,3a,90y,155h,90t/data=!3m5!1e1!3m3!1sCIABIhCje9xA4JkkvdCYN4gFphx0!2e10!3e11',
+        'Check the junction in Maps',
+      ],
+      [
+        'Mosquée Lalla Khadija',
+        'Can you see the minaret from the right point on Rue Ibn Benna? The tower height and the buildings in front of it are estimates.',
+        null,
+        null,
+        53530063,
+        'Ashraf Ring',
+      ],
+      [
+        'Place de la Gare',
+        'The reverse of view 2. Compare the distance across the forecourt, paving and lighting.',
+        'https://www.google.com/maps/@34.2529484,-6.5820701,3a,90y,155h,90t/data=!3m5!1e1!3m3!1sCIABIhCxa3EUU92yJfGSK8dkQWPR!2e10!3e11',
+        'Look across the square',
+        172112732,
+        'RACHID BAYA',
+      ],
+      [
+        'Avenue Al Qadissia',
+        'From the roundabout towards Diouri. Check the sequence of buildings on the left as you approach the junction.',
+        'https://www.google.com/maps/@34.252587,-6.5832043,3a,90y,65h,90t/data=!3m5!1e1!3m3!1sCIABIhD6ztU_GjUn2EUde_Z2N4j9!2e10!3e11',
+        'Look along the avenue',
+      ],
+      [
+        'The turn onto Diouri',
+        'Check the curved balconies, the white corner building and the billboard as you approach the junction.',
+        null,
+        null,
+        'k197',
+        'KartaView · May 2018',
+      ],
+      [
+        'Diouri towards the centre',
+        'Look for the projecting windows and awnings. The shop signs and café canopies may have changed since this drive.',
+        null,
+        null,
+        'k208',
+        'KartaView · May 2018',
+      ],
+      [
+        'Avenue Far towards the station',
+        'The 2018 image shows a row of apartments missing from the map. We estimated the block depths and applied sections of the real façades.',
+        null,
+        null,
+        'k178',
+        'KartaView · May 2018',
+      ],
+      [
+        'Facing Al Qadissia',
+        'The red end wall, balcony returns and fenced property come from the older street view. The station was under construction.',
+        null,
+        null,
+        'k194',
+        'KartaView · May 2018',
+      ],
+      [
+        'Station forecourt in daylight',
+        'In this view the car is out of the way. Compare the paving, flag and full width of the entrance.',
+        null,
+        null,
+        120856001,
+        'M.Amgas',
+      ],
+      [
+        'Avenue Al Qadissia · Westbound',
+        'The camera faces west here. View 8 faces east and still uses the model alone.',
+        null,
+        null,
+        'k0',
+        'KartaView · May 2018',
+      ],
+      [
+        'Rue Jamal Eddine Al Afghani',
+        'Look for the white frontages, set-back walls and the line of trees. Some photos are farther apart on this street.',
+        null,
+        null,
+        'k345',
+        'KartaView · May 2018',
+      ],
+    ]
+    const $ = (id) => document.getElementById(id)
+    entries.forEach(([title, note, url, text, photo, author], i) => {
+      const article = document.createElement('article')
+      const cc = photo === 53530063 ? 'by/3.0' : 'by-sa/4.0'
+      const source =
+        photo === 'mi'
+          ? 'https://www.mapillary.com/app/?pKey=305029074672702&focus=photo'
+          : typeof photo === 'string'
+            ? 'https://kartaview.org/details/' +
+              (i === 13 ? 1224367 : i === 14 ? 1224361 : 1224381) +
+              '/' +
+              photo.slice(1)
+            : 'https://commons.wikimedia.org/?curid=' + photo
+      article.id = 'view' + (i + 1)
+      article.className = 'grid'
+      article.innerHTML =
+        '<a href="' +
+        article.id +
+        '.jpg"><img loading="lazy" alt="Game view of ' +
+        title +
+        '" src="' +
+        article.id +
+        '.jpg"></a><div><small>V × ' +
+        (i + 1) +
+        '</small><h3>' +
+        title +
+        '</h3><p>' +
+        note +
+        '</p>' +
+        (photo
+          ? '<a href="' +
+            source +
+            '"><img class="ref" loading="lazy" alt="Real location" src="../../survey/0.3.2/' +
+            photo +
+            '.jpg">' +
+            author +
+            '</a> · <a href="https://creativecommons.org/licenses/' +
+            cc +
+            '/">CC ' +
+            cc.toUpperCase() +
+            '</a><br>'
+          : '') +
+        (url ? '<a href="' + url + '">' + text + ' ↗</a>' : '') +
+        '</div>'
+      if (photo) {
+        const panel = document.createElement('figure')
+        panel.className = 'comparison'
+        const link = article.firstElementChild
+        const large = link.firstElementChild
+        const capture = large.src
+        const ref = article.querySelector('.ref').src
+        const row = document.createElement('figcaption')
+        const label = document.createElement('span')
+        const change = document.createElement('button')
+        let showReal = false
+        function refresh() {
+          label.textContent = showReal ? 'Original photograph' : 'Game screenshot'
+          change.textContent = showReal ? 'Show game' : 'Show original'
+          large.src = link.href = showReal ? ref : capture
+          large.alt = label.textContent + ' · ' + title
+        }
+        change.onclick = () => {
+          showReal = !showReal
+          refresh()
+        }
+        refresh()
+        row.append(label, change)
+        article.prepend(panel)
+        panel.append(link, row)
+        const original = document.createElement('a')
+        original.href = '../../survey/0.3.2/' + photo + '.jpg'
+        original.textContent = 'Original photograph ↗'
+        article.lastElementChild.append(document.createElement('br'), original)
+      }
+      if (i === 4) {
+        const video = document.createElement('a')
+        video.href = '#south'
+        video.textContent = 'Compare the replay with the street video'
+        article.lastElementChild.append(document.createElement('br'), video)
+      }
+      const play = document.createElement('a')
+      play.href = '../../?view=' + (i + 1)
+      play.textContent = 'Open this camera in the game ↗'
+      article.lastElementChild.append(document.createElement('br'), play)
+      $(i >= 8 && i !== 12 ? 'street' : 'list').append(article)
+    })
+    const svg = $('district')
+    const data = await fetch('../../map/0.3.2/district.json').then((r) => r.json())
+    function add(tag, attrs) {
+      const item = document.createElementNS(svg.namespaceURI, tag)
+      for (const [k, v] of Object.entries(attrs)) item.setAttribute(k, v)
+      svg.append(item)
+      return item
+    }
+    for (const s of data.streets)
+      add('polyline', {
+        points: s.points.join(' '),
+        fill: 'none',
+        stroke: '#607183',
+        'stroke-width': s.width,
+        'stroke-linecap': 'round',
+      })
+    add('circle', { r: 300, fill: 'none', stroke: '#fff8', 'stroke-dasharray': '5 5' })
+    const records = data.buildings.filter((b) => b.inStudy)
+    for (const b of records) {
+      const display = (b.name || b.kind) + ' · ' + b.id
+      const item = add('polygon', {
+        points: b.points.join(' '),
+        id: 'plot-' + b.id,
+        fill: b.id.startsWith('photo:') ? '#61ce97' : b.id.startsWith('osm:') ? '#a1c9df' : '#f1ae60',
+      })
+      item.onclick = () => select(b.id)
+      $('pick').add(new Option(display, b.id))
+    }
+    function select(id) {
+      const b = records.find((b) => b.id === id) || records.find((b) => b.id === 'osm:526768142')
+      svg.querySelector('.active')?.classList.remove('active')
+      $('plot-' + b.id).classList.add('active')
+      $('name').textContent = b.name || b.id
+      $('pick').value = b.id
+      const source = b.id.startsWith('photo:')
+        ? 'Estimated outline'
+        : b.id.startsWith('osm:')
+          ? 'OpenStreetMap way'
+          : 'Microsoft detection'
+      $('record').replaceChildren()
+      for (const text of [
+        source + ' ' + b.id.split(':')[1],
+        b.modelLevels + ' modelled floors · ' + b.modelHeight + ' m · ' + b.heightSource,
+        'Façade · ' + b.facade,
+        b.shell ? 'Model trimmed for estimated road clearance.' : '',
+      ]) {
+        if (text) {
+          const p = document.createElement('p')
+          p.textContent = text
+          $('record').append(p)
+        }
+      }
+      $('link').href = '#' + b.id
+      if (b.frame) {
+        const a = document.createElement('a')
+        a.href = 'k' + b.frame + '.jpg'
+        a.textContent = 'Check street photograph ↗'
+        $('record').append(a, document.createElement('br'))
+      }
+      if (b.id.startsWith('osm:')) {
+        const a = document.createElement('a')
+        a.textContent = 'See mapped outline ↗'
+        a.href = 'https://www.openstreetmap.org/way/' + b.id.slice(4)
+        $('record').append(a, document.createElement('br'))
+      }
+    }
+    $('pick').onchange = () => select($('pick').value)
+    function locate() {
+      select(location.hash.slice(1))
+      if (/^#(osm|ms|photo):/.test(location.hash)) $('buildings').scrollIntoView()
+    }
+    locate()
+    if (/^#view[0-9]+$/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView()
+    addEventListener('hashchange', locate)
+  </script>
+</html>
