@@ -1,0 +1,1192 @@
+[
+  {
+    "name": "k178",
+    "route": 11,
+    "metres": 0,
+    "speed": 0,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k179",
+    "route": 11,
+    "metres": 8.639156286514915,
+    "speed": 28,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k180",
+    "route": 11,
+    "metres": 17.37323067327886,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k181",
+    "route": 11,
+    "metres": 25.930463920401188,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k182",
+    "route": 11,
+    "metres": 34.39299543770155,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k183",
+    "route": 11,
+    "metres": 42.8792951796843,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k184",
+    "route": 11,
+    "metres": 51.50939473287515,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k185",
+    "route": 11,
+    "metres": 60.55933764824106,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k186",
+    "route": 11,
+    "metres": 69.96077490578276,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k187",
+    "route": 11,
+    "metres": 79.00710479395538,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k188",
+    "route": 11,
+    "metres": 88.10178012671605,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k189",
+    "route": 11,
+    "metres": 96.61177247757455,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k190",
+    "route": 11,
+    "metres": 104.12144827318262,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k191",
+    "route": 11,
+    "metres": 109.79205062334715,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k192",
+    "route": 11,
+    "metres": 113.75628906050963,
+    "speed": 36,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k193",
+    "route": 11,
+    "metres": 117.29100955557651,
+    "speed": 31,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k194",
+    "route": 11,
+    "metres": 120.28983862339635,
+    "speed": 26,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k195",
+    "route": 11,
+    "metres": 123.40810358634295,
+    "speed": 19,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k196",
+    "route": 11,
+    "metres": 126.268654268174,
+    "speed": 8,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k197",
+    "route": 11,
+    "metres": 127.30341726936138,
+    "speed": 7,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k198",
+    "route": 11,
+    "metres": 129.642920688641,
+    "speed": 16,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k199",
+    "route": 11,
+    "metres": 134.4035043121239,
+    "speed": 27,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k200",
+    "route": 11,
+    "metres": 136.28617842619465,
+    "speed": 30,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k201",
+    "route": 11,
+    "metres": 141.85588748811745,
+    "speed": 38,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k202",
+    "route": 11,
+    "metres": 146.84891318625233,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k203",
+    "route": 11,
+    "metres": 152.21430486075056,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k204",
+    "route": 11,
+    "metres": 157.8373565885456,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k205",
+    "route": 11,
+    "metres": 164.79228313069206,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k206",
+    "route": 11,
+    "metres": 171.73286459627013,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k207",
+    "route": 11,
+    "metres": 179.01007301358166,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k208",
+    "route": 11,
+    "metres": 185.93296493174634,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k209",
+    "route": 11,
+    "metres": 192.57506468465272,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k210",
+    "route": 11,
+    "metres": 199.19238956748862,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k211",
+    "route": 11,
+    "metres": 205.45551715142952,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k212",
+    "route": 11,
+    "metres": 212.23833748546616,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k213",
+    "route": 11,
+    "metres": 219.06477425229,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k214",
+    "route": 11,
+    "metres": 226.33394855468129,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k215",
+    "route": 11,
+    "metres": 233.9692114710863,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k216",
+    "route": 11,
+    "metres": 241.9607659891391,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k217",
+    "route": 11,
+    "metres": 249.95963247290712,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k218",
+    "route": 11,
+    "metres": 258.07238632230855,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k219",
+    "route": 11,
+    "metres": 265.7831040644616,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k220",
+    "route": 11,
+    "metres": 273.3262075360441,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k221",
+    "route": 11,
+    "metres": 280.55261669666595,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k222",
+    "route": 11,
+    "metres": 284.71972968390355,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k223",
+    "route": 11,
+    "metres": 287.730534560216,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k224",
+    "route": 11,
+    "metres": 292.59929301439064,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k225",
+    "route": 11,
+    "metres": 297.1009094701263,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k226",
+    "route": 11,
+    "metres": 302.245001410172,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k227",
+    "route": 11,
+    "metres": 308.2392206002407,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k228",
+    "route": 11,
+    "metres": 315.0258883730455,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k229",
+    "route": 11,
+    "metres": 322.11433031039286,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k230",
+    "route": 11,
+    "metres": 329.69797170136997,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k0",
+    "route": 14,
+    "metres": 0,
+    "speed": 0,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k1",
+    "route": 14,
+    "metres": 0.8406077345399101,
+    "speed": 9,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k2",
+    "route": 14,
+    "metres": 4.89268252341416,
+    "speed": 21,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k3",
+    "route": 14,
+    "metres": 8.15045031455657,
+    "speed": 28,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k4",
+    "route": 14,
+    "metres": 15.031144926692708,
+    "speed": 37,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k5",
+    "route": 14,
+    "metres": 17.004249628320654,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k6",
+    "route": 14,
+    "metres": 19.225076478323658,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k7",
+    "route": 14,
+    "metres": 21.54583379531739,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k8",
+    "route": 14,
+    "metres": 28.04077348557932,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k9",
+    "route": 14,
+    "metres": 34.42909670985753,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k10",
+    "route": 14,
+    "metres": 42.83104285084496,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k11",
+    "route": 14,
+    "metres": 58.705549022560994,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k12",
+    "route": 14,
+    "metres": 67.64938367360074,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k13",
+    "route": 14,
+    "metres": 77.65504533120111,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k14",
+    "route": 14,
+    "metres": 88.41434463409459,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k15",
+    "route": 14,
+    "metres": 99.73246646734698,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k16",
+    "route": 14,
+    "metres": 111.66163572955077,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k17",
+    "route": 14,
+    "metres": 124.23996656633553,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k18",
+    "route": 14,
+    "metres": 136.6978309153034,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k19",
+    "route": 14,
+    "metres": 149.16695073236718,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k20",
+    "route": 14,
+    "metres": 161.61783618921493,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k21",
+    "route": 14,
+    "metres": 174.63213020016494,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k22",
+    "route": 14,
+    "metres": 188.04423364008625,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k23",
+    "route": 14,
+    "metres": 201.58179562475706,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k345",
+    "route": 15,
+    "metres": 0,
+    "speed": 0,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k346",
+    "route": 15,
+    "metres": 5.292741399939476,
+    "speed": 22,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k347",
+    "route": 15,
+    "metres": 11.266951013918252,
+    "speed": 32,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k348",
+    "route": 15,
+    "metres": 17.60813359826474,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k349",
+    "route": 15,
+    "metres": 24.616632628192843,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k350",
+    "route": 15,
+    "metres": 31.656059650791736,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k351",
+    "route": 15,
+    "metres": 37.838811968820295,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k352",
+    "route": 15,
+    "metres": 43.97586123047538,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k353",
+    "route": 15,
+    "metres": 49.045760176753355,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k354",
+    "route": 15,
+    "metres": 53.744587100579274,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k355",
+    "route": 15,
+    "metres": 58.63775362456953,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k356",
+    "route": 15,
+    "metres": 63.45404084798587,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k357",
+    "route": 15,
+    "metres": 69.29600036180369,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k358",
+    "route": 15,
+    "metres": 75.25779354499845,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k359",
+    "route": 15,
+    "metres": 81.24502046597276,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k360",
+    "route": 15,
+    "metres": 87.30958767319707,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k361",
+    "route": 15,
+    "metres": 92.9103813902395,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k362",
+    "route": 15,
+    "metres": 98.46430600016849,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k363",
+    "route": 15,
+    "metres": 104.17127202647478,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k364",
+    "route": 15,
+    "metres": 109.88296562296739,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k365",
+    "route": 15,
+    "metres": 115.0521438233128,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k366",
+    "route": 15,
+    "metres": 119.97332013300394,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k367",
+    "route": 15,
+    "metres": 125.08504221036428,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k368",
+    "route": 15,
+    "metres": 130.39897345719825,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k369",
+    "route": 15,
+    "metres": 135.99211781653085,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k370",
+    "route": 15,
+    "metres": 142.28059495209655,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k371",
+    "route": 15,
+    "metres": 148.6230072151908,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k372",
+    "route": 15,
+    "metres": 154.34781054974474,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k373",
+    "route": 15,
+    "metres": 161.01679073160594,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k374",
+    "route": 15,
+    "metres": 167.52963126210076,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k375",
+    "route": 15,
+    "metres": 174.1680003340523,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k376",
+    "route": 15,
+    "metres": 181.09145071062397,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k377",
+    "route": 15,
+    "metres": 188.1384096950692,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k378",
+    "route": 15,
+    "metres": 194.65192304273938,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k379",
+    "route": 15,
+    "metres": 201.72029485843416,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k380",
+    "route": 15,
+    "metres": 208.54024354841292,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k381",
+    "route": 15,
+    "metres": 215.41517044268045,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k382",
+    "route": 15,
+    "metres": 219.38795570648642,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k383",
+    "route": 15,
+    "metres": 224.106500899318,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k384",
+    "route": 15,
+    "metres": 228.23559426420022,
+    "speed": 40,
+    "pixels": 5308416,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k385",
+    "route": 15,
+    "metres": 234.19837208301567,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  },
+  {
+    "name": "k386",
+    "route": 15,
+    "metres": 239.8176175246336,
+    "speed": 40,
+    "pixels": 921600,
+    "different": 0,
+    "mae": 0,
+    "max": 0
+  }
+]

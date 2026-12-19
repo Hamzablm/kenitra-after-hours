@@ -1,0 +1,891 @@
+[
+  {
+    "route": 11,
+    "width": 1280,
+    "frames": [
+      {
+        "name": "k230",
+        "ms": 0,
+        "different": 0
+      },
+      {
+        "name": "k229",
+        "ms": 2050,
+        "different": 0
+      },
+      {
+        "name": "k228",
+        "ms": 2950,
+        "different": 0
+      },
+      {
+        "name": "k227",
+        "ms": 3800,
+        "different": 0
+      },
+      {
+        "name": "k226",
+        "ms": 4550,
+        "different": 0
+      },
+      {
+        "name": "k225",
+        "ms": 5183,
+        "different": 0
+      },
+      {
+        "name": "k224",
+        "ms": 5750,
+        "different": 0
+      },
+      {
+        "name": "k223",
+        "ms": 6366,
+        "different": 0
+      },
+      {
+        "name": "k222",
+        "ms": 6733,
+        "different": 0
+      },
+      {
+        "name": "k221",
+        "ms": 7250,
+        "different": 0
+      },
+      {
+        "name": "k220",
+        "ms": 8166,
+        "different": 0
+      },
+      {
+        "name": "k219",
+        "ms": 9100,
+        "different": 0
+      },
+      {
+        "name": "k218",
+        "ms": 10066,
+        "different": 0
+      },
+      {
+        "name": "k217",
+        "ms": 11083,
+        "different": 0
+      },
+      {
+        "name": "k216",
+        "ms": 12083,
+        "different": 0
+      },
+      {
+        "name": "k215",
+        "ms": 13083,
+        "different": 0
+      },
+      {
+        "name": "k214",
+        "ms": 14033,
+        "different": 0
+      },
+      {
+        "name": "k213",
+        "ms": 14949,
+        "different": 0
+      },
+      {
+        "name": "k212",
+        "ms": 15799,
+        "different": 0
+      },
+      {
+        "name": "k211",
+        "ms": 16649,
+        "different": 0
+      },
+      {
+        "name": "k210",
+        "ms": 17433,
+        "different": 0
+      },
+      {
+        "name": "k209",
+        "ms": 18249,
+        "different": 0
+      },
+      {
+        "name": "k208",
+        "ms": 19083,
+        "different": 0
+      },
+      {
+        "name": "k207",
+        "ms": 19949,
+        "different": 0
+      },
+      {
+        "name": "k206",
+        "ms": 20866,
+        "different": 0
+      },
+      {
+        "name": "k205",
+        "ms": 21733,
+        "different": 0
+      },
+      {
+        "name": "k204",
+        "ms": 22599,
+        "different": 0
+      },
+      {
+        "name": "k203",
+        "ms": 23299,
+        "different": 0
+      },
+      {
+        "name": "k202",
+        "ms": 23966,
+        "different": 0
+      },
+      {
+        "name": "k201",
+        "ms": 24599,
+        "different": 0
+      },
+      {
+        "name": "k200",
+        "ms": 25299,
+        "different": 0
+      },
+      {
+        "name": "k199",
+        "ms": 25532,
+        "different": 0
+      },
+      {
+        "name": "k198",
+        "ms": 26299,
+        "different": 0
+      },
+      {
+        "name": "k197",
+        "ms": 26982,
+        "different": 0
+      },
+      {
+        "name": "k196",
+        "ms": 27482,
+        "different": 0
+      },
+      {
+        "name": "k195",
+        "ms": 28299,
+        "different": 0
+      },
+      {
+        "name": "k194",
+        "ms": 28816,
+        "different": 0
+      },
+      {
+        "name": "k193",
+        "ms": 29216,
+        "different": 0
+      },
+      {
+        "name": "k192",
+        "ms": 29666,
+        "different": 0
+      },
+      {
+        "name": "k191",
+        "ms": 30149,
+        "different": 0
+      },
+      {
+        "name": "k190",
+        "ms": 30865,
+        "different": 0
+      },
+      {
+        "name": "k189",
+        "ms": 31799,
+        "different": 0
+      },
+      {
+        "name": "k188",
+        "ms": 32865,
+        "different": 0
+      },
+      {
+        "name": "k187",
+        "ms": 33999,
+        "different": 0
+      },
+      {
+        "name": "k186",
+        "ms": 35132,
+        "different": 0
+      },
+      {
+        "name": "k185",
+        "ms": 36315,
+        "different": 0
+      },
+      {
+        "name": "k184",
+        "ms": 37449,
+        "different": 0
+      },
+      {
+        "name": "k183",
+        "ms": 38515,
+        "different": 0
+      },
+      {
+        "name": "k182",
+        "ms": 39582,
+        "different": 0
+      },
+      {
+        "name": "k181",
+        "ms": 40632,
+        "different": 0
+      },
+      {
+        "name": "k180",
+        "ms": 41715,
+        "different": 0
+      },
+      {
+        "name": "k179",
+        "ms": 42798,
+        "different": 0
+      },
+      {
+        "name": "k178",
+        "ms": 43882,
+        "different": 0
+      }
+    ]
+  },
+  {
+    "route": 14,
+    "width": 1280,
+    "frames": [
+      {
+        "name": "k23",
+        "ms": 0,
+        "different": 0
+      },
+      {
+        "name": "k22",
+        "ms": 2800,
+        "different": 0
+      },
+      {
+        "name": "k21",
+        "ms": 4483,
+        "different": 0
+      },
+      {
+        "name": "k20",
+        "ms": 6117,
+        "different": 0
+      },
+      {
+        "name": "k19",
+        "ms": 7666,
+        "different": 0
+      },
+      {
+        "name": "k18",
+        "ms": 9233
+      },
+      {
+        "name": "k17",
+        "ms": 10783,
+        "different": 0
+      },
+      {
+        "name": "k16",
+        "ms": 12350,
+        "different": 0
+      },
+      {
+        "name": "k15",
+        "ms": 13850,
+        "different": 0
+      },
+      {
+        "name": "k14",
+        "ms": 15266,
+        "different": 0
+      },
+      {
+        "name": "k13",
+        "ms": 16599,
+        "different": 0
+      },
+      {
+        "name": "k12",
+        "ms": 17849,
+        "different": 0
+      },
+      {
+        "name": "k11",
+        "ms": 18983,
+        "different": 0
+      },
+      {
+        "name": "k10",
+        "ms": 20966,
+        "different": 0
+      },
+      {
+        "name": "k9",
+        "ms": 22016,
+        "different": 0
+      },
+      {
+        "name": "k8",
+        "ms": 22799,
+        "different": 0
+      },
+      {
+        "name": "k7",
+        "ms": 23616,
+        "different": 0
+      },
+      {
+        "name": "k6",
+        "ms": 23916,
+        "different": 0
+      },
+      {
+        "name": "k5",
+        "ms": 24182,
+        "different": 0
+      },
+      {
+        "name": "k4",
+        "ms": 24432,
+        "different": 0
+      },
+      {
+        "name": "k3",
+        "ms": 25299,
+        "different": 0
+      },
+      {
+        "name": "k2",
+        "ms": 25699,
+        "different": 0
+      },
+      {
+        "name": "k1",
+        "ms": 26216,
+        "different": 0
+      },
+      {
+        "name": "k0",
+        "ms": 26316,
+        "different": 0
+      }
+    ]
+  },
+  {
+    "route": 15,
+    "width": 1280,
+    "frames": [
+      {
+        "name": "k386",
+        "ms": 0,
+        "different": 0
+      },
+      {
+        "name": "k385",
+        "ms": 1767,
+        "different": 0
+      },
+      {
+        "name": "k384",
+        "ms": 2567
+      },
+      {
+        "name": "k383",
+        "ms": 3083,
+        "different": 0
+      },
+      {
+        "name": "k382",
+        "ms": 3667,
+        "different": 0
+      },
+      {
+        "name": "k381",
+        "ms": 4167,
+        "different": 0
+      },
+      {
+        "name": "k380",
+        "ms": 5017
+      },
+      {
+        "name": "k379",
+        "ms": 5883,
+        "different": 0
+      },
+      {
+        "name": "k378",
+        "ms": 6766,
+        "different": 0
+      },
+      {
+        "name": "k377",
+        "ms": 7566,
+        "different": 0
+      },
+      {
+        "name": "k376",
+        "ms": 8450,
+        "different": 0
+      },
+      {
+        "name": "k375",
+        "ms": 9316,
+        "different": 0
+      },
+      {
+        "name": "k374",
+        "ms": 10150,
+        "different": 0
+      },
+      {
+        "name": "k373",
+        "ms": 10966,
+        "different": 0
+      },
+      {
+        "name": "k372",
+        "ms": 11800
+      },
+      {
+        "name": "k371",
+        "ms": 12516
+      },
+      {
+        "name": "k370",
+        "ms": 13300,
+        "different": 0
+      },
+      {
+        "name": "k369",
+        "ms": 14100,
+        "different": 0
+      },
+      {
+        "name": "k368",
+        "ms": 14800,
+        "different": 0
+      },
+      {
+        "name": "k367",
+        "ms": 15449,
+        "different": 0
+      },
+      {
+        "name": "k366",
+        "ms": 16099,
+        "different": 0
+      },
+      {
+        "name": "k365",
+        "ms": 16716,
+        "different": 0
+      },
+      {
+        "name": "k364",
+        "ms": 17349
+      },
+      {
+        "name": "k363",
+        "ms": 18066,
+        "different": 0
+      },
+      {
+        "name": "k362",
+        "ms": 18783,
+        "different": 0
+      },
+      {
+        "name": "k361",
+        "ms": 19483
+      },
+      {
+        "name": "k360",
+        "ms": 20183,
+        "different": 0
+      },
+      {
+        "name": "k359",
+        "ms": 20933,
+        "different": 0
+      },
+      {
+        "name": "k358",
+        "ms": 21683,
+        "different": 0
+      },
+      {
+        "name": "k357",
+        "ms": 22433,
+        "different": 0
+      },
+      {
+        "name": "k356",
+        "ms": 23166,
+        "different": 0
+      },
+      {
+        "name": "k355",
+        "ms": 23766,
+        "different": 0
+      },
+      {
+        "name": "k354",
+        "ms": 24366,
+        "different": 0
+      },
+      {
+        "name": "k353",
+        "ms": 24966,
+        "different": 0
+      },
+      {
+        "name": "k352",
+        "ms": 25599
+      },
+      {
+        "name": "k351",
+        "ms": 26366,
+        "different": 0
+      },
+      {
+        "name": "k350",
+        "ms": 27132,
+        "different": 0
+      },
+      {
+        "name": "k349",
+        "ms": 28016,
+        "different": 0
+      },
+      {
+        "name": "k348",
+        "ms": 28899,
+        "different": 0
+      },
+      {
+        "name": "k347",
+        "ms": 29682,
+        "different": 0
+      },
+      {
+        "name": "k346",
+        "ms": 30432,
+        "different": 0
+      },
+      {
+        "name": "k345",
+        "ms": 31099,
+        "different": 0
+      }
+    ]
+  },
+  {
+    "route": 14,
+    "width": 3072,
+    "frames": [
+      {
+        "name": "k23",
+        "ms": 0
+      },
+      {
+        "name": "k22",
+        "ms": 2800
+      },
+      {
+        "name": "k21",
+        "ms": 4483
+      },
+      {
+        "name": "k20",
+        "ms": 6116
+      },
+      {
+        "name": "k19",
+        "ms": 7666
+      },
+      {
+        "name": "k18",
+        "ms": 9233,
+        "different": 0
+      },
+      {
+        "name": "k17",
+        "ms": 10783
+      },
+      {
+        "name": "k16",
+        "ms": 12350
+      },
+      {
+        "name": "k15",
+        "ms": 13849
+      },
+      {
+        "name": "k14",
+        "ms": 15266
+      },
+      {
+        "name": "k13",
+        "ms": 16599
+      },
+      {
+        "name": "k12",
+        "ms": 17849
+      },
+      {
+        "name": "k11",
+        "ms": 18983
+      },
+      {
+        "name": "k10",
+        "ms": 20966
+      },
+      {
+        "name": "k9",
+        "ms": 22016
+      },
+      {
+        "name": "k8",
+        "ms": 22816
+      },
+      {
+        "name": "k7",
+        "ms": 23616
+      },
+      {
+        "name": "k6",
+        "ms": 23916
+      },
+      {
+        "name": "k5",
+        "ms": 24182
+      },
+      {
+        "name": "k4",
+        "ms": 24432
+      },
+      {
+        "name": "k3",
+        "ms": 25299
+      },
+      {
+        "name": "k2",
+        "ms": 25699
+      },
+      {
+        "name": "k1",
+        "ms": 26216
+      },
+      {
+        "name": "k0",
+        "ms": 26316
+      }
+    ]
+  },
+  {
+    "route": 15,
+    "width": 3072,
+    "frames": [
+      {
+        "name": "k386",
+        "ms": 0
+      },
+      {
+        "name": "k385",
+        "ms": 1767
+      },
+      {
+        "name": "k384",
+        "ms": 2567,
+        "different": 0
+      },
+      {
+        "name": "k383",
+        "ms": 3083
+      },
+      {
+        "name": "k382",
+        "ms": 3666
+      },
+      {
+        "name": "k381",
+        "ms": 4167
+      },
+      {
+        "name": "k380",
+        "ms": 5017,
+        "different": 0
+      },
+      {
+        "name": "k379",
+        "ms": 5883
+      },
+      {
+        "name": "k378",
+        "ms": 6766
+      },
+      {
+        "name": "k377",
+        "ms": 7583
+      },
+      {
+        "name": "k376",
+        "ms": 8450
+      },
+      {
+        "name": "k375",
+        "ms": 9316
+      },
+      {
+        "name": "k374",
+        "ms": 10150
+      },
+      {
+        "name": "k373",
+        "ms": 10966
+      },
+      {
+        "name": "k372",
+        "ms": 11800,
+        "different": 0
+      },
+      {
+        "name": "k371",
+        "ms": 12516,
+        "different": 0
+      },
+      {
+        "name": "k370",
+        "ms": 13300
+      },
+      {
+        "name": "k369",
+        "ms": 14099
+      },
+      {
+        "name": "k368",
+        "ms": 14799
+      },
+      {
+        "name": "k367",
+        "ms": 15449
+      },
+      {
+        "name": "k366",
+        "ms": 16099
+      },
+      {
+        "name": "k365",
+        "ms": 16716
+      },
+      {
+        "name": "k364",
+        "ms": 17349,
+        "different": 0
+      },
+      {
+        "name": "k363",
+        "ms": 18066
+      },
+      {
+        "name": "k362",
+        "ms": 18783
+      },
+      {
+        "name": "k361",
+        "ms": 19483,
+        "different": 0
+      },
+      {
+        "name": "k360",
+        "ms": 20183
+      },
+      {
+        "name": "k359",
+        "ms": 20932
+      },
+      {
+        "name": "k358",
+        "ms": 21683
+      },
+      {
+        "name": "k357",
+        "ms": 22432
+      },
+      {
+        "name": "k356",
+        "ms": 23166
+      },
+      {
+        "name": "k355",
+        "ms": 23766
+      },
+      {
+        "name": "k354",
+        "ms": 24366
+      },
+      {
+        "name": "k353",
+        "ms": 24966
+      },
+      {
+        "name": "k352",
+        "ms": 25599,
+        "different": 0
+      },
+      {
+        "name": "k351",
+        "ms": 26366
+      },
+      {
+        "name": "k350",
+        "ms": 27132
+      },
+      {
+        "name": "k349",
+        "ms": 28016
+      },
+      {
+        "name": "k348",
+        "ms": 28899
+      },
+      {
+        "name": "k347",
+        "ms": 29682
+      },
+      {
+        "name": "k346",
+        "ms": 30432
+      },
+      {
+        "name": "k345",
+        "ms": 31099
+      }
+    ]
+  }
+]

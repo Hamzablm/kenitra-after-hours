@@ -1,0 +1,884 @@
+[
+  {
+    "name": "k179",
+    "route": 11,
+    "previous": "k178",
+    "next": "k180",
+    "different": 914957,
+    "pixels": 921600,
+    "mae": 10.380472366898148
+  },
+  {
+    "name": "k180",
+    "route": 11,
+    "previous": "k179",
+    "next": "k181",
+    "different": 915402,
+    "pixels": 921600,
+    "mae": 10.85190357349537
+  },
+  {
+    "name": "k181",
+    "route": 11,
+    "previous": "k180",
+    "next": "k182",
+    "different": 915462,
+    "pixels": 921600,
+    "mae": 10.209731264467592
+  },
+  {
+    "name": "k182",
+    "route": 11,
+    "previous": "k181",
+    "next": "k183",
+    "different": 914697,
+    "pixels": 921600,
+    "mae": 9.992069950810185
+  },
+  {
+    "name": "k183",
+    "route": 11,
+    "previous": "k182",
+    "next": "k184",
+    "different": 914530,
+    "pixels": 921600,
+    "mae": 10.73952980324074
+  },
+  {
+    "name": "k184",
+    "route": 11,
+    "previous": "k183",
+    "next": "k185",
+    "different": 913377,
+    "pixels": 921600,
+    "mae": 12.504172092013889
+  },
+  {
+    "name": "k185",
+    "route": 11,
+    "previous": "k184",
+    "next": "k186",
+    "different": 915273,
+    "pixels": 921600,
+    "mae": 11.85467628761574
+  },
+  {
+    "name": "k186",
+    "route": 11,
+    "previous": "k185",
+    "next": "k187",
+    "different": 915416,
+    "pixels": 921600,
+    "mae": 12.673482711226852
+  },
+  {
+    "name": "k187",
+    "route": 11,
+    "previous": "k186",
+    "next": "k188",
+    "different": 917830,
+    "pixels": 921600,
+    "mae": 12.1051171875
+  },
+  {
+    "name": "k188",
+    "route": 11,
+    "previous": "k187",
+    "next": "k189",
+    "different": 914293,
+    "pixels": 921600,
+    "mae": 13.934173900462962
+  },
+  {
+    "name": "k189",
+    "route": 11,
+    "previous": "k188",
+    "next": "k190",
+    "different": 909884,
+    "pixels": 921600,
+    "mae": 11.53054398148148
+  },
+  {
+    "name": "k190",
+    "route": 11,
+    "previous": "k189",
+    "next": "k191",
+    "different": 916279,
+    "pixels": 921600,
+    "mae": 10.268294632523148
+  },
+  {
+    "name": "k191",
+    "route": 11,
+    "previous": "k190",
+    "next": "k192",
+    "different": 896468,
+    "pixels": 921600,
+    "mae": 8.55675564236111
+  },
+  {
+    "name": "k192",
+    "route": 11,
+    "previous": "k191",
+    "next": "k193",
+    "different": 910728,
+    "pixels": 921600,
+    "mae": 8.489029586226852
+  },
+  {
+    "name": "k193",
+    "route": 11,
+    "previous": "k192",
+    "next": "k194",
+    "different": 919023,
+    "pixels": 921600,
+    "mae": 12.143779658564815
+  },
+  {
+    "name": "k194",
+    "route": 11,
+    "previous": "k193",
+    "next": "k195",
+    "different": 919971,
+    "pixels": 921600,
+    "mae": 17.28042896412037
+  },
+  {
+    "name": "k195",
+    "route": 11,
+    "previous": "k194",
+    "next": "k196",
+    "different": 919795,
+    "pixels": 921600,
+    "mae": 22.859916811342593
+  },
+  {
+    "name": "k196",
+    "route": 11,
+    "previous": "k195",
+    "next": "k197",
+    "different": 921372,
+    "pixels": 921600,
+    "mae": 28.289744285300927
+  },
+  {
+    "name": "k197",
+    "route": 11,
+    "previous": "k196",
+    "next": "k198",
+    "different": 921056,
+    "pixels": 921600,
+    "mae": 25.83678096064815
+  },
+  {
+    "name": "k198",
+    "route": 11,
+    "previous": "k197",
+    "next": "k199",
+    "different": 917861,
+    "pixels": 921600,
+    "mae": 19.750242332175926
+  },
+  {
+    "name": "k199",
+    "route": 11,
+    "previous": "k198",
+    "next": "k200",
+    "different": 917559,
+    "pixels": 921600,
+    "mae": 20.97874855324074
+  },
+  {
+    "name": "k200",
+    "route": 11,
+    "previous": "k199",
+    "next": "k201",
+    "different": 917185,
+    "pixels": 921600,
+    "mae": 17.16763310185185
+  },
+  {
+    "name": "k201",
+    "route": 11,
+    "previous": "k200",
+    "next": "k202",
+    "different": 904721,
+    "pixels": 921600,
+    "mae": 18.68614474826389
+  },
+  {
+    "name": "k202",
+    "route": 11,
+    "previous": "k201",
+    "next": "k203",
+    "different": 896363,
+    "pixels": 921600,
+    "mae": 14.98686812789352
+  },
+  {
+    "name": "k203",
+    "route": 11,
+    "previous": "k202",
+    "next": "k204",
+    "different": 899747,
+    "pixels": 921600,
+    "mae": 16.493299696180557
+  },
+  {
+    "name": "k204",
+    "route": 11,
+    "previous": "k203",
+    "next": "k205",
+    "different": 902600,
+    "pixels": 921600,
+    "mae": 13.774038266782407
+  },
+  {
+    "name": "k205",
+    "route": 11,
+    "previous": "k204",
+    "next": "k206",
+    "different": 891267,
+    "pixels": 921600,
+    "mae": 12.415351924189816
+  },
+  {
+    "name": "k206",
+    "route": 11,
+    "previous": "k205",
+    "next": "k207",
+    "different": 895780,
+    "pixels": 921600,
+    "mae": 11.384505570023148
+  },
+  {
+    "name": "k207",
+    "route": 11,
+    "previous": "k206",
+    "next": "k208",
+    "different": 898152,
+    "pixels": 921600,
+    "mae": 11.184810112847222
+  },
+  {
+    "name": "k208",
+    "route": 11,
+    "previous": "k207",
+    "next": "k209",
+    "different": 906464,
+    "pixels": 921600,
+    "mae": 10.25181568287037
+  },
+  {
+    "name": "k209",
+    "route": 11,
+    "previous": "k208",
+    "next": "k210",
+    "different": 908736,
+    "pixels": 921600,
+    "mae": 11.246167534722222
+  },
+  {
+    "name": "k210",
+    "route": 11,
+    "previous": "k209",
+    "next": "k211",
+    "different": 905546,
+    "pixels": 921600,
+    "mae": 13.395453197337963
+  },
+  {
+    "name": "k211",
+    "route": 11,
+    "previous": "k210",
+    "next": "k212",
+    "different": 902865,
+    "pixels": 921600,
+    "mae": 13.303635344328704
+  },
+  {
+    "name": "k212",
+    "route": 11,
+    "previous": "k211",
+    "next": "k213",
+    "different": 906283,
+    "pixels": 921600,
+    "mae": 13.123645471643519
+  },
+  {
+    "name": "k213",
+    "route": 11,
+    "previous": "k212",
+    "next": "k214",
+    "different": 913674,
+    "pixels": 921600,
+    "mae": 12.426228660300925
+  },
+  {
+    "name": "k214",
+    "route": 11,
+    "previous": "k213",
+    "next": "k215",
+    "different": 912972,
+    "pixels": 921600,
+    "mae": 11.740043764467593
+  },
+  {
+    "name": "k215",
+    "route": 11,
+    "previous": "k214",
+    "next": "k216",
+    "different": 919831,
+    "pixels": 921600,
+    "mae": 13.094462528935185
+  },
+  {
+    "name": "k216",
+    "route": 11,
+    "previous": "k215",
+    "next": "k217",
+    "different": 901410,
+    "pixels": 921600,
+    "mae": 13.670164207175926
+  },
+  {
+    "name": "k217",
+    "route": 11,
+    "previous": "k216",
+    "next": "k218",
+    "different": 912516,
+    "pixels": 921600,
+    "mae": 13.543898654513889
+  },
+  {
+    "name": "k218",
+    "route": 11,
+    "previous": "k217",
+    "next": "k219",
+    "different": 911553,
+    "pixels": 921600,
+    "mae": 15.08135959201389
+  },
+  {
+    "name": "k219",
+    "route": 11,
+    "previous": "k218",
+    "next": "k220",
+    "different": 905623,
+    "pixels": 921600,
+    "mae": 15.349488208912037
+  },
+  {
+    "name": "k220",
+    "route": 11,
+    "previous": "k219",
+    "next": "k221",
+    "different": 910603,
+    "pixels": 921600,
+    "mae": 16.842750651041666
+  },
+  {
+    "name": "k221",
+    "route": 11,
+    "previous": "k220",
+    "next": "k222",
+    "different": 907878,
+    "pixels": 921600,
+    "mae": 13.543656684027777
+  },
+  {
+    "name": "k222",
+    "route": 11,
+    "previous": "k221",
+    "next": "k223",
+    "different": 911485,
+    "pixels": 921600,
+    "mae": 15.999713903356481
+  },
+  {
+    "name": "k223",
+    "route": 11,
+    "previous": "k222",
+    "next": "k224",
+    "different": 911134,
+    "pixels": 921600,
+    "mae": 13.044052372685185
+  },
+  {
+    "name": "k224",
+    "route": 11,
+    "previous": "k223",
+    "next": "k225",
+    "different": 913841,
+    "pixels": 921600,
+    "mae": 14.501803023726852
+  },
+  {
+    "name": "k225",
+    "route": 11,
+    "previous": "k224",
+    "next": "k226",
+    "different": 912473,
+    "pixels": 921600,
+    "mae": 11.98782081886574
+  },
+  {
+    "name": "k226",
+    "route": 11,
+    "previous": "k225",
+    "next": "k227",
+    "different": 894900,
+    "pixels": 921600,
+    "mae": 10.565074869791667
+  },
+  {
+    "name": "k227",
+    "route": 11,
+    "previous": "k226",
+    "next": "k228",
+    "different": 887515,
+    "pixels": 921600,
+    "mae": 10.69806640625
+  },
+  {
+    "name": "k228",
+    "route": 11,
+    "previous": "k227",
+    "next": "k229",
+    "different": 886296,
+    "pixels": 921600,
+    "mae": 10.41068359375
+  },
+  {
+    "name": "k229",
+    "route": 11,
+    "previous": "k228",
+    "next": "k230",
+    "different": 891356,
+    "pixels": 921600,
+    "mae": 9.900545789930556
+  },
+  {
+    "name": "k1",
+    "route": 14,
+    "previous": "k0",
+    "next": "k2",
+    "different": 921253,
+    "pixels": 921600,
+    "mae": 37.85491319444444
+  },
+  {
+    "name": "k2",
+    "route": 14,
+    "previous": "k1",
+    "next": "k3",
+    "different": 920203,
+    "pixels": 921600,
+    "mae": 17.925031467013888
+  },
+  {
+    "name": "k3",
+    "route": 14,
+    "previous": "k2",
+    "next": "k4",
+    "different": 919312,
+    "pixels": 921600,
+    "mae": 19.225991753472222
+  },
+  {
+    "name": "k4",
+    "route": 14,
+    "previous": "k3",
+    "next": "k5",
+    "different": 913927,
+    "pixels": 921600,
+    "mae": 16.408587601273148
+  },
+  {
+    "name": "k5",
+    "route": 14,
+    "previous": "k4",
+    "next": "k6",
+    "different": 914465,
+    "pixels": 921600,
+    "mae": 14.418401692708333
+  },
+  {
+    "name": "k6",
+    "route": 14,
+    "previous": "k5",
+    "next": "k7",
+    "different": 918057,
+    "pixels": 921600,
+    "mae": 14.927041739004629
+  },
+  {
+    "name": "k7",
+    "route": 14,
+    "previous": "k6",
+    "next": "k8",
+    "different": 917791,
+    "pixels": 921600,
+    "mae": 15.269407552083333
+  },
+  {
+    "name": "k8",
+    "route": 14,
+    "previous": "k7",
+    "next": "k9",
+    "different": 909181,
+    "pixels": 921600,
+    "mae": 12.427247178819444
+  },
+  {
+    "name": "k9",
+    "route": 14,
+    "previous": "k8",
+    "next": "k10",
+    "different": 910277,
+    "pixels": 921600,
+    "mae": 9.727407407407407
+  },
+  {
+    "name": "k12",
+    "route": 14,
+    "previous": "k11",
+    "next": "k13",
+    "different": 907102,
+    "pixels": 921600,
+    "mae": 11.269286024305556
+  },
+  {
+    "name": "k13",
+    "route": 14,
+    "previous": "k12",
+    "next": "k14",
+    "different": 909660,
+    "pixels": 921600,
+    "mae": 9.733160807291666
+  },
+  {
+    "name": "k14",
+    "route": 14,
+    "previous": "k13",
+    "next": "k15",
+    "different": 909273,
+    "pixels": 921600,
+    "mae": 10.127387876157407
+  },
+  {
+    "name": "k15",
+    "route": 14,
+    "previous": "k14",
+    "next": "k16",
+    "different": 899631,
+    "pixels": 921600,
+    "mae": 9.240655381944444
+  },
+  {
+    "name": "k19",
+    "route": 14,
+    "previous": "k18",
+    "next": "k20",
+    "different": 903007,
+    "pixels": 921600,
+    "mae": 7.5393272569444445
+  },
+  {
+    "name": "k346",
+    "route": 15,
+    "previous": "k345",
+    "next": "k347",
+    "different": 919143,
+    "pixels": 921600,
+    "mae": 26.544849175347224
+  },
+  {
+    "name": "k347",
+    "route": 15,
+    "previous": "k346",
+    "next": "k348",
+    "different": 920635,
+    "pixels": 921600,
+    "mae": 27.08547236689815
+  },
+  {
+    "name": "k348",
+    "route": 15,
+    "previous": "k347",
+    "next": "k349",
+    "different": 921132,
+    "pixels": 921600,
+    "mae": 16.553518880208333
+  },
+  {
+    "name": "k349",
+    "route": 15,
+    "previous": "k348",
+    "next": "k350",
+    "different": 917163,
+    "pixels": 921600,
+    "mae": 10.59584129050926
+  },
+  {
+    "name": "k350",
+    "route": 15,
+    "previous": "k349",
+    "next": "k351",
+    "different": 909898,
+    "pixels": 921600,
+    "mae": 8.719623119212963
+  },
+  {
+    "name": "k351",
+    "route": 15,
+    "previous": "k350",
+    "next": "k352",
+    "different": 913058,
+    "pixels": 921600,
+    "mae": 8.669430700231482
+  },
+  {
+    "name": "k353",
+    "route": 15,
+    "previous": "k352",
+    "next": "k354",
+    "different": 901833,
+    "pixels": 921600,
+    "mae": 12.214703414351852
+  },
+  {
+    "name": "k354",
+    "route": 15,
+    "previous": "k353",
+    "next": "k355",
+    "different": 896335,
+    "pixels": 921600,
+    "mae": 12.124576461226852
+  },
+  {
+    "name": "k355",
+    "route": 15,
+    "previous": "k354",
+    "next": "k356",
+    "different": 897470,
+    "pixels": 921600,
+    "mae": 12.235374348958333
+  },
+  {
+    "name": "k356",
+    "route": 15,
+    "previous": "k355",
+    "next": "k357",
+    "different": 914726,
+    "pixels": 921600,
+    "mae": 17.465921223958333
+  },
+  {
+    "name": "k357",
+    "route": 15,
+    "previous": "k356",
+    "next": "k358",
+    "different": 916724,
+    "pixels": 921600,
+    "mae": 26.22854275173611
+  },
+  {
+    "name": "k358",
+    "route": 15,
+    "previous": "k357",
+    "next": "k359",
+    "different": 914232,
+    "pixels": 921600,
+    "mae": 15.906821108217592
+  },
+  {
+    "name": "k359",
+    "route": 15,
+    "previous": "k358",
+    "next": "k360",
+    "different": 914590,
+    "pixels": 921600,
+    "mae": 14.455669126157407
+  },
+  {
+    "name": "k360",
+    "route": 15,
+    "previous": "k359",
+    "next": "k361",
+    "different": 918432,
+    "pixels": 921600,
+    "mae": 22.769893663194445
+  },
+  {
+    "name": "k362",
+    "route": 15,
+    "previous": "k361",
+    "next": "k363",
+    "different": 916425,
+    "pixels": 921600,
+    "mae": 10.412876519097223
+  },
+  {
+    "name": "k363",
+    "route": 15,
+    "previous": "k362",
+    "next": "k364",
+    "different": 909095,
+    "pixels": 921600,
+    "mae": 8.850484302662037
+  },
+  {
+    "name": "k365",
+    "route": 15,
+    "previous": "k364",
+    "next": "k366",
+    "different": 903232,
+    "pixels": 921600,
+    "mae": 8.87762622974537
+  },
+  {
+    "name": "k366",
+    "route": 15,
+    "previous": "k365",
+    "next": "k367",
+    "different": 900711,
+    "pixels": 921600,
+    "mae": 8.554301576967593
+  },
+  {
+    "name": "k367",
+    "route": 15,
+    "previous": "k366",
+    "next": "k368",
+    "different": 910821,
+    "pixels": 921600,
+    "mae": 8.52009620949074
+  },
+  {
+    "name": "k368",
+    "route": 15,
+    "previous": "k367",
+    "next": "k369",
+    "different": 899623,
+    "pixels": 921600,
+    "mae": 8.256510054976852
+  },
+  {
+    "name": "k369",
+    "route": 15,
+    "previous": "k368",
+    "next": "k370",
+    "different": 906294,
+    "pixels": 921600,
+    "mae": 9.621431929976852
+  },
+  {
+    "name": "k370",
+    "route": 15,
+    "previous": "k369",
+    "next": "k371",
+    "different": 904489,
+    "pixels": 921600,
+    "mae": 12.877242838541667
+  },
+  {
+    "name": "k373",
+    "route": 15,
+    "previous": "k372",
+    "next": "k374",
+    "different": 914408,
+    "pixels": 921600,
+    "mae": 14.737849030671295
+  },
+  {
+    "name": "k374",
+    "route": 15,
+    "previous": "k373",
+    "next": "k375",
+    "different": 912516,
+    "pixels": 921600,
+    "mae": 14.39324146412037
+  },
+  {
+    "name": "k375",
+    "route": 15,
+    "previous": "k374",
+    "next": "k376",
+    "different": 912275,
+    "pixels": 921600,
+    "mae": 12.561682219328704
+  },
+  {
+    "name": "k376",
+    "route": 15,
+    "previous": "k375",
+    "next": "k377",
+    "different": 910584,
+    "pixels": 921600,
+    "mae": 15.540186631944444
+  },
+  {
+    "name": "k377",
+    "route": 15,
+    "previous": "k376",
+    "next": "k378",
+    "different": 909104,
+    "pixels": 921600,
+    "mae": 15.662513020833334
+  },
+  {
+    "name": "k378",
+    "route": 15,
+    "previous": "k377",
+    "next": "k379",
+    "different": 908967,
+    "pixels": 921600,
+    "mae": 12.396448206018519
+  },
+  {
+    "name": "k379",
+    "route": 15,
+    "previous": "k378",
+    "next": "k380",
+    "different": 910302,
+    "pixels": 921600,
+    "mae": 14.628610026041667
+  },
+  {
+    "name": "k381",
+    "route": 15,
+    "previous": "k380",
+    "next": "k382",
+    "different": 911381,
+    "pixels": 921600,
+    "mae": 16.697846498842594
+  },
+  {
+    "name": "k382",
+    "route": 15,
+    "previous": "k381",
+    "next": "k383",
+    "different": 906390,
+    "pixels": 921600,
+    "mae": 13.872646484375
+  },
+  {
+    "name": "k383",
+    "route": 15,
+    "previous": "k382",
+    "next": "k384",
+    "different": 907391,
+    "pixels": 921600,
+    "mae": 11.374184389467592
+  },
+  {
+    "name": "k385",
+    "route": 15,
+    "previous": "k384",
+    "next": "k386",
+    "different": 908593,
+    "pixels": 921600,
+    "mae": 13.41662037037037
+  }
+]
