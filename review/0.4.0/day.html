@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d2129">
+<meta name="description" content="Spend an afternoon in Kenitra GTA. Furnish a room, take a bus and borrow a friend’s car. An optional guide in English, French and Arabic.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>An afternoon off · Kenitra GTA</title>
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="release.css">
+<link rel="stylesheet" href="day.css">
+<script type="module" src="day.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-text="skip">Skip to the outing</a>
+<header>
+  <div class="mast">
+    <a href="./" dir="ltr" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Language" dir="ltr">
+      <a lang="en" hreflang="en" href="?lang=en">English</a>
+      <a lang="fr" hreflang="fr" href="?lang=fr">Français</a>
+      <a lang="ar" hreflang="ar" href="?lang=ar">العربية</a>
+    </nav>
+    <a class="action play" id="play" href="../../play-0.4.0.html?start=home" target="_blank" rel="noopener" data-text="play">Start at Dar Lina ↗</a>
+  </div>
+</header>
+<main class="wrapper" id="main">
+  <div class="introDay">
+    <div><p class="label" data-text="label">Free roam &nbsp; / &nbsp; 16:05</p>
+    <h1 data-text="title">An afternoon off</h1></div>
+    <p data-text="intro">You’ve got a room by the station and 240 DH. Try the city on your own first. If you want an idea, pick a stop below.</p>
+  </div>
+  <p id="loading" role="status">Opening the photo diary…</p>
+  <div id="outing" hidden>
+    <div class="routeBar">
+      <button id="back" type="button" data-text="back">Previous</button>
+      <label for="choose" class="label" data-text="choose">Pick a stop</label>
+      <select id="choose"></select>
+      <button id="next" type="button" data-text="next">Next</button>
+    </div>
+    <section id="spread" aria-labelledby="heading">
+      <figure>
+        <a href="media/day-keys.webp" id="zoom" target="_blank" rel="noopener"><img id="photo" width="960" height="540" alt=""></a>
+        <figcaption>
+          <div id="picks" role="group"></div>
+          <span class="label" id="num" dir="ltr"></span>
+        </figcaption>
+      </figure>
+      <div id="entry">
+        <div aria-live="polite" aria-atomic="true">
+          <p id="where" class="label"></p>
+          <h2 id="heading"></h2>
+          <p id="note"></p>
+        </div>
+        <details id="tip">
+          <summary data-text="tip">Show controls</summary>
+          <p id="how"></p>
+        </details>
+        <button id="short" type="button" data-text="direct">Skip the taxi and bus</button>
+        <div id="tally" aria-live="polite">
+          <p><span data-text="wallet">Wallet</span><strong id="cash" dir="ltr"></strong></p>
+          <p><span data-text="friend">Hiba</span><strong id="score" dir="ltr"></strong></p>
+          <p><span data-text="album">Photos</span><strong id="photos" dir="ltr"></strong></p>
+        </div>
+      </div>
+    </section>
+    <div class="aside">
+      <p id="fresh"></p>
+      <a id="link" href="#keys" data-text="link">Link to this frame</a>
+    </div>
+    <details id="outcomes">
+      <summary data-text="compare">Compare three ways to end the day</summary>
+      <div id="variations"></div>
+      <p data-text="method"></p>
+      <a href="data/day.json" data-text="data">Run data</a>
+    </details>
+  </div>
+</main>
+</body>
+</html>

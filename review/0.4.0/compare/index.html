@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>From the same camera · Kenitra GTA</title>
+<link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../city/atlas.css">
+<link rel="stylesheet" href="compare.css">
+<script type="module" src="compare.js"></script>
+</head>
+<body>
+<header class="mast">
+ <a href="../" class="brand"><img src="../city/sun.svg" alt="" width="41" height="41"><span>Kenitra <small>GTA</small></span></a>
+ <span class="separator"></span>
+ <h1>From the same camera</h1>
+ <nav aria-label="Review">
+  <a href="../#driving">Watch the drive</a>
+  <a href="../city/?layer=blocks">Street atlas</a>
+  <button id="about">Method</button>
+  <a class="btn go" href="../../../play-0.4.0.html" id="play">Play this view ↗</a>
+ </nav>
+</header>
+<div id="loading" role="status">Opening the photographs…</div>
+<main hidden>
+ <nav id="controls" aria-label="Choose a camera">
+   <div id="where">
+    <label for="street" class="eyebrow">Location</label>
+    <select id="street"></select>
+   </div>
+   <div class="sequence">
+    <button class="line" id="back" aria-label="Previous view">←</button>
+    <select id="position" aria-label="Select a photograph"></select>
+    <button class="line" id="next" aria-label="Next view">→</button>
+   </div>
+   <div class="switch" role="group" aria-label="Layout">
+     <button data-mode="split">Compare</button>
+     <button data-mode="swipe">3D / photo</button>
+     <button data-mode="update">Before / after</button>
+   </div>
+ </nav>
+ <section class="stage" aria-label="3D model and photograph" id="stage">
+    <div class="pairings" id="pairs" aria-busy="true"></div>
+    <p id="loadingImage" role="status">Loading…</p>
+    <p id="error" role="alert" hidden>The images did not all load. <button id="retry">Retry this view</button></p>
+ </section>
+ <div id="film">
+    <output id="counter" for="scrub"></output>
+    <input id="scrub" type="range" min="0" step="1" aria-label="Move along the street">
+    <p class="indexLabel" id="span"></p>
+    <button id="share" class="text">Copy view link</button>
+ </div>
+ <div class="notes">
+    <section>
+      <div class="eyebrow" id="area"></div>
+      <h2 id="viewTitle"></h2>
+      <p id="caption"></p>
+      <p id="citation" class="credit"></p>
+    </section>
+    <section>
+      <h3>Camera check</h3>
+      <p id="summary"></p>
+      <p id="settings" class="credit"></p>
+      <div class="actions"><a class="line btn" id="inspect">Find on map ↗</a><button id="camera">All settings</button></div>
+    </section>
+    <section>
+      <h3>Look closer</h3>
+      <div id="photos"></div>
+      <div id="buildings"></div>
+      <p class="credit" id="keyboard">Use the arrow keys to step along a street and 1, 2 or 3 to change the comparison.</p>
+    </section>
+ </div>
+</main>
+<dialog id="info">
+ <div class="row"><h2>How to read these views</h2><button data-close aria-label="Close">×</button></div>
+ <p>Choose a position to see its reference next to two real-time 3D renders. In either slider mode, drag the divider or use the keyboard. Expand a panel to inspect it on its own.</p>
+ <h3>What the comparison shows</h3>
+ <p>Both games use the same v0.4.0 camera position and lens in each pair. The test holds <kbd>P</kbd> to switch off the moving photographs. Each game keeps its own geometry, textures and lighting. Some poses did not exist in v0.3.7. Where the estimate has changed since capture, select <strong>Updated angle</strong> to see the later view.</p>
+ <p id="method">The development captures are compressed for the gallery. Traffic can differ in live play.</p>
+ <p>For the eight landmarks and three guided drives, open the game and hold P to check the model. The galleries beyond the three guided drives show additional camera estimates for review only. They do not add street imagery to free roam.</p>
+ <h3>What the pixel count checks</h3>
+ <p>The test compares decoded RGB values in the browser with the game’s photo view at the original resolution. A matching photo does not measure the geometry, movement between frames, lighting, or the player’s route. In particular, moving traffic and foliage can appear twice between photographs. The modelled angles without a source photograph have no matching-pixel claim.</p>
+ <p>See the <a href="../#driving">continuous drive</a>, <a href="../#checks">browser checks</a>, <a href="../#sources">image credits</a> and <a href="../city/?layer=blocks">building records</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+</dialog>
+<dialog id="single">
+ <div class="row"><h2 id="singleTitle"></h2><button data-close aria-label="Close image">×</button></div>
+ <img id="whole" alt="">
+ <div class="credit" id="singleNote"></div>
+</dialog>
+<dialog id="measurements">
+ <div class="row"><h2>Camera settings</h2><button data-close aria-label="Close settings">×</button></div>
+ <p>Local metres from the Al Qadissia approach. The x axis follows the avenue. Positive z points towards the station. Yaw, pitch and roll are in degrees in the game’s coordinates.</p>
+ <dl id="pose"></dl>
+ <p>Full <a href="views.json">view list</a> · <a href="../#checks">pixel reports</a></p>
+</dialog>
+<div role="status" id="snack" hidden></div>
+</body>
+</html>

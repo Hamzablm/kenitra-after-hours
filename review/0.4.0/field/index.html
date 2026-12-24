@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10272e">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Street camera notes · Kenitra GTA</title>
+  <link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="field.css">
+  <script type="module" src="field.js"></script>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <a href="../" class="brand"><img src="../city/sun.svg" width="41" height="41" alt=""><span>Kenitra <small>GTA</small></span></a>
+    <nav>
+      <a id="atlas" href="../city/?layer=blocks" data-copy="atlas">Street atlas</a>
+      <label><span class="sr" data-copy="language">Language</span>
+        <select id="lang"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option></select>
+      </label>
+      <a class="play" id="play" href="../../../play-0.4.0.html" data-copy="play">Play this view ↗</a>
+    </nav>
+  </div>
+</header>
+<div id="status" role="status">Opening the station district…</div>
+<main hidden>
+  <div class="title">
+    <div>
+      <p class="kicker" data-copy="title">Gare de Kénitra · Street camera notes</p>
+      <h1 id="street" dir="auto"></h1>
+      <p class="line"><strong id="kind"></strong><span id="spot"></span></p>
+    </div>
+    <div class="pick">
+      <label><span data-copy="camera">Camera position</span><select id="positions"></select></label>
+      <div class="switch">
+        <button id="back" type="button" aria-label="Previous" data-label="previous">←</button>
+        <button id="next" type="button" aria-label="Next" data-label="next">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="work">
+    <section aria-labelledby="guide">
+      <div id="screened" hidden>
+        <strong id="hiddenTarget"></strong>
+        <a id="foreground" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <div id="frame" dir="ltr" role="group" aria-describedby="drag" data-label="compare">
+        <img id="model" alt="Game model" draggable="false">
+        <div id="mask" hidden><img id="personal" alt="Local photo" draggable="false"></div>
+        <div id="seam" hidden></div>
+        <div class="tag own" hidden data-copy="own">Your photo</div>
+        <div class="tag model" data-copy="model">Game model</div>
+      </div>
+      <div class="compare" hidden>
+        <p id="drag" data-copy="drag">Drag your photo to line up the street. Move the divider to compare.</p>
+        <div class="tools">
+          <label><span data-copy="divider">Divider</span><input dir="ltr" type="range" min="0" max="100" value="50" id="split"></label>
+          <label><span data-copy="scale">Zoom</span><input type="range" min="45" max="300" value="100" id="scale"></label>
+          <button type="button" id="centre" data-copy="centre">Reset</button>
+          <button type="button" id="clear" data-copy="clear">Remove</button>
+        </div>
+      </div>
+      <div class="intro">
+        <div><h2 id="guide" data-copy="guide">Compare with a photo you know</h2>
+        <p data-copy="privacy">Your image stays in this tab. No upload, location request or automatic save. Changing views removes the image.</p></div>
+        <label class="open" tabindex="0" role="button"><span data-copy="open">Open photo</span>
+          <input autocomplete="off" type="file" accept="image/jpeg,image/png,image/webp" id="file" hidden>
+        </label>
+      </div>
+      <div class="feedback" id="photo-state" role="status"></div>
+      <details id="details" open>
+        <summary data-copy="evidence">What we know</summary>
+        <p id="record"></p>
+        <p id="limits"></p>
+        <p id="candidates"></p>
+        <p class="credit" id="credit"></p>
+      </details>
+    </section>
+    <aside>
+      <div class="map">
+        <canvas data-label="map" id="locator" width="900" height="520" role="img" aria-label="Approximate camera position and bearing"></canvas>
+        <div class="north" aria-hidden="true">↑ N</div>
+        <a class="osm" href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">© OpenStreetMap contributors</a>
+      </div>
+      <div class="where">
+        <h2 data-copy="where">Which way to look</h2>
+        <div class="coords"><strong dir="ltr" id="angle"></strong> <a id="map" dir="ltr" rel="noopener noreferrer" target="_blank"></a></div>
+        <p id="firstWall" hidden></p>
+        <p data-copy="estimate">North is up. The arrow shows the game camera’s direction. The position is an estimate. Compare from a safe public place.</p>
+      </div>
+      <div class="notes">
+        <label for="note" data-copy="question">What should change in the game?</label>
+        <p data-copy="hint">Check signs, storeys, trees and street furniture. Leave out personal details.</p>
+        <textarea spellcheck="false" id="note" rows="3" maxlength="720" dir="auto" autocomplete="off"></textarea>
+        <div class="buttons">
+          <button type="button" id="download" data-copy="download" disabled>Save note</button>
+          <button type="button" id="copy" data-copy="copy">Copy view link</button>
+        </div>
+        <p class="feedback" id="receipt" role="status"></p>
+        <p class="fine" data-copy="export">The note includes your text and the game’s estimated camera position. No images are included. Share it yourself if you want to.</p>
+      </div>
+    </aside>
+  </div>
+  <footer>
+    <a href="../#sources" data-copy="sources">Data sources and rights</a>
+    <a href="../report.html#local" data-copy="results">Run a local playtest</a>
+    <a href="../compare/" data-copy="comparisons">Existing photographs</a>
+  </footer>
+</main>
+</body>
+</html>

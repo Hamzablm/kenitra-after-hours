@@ -1,0 +1,1241 @@
+{
+  "credit": "© Grab and KartaView Contributors • contributor 13565",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://kartaview.org/details/",
+  "boards": [
+    {
+      "name": "Bab Fès",
+      "observation": "Red render, pale window surrounds and an avenue framed by trimmed trees.",
+      "images": [
+        {
+          "id": 259984431,
+          "drive": 1224413,
+          "frame": 482,
+          "date": "2018-05-27",
+          "x": 2506.7,
+          "z": -877.7,
+          "distance": 61,
+          "nearest": 0,
+          "bearing": 327.0,
+          "yaw": -0.1366
+        },
+        {
+          "id": 262809229,
+          "drive": 1247891,
+          "frame": 257,
+          "date": "2018-05-26",
+          "x": 2519.5,
+          "z": -780.5,
+          "distance": 110,
+          "nearest": 0,
+          "bearing": 214.0,
+          "yaw": -2.11074
+        }
+      ]
+    },
+    {
+      "name": "La Cigogne",
+      "observation": "A deep rose upper floor projects over a row of metal doors in the shade.",
+      "images": [
+        {
+          "id": 260005437,
+          "drive": 1224413,
+          "frame": 909,
+          "date": "2018-05-27",
+          "x": 1492.7,
+          "z": -68.3,
+          "distance": 61,
+          "nearest": 1,
+          "bearing": 337.0,
+          "yaw": 0.03602
+        },
+        {
+          "id": 259952835,
+          "drive": 1224393,
+          "frame": 271,
+          "date": "2018-05-27",
+          "x": 1529.5,
+          "z": 73.2,
+          "distance": 203,
+          "nearest": 1,
+          "bearing": 229.0,
+          "yaw": -1.84894
+        }
+      ]
+    },
+    {
+      "name": "Maghreb Al Arabi",
+      "observation": "Small pale houses have barred corner windows and a short blue shop canopy.",
+      "images": [
+        {
+          "id": 259818083,
+          "drive": 1224311,
+          "frame": 150,
+          "date": "2018-05-27",
+          "x": -2426.0,
+          "z": -1205.1,
+          "distance": 58,
+          "nearest": 2,
+          "bearing": 217.0,
+          "yaw": -2.05838
+        },
+        {
+          "id": 259818049,
+          "drive": 1224311,
+          "frame": 133,
+          "date": "2018-05-27",
+          "x": -2324.5,
+          "z": -1272.5,
+          "distance": 66,
+          "nearest": 2,
+          "bearing": 214.0,
+          "yaw": -2.11074
+        }
+      ]
+    },
+    {
+      "name": "Bir Rami est",
+      "observation": "Fan palms, a clipped median and low white buildings behind boundary walls.",
+      "images": [
+        {
+          "id": 259929989,
+          "drive": 1224355,
+          "frame": 399,
+          "date": "2018-05-27",
+          "x": -2134.6,
+          "z": 226.6,
+          "distance": 361,
+          "nearest": 3,
+          "bearing": 86.0,
+          "yaw": 1.93843
+        },
+        {
+          "id": 259889961,
+          "drive": 1224347,
+          "frame": 146,
+          "date": "2018-05-27",
+          "x": -1685.8,
+          "z": -245.8,
+          "distance": 305,
+          "nearest": 3,
+          "bearing": 96.0,
+          "yaw": 2.11296
+        }
+      ]
+    },
+    {
+      "name": "Assaknia",
+      "observation": "The avenue widens here, with mature trees, blue gates and a sand-coloured footway.",
+      "images": [
+        {
+          "id": 259724067,
+          "drive": 1224137,
+          "frame": 30,
+          "date": "2018-05-27",
+          "x": 2814.4,
+          "z": 1355.5,
+          "distance": 117,
+          "nearest": 4,
+          "bearing": 69.0,
+          "yaw": 1.64172
+        },
+        {
+          "id": 259719987,
+          "drive": 1224103,
+          "frame": 193,
+          "date": "2018-05-27",
+          "x": 2729.8,
+          "z": 1554.7,
+          "distance": 103,
+          "nearest": 4,
+          "bearing": 246.0,
+          "yaw": -1.54816
+        }
+      ]
+    },
+    {
+      "name": "Ouled Oujih",
+      "observation": "A bright blue and green frontage interrupts the long shop row and the white vans below.",
+      "images": [
+        {
+          "id": 276944165,
+          "drive": 1224221,
+          "frame": 762,
+          "date": "2018-05-27",
+          "x": -2969.8,
+          "z": -2096.0,
+          "distance": 126,
+          "nearest": 5,
+          "bearing": 20.0,
+          "yaw": 0.78651
+        },
+        {
+          "id": 276944235,
+          "drive": 1224221,
+          "frame": 789,
+          "date": "2018-05-27",
+          "x": -2928.0,
+          "z": -2129.3,
+          "distance": 111,
+          "nearest": 5,
+          "bearing": 29.0,
+          "yaw": 0.94359
+        }
+      ]
+    },
+    {
+      "name": "Kasbat el Mehdia",
+      "observation": "Red end walls, deep awnings over small shops and the angled arms of streetlights.",
+      "images": [
+        {
+          "id": 259777147,
+          "drive": 1224203,
+          "frame": 299,
+          "date": "2018-05-27",
+          "x": -5089.4,
+          "z": -3259.6,
+          "distance": 224,
+          "nearest": 6,
+          "bearing": 243.0,
+          "yaw": -1.60459
+        },
+        {
+          "id": 259777261,
+          "drive": 1224203,
+          "frame": 313,
+          "date": "2018-05-27",
+          "x": -5185.1,
+          "z": -3220.1,
+          "distance": 212,
+          "nearest": 6,
+          "bearing": 211.0,
+          "yaw": -2.15902
+        }
+      ]
+    },
+    {
+      "name": "Maamora",
+      "observation": "A rounded glass corner catches the sun opposite a long strip of blue glazing.",
+      "images": [
+        {
+          "id": 259941417,
+          "drive": 1224381,
+          "frame": 270,
+          "date": "2018-05-27",
+          "x": 131.9,
+          "z": -536.2,
+          "distance": 72,
+          "nearest": 7,
+          "bearing": 334.0,
+          "yaw": -0.01634
+        },
+        {
+          "id": 259941429,
+          "drive": 1224381,
+          "frame": 276,
+          "date": "2018-05-27",
+          "x": 131.3,
+          "z": -593.0,
+          "distance": 64,
+          "nearest": 7,
+          "bearing": 333.0,
+          "yaw": -0.02972
+        }
+      ]
+    },
+    {
+      "name": "Al Ismailia",
+      "observation": "A peach corner house with grilles faces the shade from tall garden palms.",
+      "images": [
+        {
+          "id": 259864459,
+          "drive": 1224319,
+          "frame": 174,
+          "date": "2018-05-27",
+          "x": -1146.6,
+          "z": -3171.9,
+          "distance": 30,
+          "nearest": 8,
+          "bearing": 300.0,
+          "yaw": -0.60375
+        },
+        {
+          "id": 259849877,
+          "drive": 1224323,
+          "frame": 213,
+          "date": "2018-05-27",
+          "x": -1183.2,
+          "z": -3094.2,
+          "distance": 57,
+          "nearest": 8,
+          "bearing": 119.0,
+          "yaw": 2.51439
+        }
+      ]
+    },
+    {
+      "name": "Sayad",
+      "observation": "Overhanging cream and slate bays, metal shutters and compact terraces.",
+      "images": [
+        {
+          "id": 259828089,
+          "drive": 1224315,
+          "frame": 57,
+          "date": "2018-05-27",
+          "x": -1091.5,
+          "z": -2495.2,
+          "distance": 78,
+          "nearest": 9,
+          "bearing": 242.0,
+          "yaw": -1.61797
+        },
+        {
+          "id": 259828127,
+          "drive": 1224315,
+          "frame": 75,
+          "date": "2018-05-27",
+          "x": -1186.9,
+          "z": -2482.5,
+          "distance": 60,
+          "nearest": 9,
+          "bearing": 235.0,
+          "yaw": -1.74014
+        }
+      ]
+    },
+    {
+      "name": "Al Houzia",
+      "observation": "Ochre arcades and a run of arched upper windows beside an open verge.",
+      "images": [
+        {
+          "id": 259865037,
+          "drive": 1224319,
+          "frame": 319,
+          "date": "2018-05-27",
+          "x": -1923.4,
+          "z": -2939.1,
+          "distance": 26,
+          "nearest": 10,
+          "bearing": 202.0,
+          "yaw": -2.32018
+        },
+        {
+          "id": 259865015,
+          "drive": 1224319,
+          "frame": 314,
+          "date": "2018-05-27",
+          "x": -1878.9,
+          "z": -2977.7,
+          "distance": 60,
+          "nearest": 10,
+          "bearing": 203.0,
+          "yaw": -2.30272
+        }
+      ]
+    },
+    {
+      "name": "Fouarat",
+      "observation": "The highway footbridge and yellow roadside flowers are visible from the approach. We need a view inside the neighbourhood.",
+      "images": [
+        {
+          "id": 260504445,
+          "drive": 1225081,
+          "frame": 214,
+          "date": "2018-05-18",
+          "x": 5449.1,
+          "z": 2756.9,
+          "distance": 636,
+          "nearest": 11,
+          "bearing": 13.0,
+          "yaw": 0.66434
+        },
+        {
+          "id": 260504461,
+          "drive": 1225081,
+          "frame": 216,
+          "date": "2018-05-18",
+          "x": 5483.9,
+          "z": 2713.1,
+          "distance": 632,
+          "nearest": 11,
+          "bearing": 14.0,
+          "yaw": 0.68179
+        }
+      ]
+    },
+    {
+      "name": "Khabbazate",
+      "observation": "Continuous rounded tree crowns shade the shops along a wide divided street.",
+      "images": [
+        {
+          "id": 262809421,
+          "drive": 1247891,
+          "frame": 353,
+          "date": "2018-05-26",
+          "x": 1809.5,
+          "z": -562.3,
+          "distance": 230,
+          "nearest": 12,
+          "bearing": 237.0,
+          "yaw": -1.70739
+        },
+        {
+          "id": 259951895,
+          "drive": 1224409,
+          "frame": 140,
+          "date": "2018-05-27",
+          "x": 1893.8,
+          "z": -185.5,
+          "distance": 160,
+          "nearest": 12,
+          "bearing": 225.0,
+          "yaw": -1.91875
+        }
+      ]
+    },
+    {
+      "name": "La Ville Haute",
+      "observation": "High pale blocks, paired lamps and a tree canopy reaching the first balconies.",
+      "images": [
+        {
+          "id": 259923637,
+          "drive": 1224361,
+          "frame": 82,
+          "date": "2018-05-27",
+          "x": -306.9,
+          "z": -906.1,
+          "distance": 213,
+          "nearest": 13,
+          "bearing": 62.0,
+          "yaw": 1.51955
+        },
+        {
+          "id": 259886517,
+          "drive": 1224327,
+          "frame": 82,
+          "date": "2018-05-27",
+          "x": -230.3,
+          "z": -1359.1,
+          "distance": 248,
+          "nearest": 13,
+          "bearing": 260.0,
+          "yaw": -1.30789
+        }
+      ]
+    },
+    {
+      "name": "El Mellah",
+      "observation": "An old pale yellow wall with a line of recessed dark doors below a roof truss.",
+      "images": [
+        {
+          "id": 259929001,
+          "drive": 1224387,
+          "frame": 48,
+          "date": "2018-05-27",
+          "x": 1346.4,
+          "z": -941.0,
+          "distance": 112,
+          "nearest": 14,
+          "bearing": 58.0,
+          "yaw": 1.45381
+        },
+        {
+          "id": 259929031,
+          "drive": 1224387,
+          "frame": 63,
+          "date": "2018-05-27",
+          "x": 1399.5,
+          "z": -945.6,
+          "distance": 120,
+          "nearest": 14,
+          "bearing": 64.0,
+          "yaw": 1.55445
+        }
+      ]
+    },
+    {
+      "name": "Haddada",
+      "observation": "Plain red side walls and white rectangular window bands face a wide bare verge.",
+      "images": [
+        {
+          "id": 276963683,
+          "drive": 1224221,
+          "frame": 1566,
+          "date": "2018-05-27",
+          "x": -3051.0,
+          "z": -3089.1,
+          "distance": 145,
+          "nearest": 15,
+          "bearing": 343.0,
+          "yaw": 0.14074
+        },
+        {
+          "id": 259964713,
+          "drive": 1224275,
+          "frame": 148,
+          "date": "2018-05-27",
+          "x": -2781.2,
+          "z": -3233.7,
+          "distance": 177,
+          "nearest": 15,
+          "bearing": 162.0,
+          "yaw": -3.01831
+        }
+      ]
+    },
+    {
+      "name": "Bir Rami sud",
+      "observation": "New ochre and pale apartment shells meet an open plot at the end of the road.",
+      "images": [
+        {
+          "id": 259785189,
+          "drive": 1224181,
+          "frame": 629,
+          "date": "2018-05-27",
+          "x": -3514.8,
+          "z": 1042.1,
+          "distance": 284,
+          "nearest": 16,
+          "bearing": 124.0,
+          "yaw": 2.60766
+        },
+        {
+          "id": 259787531,
+          "drive": 1224181,
+          "frame": 820,
+          "date": "2018-05-27",
+          "x": -3010.0,
+          "z": 825.5,
+          "distance": 266,
+          "nearest": 16,
+          "bearing": 327.0,
+          "yaw": -0.13851
+        }
+      ]
+    },
+    {
+      "name": "Bir Rami",
+      "observation": "A palm-lined central strip with low garden walls and detached white houses.",
+      "images": [
+        {
+          "id": 259890609,
+          "drive": 1224339,
+          "frame": 111,
+          "date": "2018-05-27",
+          "x": -1870.9,
+          "z": -376.4,
+          "distance": 180,
+          "nearest": 17,
+          "bearing": 267.0,
+          "yaw": -1.17971
+        },
+        {
+          "id": 259889933,
+          "drive": 1224347,
+          "frame": 132,
+          "date": "2018-05-27",
+          "x": -1835.4,
+          "z": -339.2,
+          "distance": 185,
+          "nearest": 17,
+          "bearing": 99.0,
+          "yaw": 2.16939
+        }
+      ]
+    },
+    {
+      "name": "Mimosa",
+      "observation": "Tall white apartment blocks frame a zebra crossing and a recessed red façade.",
+      "images": [
+        {
+          "id": 262817417,
+          "drive": 1247907,
+          "frame": 487,
+          "date": "2018-05-25",
+          "x": -788.3,
+          "z": -767.3,
+          "distance": 213,
+          "nearest": 18,
+          "bearing": 65.0,
+          "yaw": 1.57191
+        },
+        {
+          "id": 262817449,
+          "drive": 1247907,
+          "frame": 503,
+          "date": "2018-05-25",
+          "x": -667.4,
+          "z": -763.9,
+          "distance": 196,
+          "nearest": 18,
+          "bearing": 64.0,
+          "yaw": 1.55445
+        }
+      ]
+    },
+    {
+      "name": "Sec 8",
+      "observation": "An unfinished brick shell faces open ground. The view is from the outer road.",
+      "images": [
+        {
+          "id": 259774661,
+          "drive": 1224199,
+          "frame": 0,
+          "date": "2018-05-27",
+          "x": -6013.6,
+          "z": -3218.9,
+          "distance": 553,
+          "nearest": 19,
+          "estimated": true,
+          "bearing": 209.1,
+          "yaw": -2.19251
+        },
+        {
+          "id": 259774845,
+          "drive": 1224199,
+          "frame": 5,
+          "date": "2018-05-27",
+          "x": -6056.8,
+          "z": -3188.0,
+          "distance": 606,
+          "nearest": 19,
+          "bearing": 208.0,
+          "yaw": -2.21546
+        }
+      ]
+    },
+    {
+      "name": "Ain Sebaa",
+      "observation": "Overlapping parasols cover rows of crates along the market road. This view is a little over half a kilometre from the map label.",
+      "images": [
+        {
+          "id": 259726187,
+          "drive": 1224103,
+          "frame": 1584,
+          "date": "2018-05-27",
+          "x": 2983.9,
+          "z": 4096.4,
+          "distance": 547,
+          "nearest": 20,
+          "bearing": 193.0,
+          "yaw": -2.47726
+        },
+        {
+          "id": 259726221,
+          "drive": 1224103,
+          "frame": 1601,
+          "date": "2018-05-27",
+          "x": 2950.4,
+          "z": 4131.3,
+          "distance": 552,
+          "nearest": 20,
+          "bearing": 187.0,
+          "yaw": -2.5779
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "observation": "Trees and undergrowth line the verge opposite white garden walls.",
+      "images": [
+        {
+          "id": 259825587,
+          "drive": 1224285,
+          "frame": 769,
+          "date": "2018-05-27",
+          "x": -3417.4,
+          "z": -3580.4,
+          "distance": 431,
+          "nearest": 21,
+          "bearing": 342.0,
+          "yaw": 0.12328
+        },
+        {
+          "id": 259775473,
+          "drive": 1224203,
+          "frame": 83,
+          "date": "2018-05-27",
+          "x": -3758.0,
+          "z": -3931.1,
+          "distance": 292,
+          "nearest": 21,
+          "bearing": 260.0,
+          "yaw": -1.30597
+        }
+      ]
+    },
+    {
+      "name": "Hay Al Bassatine",
+      "observation": "Bright yellow plants border a freight road. We still need an interior street view.",
+      "images": [
+        {
+          "id": 260504527,
+          "drive": 1225081,
+          "frame": 225,
+          "date": "2018-05-18",
+          "x": 5637.7,
+          "z": 2529.3,
+          "distance": 672,
+          "nearest": 22,
+          "bearing": 17.0,
+          "yaw": 0.73415
+        },
+        {
+          "id": 260504567,
+          "drive": 1225081,
+          "frame": 231,
+          "date": "2018-05-18",
+          "x": 5750.5,
+          "z": 2408.2,
+          "distance": 704,
+          "nearest": 22,
+          "bearing": 18.0,
+          "yaw": 0.7516
+        }
+      ]
+    },
+    {
+      "name": "Hay Maamora",
+      "observation": "Balconies with pierced parapets sit above awnings and young trees.",
+      "images": [
+        {
+          "id": 259668597,
+          "drive": 1224095,
+          "frame": 131,
+          "date": "2018-05-27",
+          "x": 1854.1,
+          "z": 2152.3,
+          "distance": 121,
+          "nearest": 23,
+          "bearing": 146.0,
+          "yaw": 2.98562
+        },
+        {
+          "id": 259720609,
+          "drive": 1224103,
+          "frame": 504,
+          "date": "2018-05-27",
+          "x": 2182.7,
+          "z": 2010.2,
+          "distance": 274,
+          "nearest": 23,
+          "bearing": 105.0,
+          "yaw": 2.27004
+        }
+      ]
+    },
+    {
+      "name": "Hay Safaa",
+      "observation": "A green shop canopy next to a red metal shutter breaks up the bare brick roofline.",
+      "images": [
+        {
+          "id": 259720749,
+          "drive": 1224103,
+          "frame": 574,
+          "date": "2018-05-27",
+          "x": 2600.3,
+          "z": 2083.0,
+          "distance": 181,
+          "nearest": 24,
+          "bearing": 63.0,
+          "yaw": 1.53892
+        },
+        {
+          "id": 259720725,
+          "drive": 1224103,
+          "frame": 562,
+          "date": "2018-05-27",
+          "x": 2547.1,
+          "z": 2092.9,
+          "distance": 172,
+          "nearest": 24,
+          "bearing": 54.0,
+          "yaw": 1.37992
+        }
+      ]
+    },
+    {
+      "name": "Hay Al Amal",
+      "observation": "Blue doors, projecting ochre upper floors and short sunshades along a narrow street.",
+      "images": [
+        {
+          "id": 259759827,
+          "drive": 1224139,
+          "frame": 474,
+          "date": "2018-05-27",
+          "x": 2225.6,
+          "z": 1192.4,
+          "distance": 8,
+          "nearest": 25,
+          "bearing": 168.0,
+          "yaw": -2.91359
+        },
+        {
+          "id": 259753197,
+          "drive": 1224167,
+          "frame": 136,
+          "date": "2018-05-27",
+          "x": 2031.7,
+          "z": 1221.3,
+          "distance": 191,
+          "nearest": 25,
+          "bearing": 322.0,
+          "yaw": -0.22578
+        }
+      ]
+    },
+    {
+      "name": "Hay Nahda",
+      "observation": "A run of small red and green canopies below pink and cream flats.",
+      "images": [
+        {
+          "id": 259741167,
+          "drive": 1224155,
+          "frame": 345,
+          "date": "2018-05-27",
+          "x": 2671.0,
+          "z": 1094.4,
+          "distance": 158,
+          "nearest": 26,
+          "bearing": 331.0,
+          "yaw": -0.0687
+        },
+        {
+          "id": 259720253,
+          "drive": 1224103,
+          "frame": 326,
+          "date": "2018-05-27",
+          "x": 2511.7,
+          "z": 1330.8,
+          "distance": 178,
+          "nearest": 26,
+          "bearing": 249.0,
+          "yaw": -1.49387
+        }
+      ]
+    },
+    {
+      "name": "Hay Al Ouahda",
+      "observation": "A low blue corner wall and green awning meet a tall orange shopfront.",
+      "images": [
+        {
+          "id": 259741231,
+          "drive": 1224155,
+          "frame": 377,
+          "date": "2018-05-27",
+          "x": 2653.1,
+          "z": 980.6,
+          "distance": 160,
+          "nearest": 27,
+          "bearing": 323.0,
+          "yaw": -0.20833
+        },
+        {
+          "id": 259741035,
+          "drive": 1224155,
+          "frame": 279,
+          "date": "2018-05-27",
+          "x": 2816.5,
+          "z": 1177.0,
+          "distance": 176,
+          "nearest": 27,
+          "bearing": 227.0,
+          "yaw": -1.88384
+        }
+      ]
+    },
+    {
+      "name": "Hay Essalam",
+      "observation": "A bright yellow corner shade marks the start of a row of narrow shop doors.",
+      "images": [
+        {
+          "id": 259741627,
+          "drive": 1224155,
+          "frame": 575,
+          "date": "2018-05-27",
+          "x": 2381.9,
+          "z": 560.6,
+          "distance": 155,
+          "nearest": 28,
+          "bearing": 215.0,
+          "yaw": -2.09328
+        },
+        {
+          "id": 259741411,
+          "drive": 1224155,
+          "frame": 467,
+          "date": "2018-05-27",
+          "x": 2617.1,
+          "z": 686.0,
+          "distance": 160,
+          "nearest": 28,
+          "bearing": 327.0,
+          "yaw": -0.13444
+        }
+      ]
+    },
+    {
+      "name": "Hay Al Inara",
+      "observation": "A scalloped blue canopy sits in the shade of a projecting balcony beside a red corner.",
+      "images": [
+        {
+          "id": 259753577,
+          "drive": 1224167,
+          "frame": 326,
+          "date": "2018-05-27",
+          "x": 2228.3,
+          "z": 279.2,
+          "distance": 148,
+          "nearest": 29,
+          "bearing": 34.0,
+          "yaw": 1.03086
+        },
+        {
+          "id": 259740475,
+          "drive": 1224155,
+          "frame": 0,
+          "date": "2018-05-27",
+          "x": 2489.5,
+          "z": 327.0,
+          "distance": 186,
+          "nearest": 29,
+          "estimated": true,
+          "bearing": 90.8,
+          "yaw": 2.02571
+        }
+      ]
+    },
+    {
+      "name": "Hay Lalla Meryem",
+      "observation": "Red and sand-coloured buildings behind sparse trees on a wide road.",
+      "images": [
+        {
+          "id": 259740833,
+          "drive": 1224155,
+          "frame": 179,
+          "date": "2018-05-27",
+          "x": 3024.3,
+          "z": 868.1,
+          "distance": 105,
+          "nearest": 30,
+          "bearing": 137.0,
+          "yaw": 2.83262
+        },
+        {
+          "id": 259740865,
+          "drive": 1224155,
+          "frame": 195,
+          "date": "2018-05-27",
+          "x": 3075.1,
+          "z": 961.4,
+          "distance": 54,
+          "nearest": 30,
+          "bearing": 132.0,
+          "yaw": 2.74128
+        }
+      ]
+    },
+    {
+      "name": "Hay Rabia",
+      "observation": "The saturated orange corner has lime, red and blue projecting window surrounds.",
+      "images": [
+        {
+          "id": 259724255,
+          "drive": 1224137,
+          "frame": 124,
+          "date": "2018-05-27",
+          "x": 3205.7,
+          "z": 1221.5,
+          "distance": 90,
+          "nearest": 31,
+          "bearing": 127.0,
+          "yaw": 2.65401
+        },
+        {
+          "id": 259724201,
+          "drive": 1224137,
+          "frame": 97,
+          "date": "2018-05-27",
+          "x": 3151.5,
+          "z": 1217.3,
+          "distance": 117,
+          "nearest": 31,
+          "bearing": 350.0,
+          "yaw": 0.26291
+        }
+      ]
+    },
+    {
+      "name": "hay El Wafaa",
+      "observation": "Unrendered brick walls and a tall pink and white block flank an open verge.",
+      "images": [
+        {
+          "id": 259730567,
+          "drive": 1224103,
+          "frame": 1748,
+          "date": "2018-05-27",
+          "x": 2127.6,
+          "z": 3858.3,
+          "distance": 308,
+          "nearest": 32,
+          "bearing": 234.0,
+          "yaw": -1.76167
+        },
+        {
+          "id": 259730613,
+          "drive": 1224103,
+          "frame": 1771,
+          "date": "2018-05-27",
+          "x": 2060.3,
+          "z": 3927.3,
+          "distance": 322,
+          "nearest": 32,
+          "bearing": 142.0,
+          "yaw": 2.91989
+        }
+      ]
+    },
+    {
+      "name": "Hay El Amal",
+      "observation": "A red corner house with a deep ochre base faces the edge of a stand of trees.",
+      "images": [
+        {
+          "id": 259725539,
+          "drive": 1224103,
+          "frame": 1260,
+          "date": "2018-05-27",
+          "x": 3270.5,
+          "z": 2891.1,
+          "distance": 116,
+          "nearest": 33,
+          "bearing": 186.0,
+          "yaw": -2.59943
+        },
+        {
+          "id": 259725521,
+          "drive": 1224103,
+          "frame": 1251,
+          "date": "2018-05-27",
+          "x": 3299.8,
+          "z": 2847.8,
+          "distance": 71,
+          "nearest": 33,
+          "bearing": 188.0,
+          "yaw": -2.56045
+        }
+      ]
+    },
+    {
+      "name": "Ain Ariss",
+      "observation": "A power line crosses open ground beyond the highway. This is an approach from the Ain Sebaa side.",
+      "images": [
+        {
+          "id": 260503853,
+          "drive": 1225081,
+          "frame": 133,
+          "date": "2018-05-18",
+          "x": 4074.9,
+          "z": 4523.7,
+          "distance": 1121,
+          "nearest": 20,
+          "bearing": 35.0,
+          "yaw": 1.04831
+        },
+        {
+          "id": 260503809,
+          "drive": 1225081,
+          "frame": 127,
+          "date": "2018-05-18",
+          "x": 3924.8,
+          "z": 4596.4,
+          "distance": 1112,
+          "nearest": 20,
+          "bearing": 42.0,
+          "yaw": 1.17048
+        }
+      ]
+    },
+    {
+      "name": "Hay Ouled Arfaa",
+      "observation": "A slender minaret and green pyramidal roof rise above low blocks around an open corner.",
+      "images": [
+        {
+          "id": 259725229,
+          "drive": 1224103,
+          "frame": 1105,
+          "date": "2018-05-27",
+          "x": 2993.2,
+          "z": 2809.9,
+          "distance": 22,
+          "nearest": 35,
+          "bearing": 51.0,
+          "yaw": 1.33164
+        },
+        {
+          "id": 259725197,
+          "drive": 1224103,
+          "frame": 1089,
+          "date": "2018-05-27",
+          "x": 2938.9,
+          "z": 2836.3,
+          "distance": 66,
+          "nearest": 35,
+          "bearing": 60.0,
+          "yaw": 1.48872
+        }
+      ]
+    },
+    {
+      "name": "Alliance",
+      "observation": "Small fan palms and double-height lamps mark the median between ochre apartment rows.",
+      "images": [
+        {
+          "id": 259778051,
+          "drive": 1224199,
+          "frame": 118,
+          "date": "2018-05-27",
+          "x": -6471.7,
+          "z": -2267.1,
+          "distance": 230,
+          "nearest": 36,
+          "bearing": 118.0,
+          "yaw": 2.50294
+        },
+        {
+          "id": 259778207,
+          "drive": 1224199,
+          "frame": 126,
+          "date": "2018-05-27",
+          "x": -6403.9,
+          "z": -2172.7,
+          "distance": 236,
+          "nearest": 36,
+          "bearing": 117.0,
+          "yaw": 2.48355
+        }
+      ]
+    },
+    {
+      "name": "Tissir",
+      "observation": "Pale balcony blocks and a red kerb yield to a long open slope.",
+      "images": [
+        {
+          "id": 259773115,
+          "drive": 1224195,
+          "frame": 11,
+          "date": "2018-05-27",
+          "x": -5181.0,
+          "z": -2119.8,
+          "distance": 352,
+          "nearest": 37,
+          "bearing": 139.0,
+          "yaw": 2.86345
+        },
+        {
+          "id": 259773123,
+          "drive": 1224195,
+          "frame": 15,
+          "date": "2018-05-27",
+          "x": -5161.6,
+          "z": -2047.6,
+          "distance": 345,
+          "nearest": 37,
+          "bearing": 140.0,
+          "yaw": 2.88691
+        }
+      ]
+    },
+    {
+      "name": "Jnane",
+      "observation": "Balconies overlook the last shops on the Bir Rami sud side. The second photo shows the wooded road to the west. Neither shows central Jnane.",
+      "images": [
+        {
+          "id": 259785027,
+          "drive": 1224181,
+          "frame": 616,
+          "date": "2018-05-27",
+          "x": -3553.1,
+          "z": 976.7,
+          "distance": 990,
+          "nearest": 16,
+          "bearing": 111.0,
+          "yaw": 2.37883
+        },
+        {
+          "id": 259687689,
+          "drive": 1224059,
+          "frame": 461,
+          "date": "2018-05-27",
+          "x": -3758.0,
+          "z": 2518.7,
+          "distance": 1302,
+          "nearest": 38,
+          "bearing": 214.0,
+          "yaw": -2.11074
+        }
+      ]
+    },
+    {
+      "name": "Al Bouhaira",
+      "observation": "The wooded approach is lined by a low sandy bank. Residential details are still missing.",
+      "images": [
+        {
+          "id": 262811661,
+          "drive": 1247891,
+          "frame": 974,
+          "date": "2018-05-26",
+          "x": -5469.9,
+          "z": -198.7,
+          "distance": 635,
+          "nearest": 39,
+          "bearing": 243.0,
+          "yaw": -1.60052
+        },
+        {
+          "id": 262816611,
+          "drive": 1247907,
+          "frame": 84,
+          "date": "2018-05-25",
+          "x": -5548.4,
+          "z": -194.8,
+          "distance": 632,
+          "nearest": 39,
+          "bearing": 64.0,
+          "yaw": 1.55853
+        }
+      ]
+    },
+    {
+      "name": "Les Jardins de Hellala",
+      "observation": "Yellow lane markings and a radio mast stand out against trees on the approach. We still need a residential view.",
+      "images": [
+        {
+          "id": 262811741,
+          "drive": 1247891,
+          "frame": 1014,
+          "date": "2018-05-26",
+          "x": -6341.0,
+          "z": -176.4,
+          "distance": 623,
+          "nearest": 40,
+          "bearing": 239.0,
+          "yaw": -1.6744
+        },
+        {
+          "id": 262816539,
+          "drive": 1247907,
+          "frame": 48,
+          "date": "2018-05-25",
+          "x": -6287.3,
+          "z": -183.8,
+          "distance": 627,
+          "nearest": 40,
+          "bearing": 58.0,
+          "yaw": 1.45381
+        }
+      ]
+    }
+  ],
+  "alignment": "Capture position from the geotag. Course from KartaView heading except for two first frames marked estimated, where it follows the next section of the trace. Approximate, not a lens calibration."
+}

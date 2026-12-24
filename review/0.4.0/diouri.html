@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four frontages on Diouri · Kenitra GTA</title>
+<meta name="description" content="Compare four buildings on Rue Mohamed Diouri with the street photographs, then join Hiba at an outdoor table.">
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="release.css">
+<link rel="stylesheet" href="diouri.css">
+<script type="module" src="diouri.js"></script>
+<script type="module" src="turn.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the street</a>
+<header>
+  <div class="mast">
+    <a href="./" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Field guide"><a href="#turn">Driving</a><a href="#terrace">Café Zhar</a><a href="compare/">Street photos</a></nav>
+    <a class="action play" id="play" href="../../play-0.4.0.html?photo=k212">Drive here ↗</a>
+  </div>
+</header>
+<main id="main" class="wrapper">
+  <section class="intro">
+    <p class="label">Field notes &nbsp; / &nbsp; The station loop</p>
+    <h1>The turn onto Rue Mohamed Diouri</h1>
+    <p>Turn left from Al Qadissia. Look for the six rows of windows above Café Terminus. Follow the right pavement past the pink flowers and the orange awning to the shop across the side street.</p>
+  </section>
+  <p id="loading" role="status">Opening the street photographs…</p>
+  <section id="study" hidden aria-label="Building comparisons">
+    <div class="bar">
+      <div class="choice" role="group" aria-label="Building">
+        <button data-lot="terminus">Terminus</button>
+        <button data-lot="court">Courtyard</button>
+        <button data-lot="cafe">Zhar</button>
+        <button data-lot="shop">Shop</button>
+      </div>
+      <div class="choose">
+        <button type="button" id="previous" aria-label="Previous photograph">←</button>
+        <select id="frame" aria-label="Photograph"></select>
+        <button type="button" id="next" aria-label="Next photograph">→</button>
+      </div>
+      <div class="choice" role="group" aria-label="Magnification">
+        <button data-zoom="street">Street</button>
+        <button data-zoom="facade">Façade</button>
+        <button data-zoom="point">Detail</button>
+      </div>
+    </div>
+    <div class="spread">
+      <figure>
+        <div class="caption"><h2>May 2018</h2><label><input type="checkbox" id="overlay" checked> Show marks</label></div>
+        <div class="lens">
+          <img id="reference" width="1280" height="720" alt="">
+          <svg id="points" viewBox="0 0 1280 720" aria-label="Observed and projected points" role="img"></svg>
+        </div>
+        <figcaption><a id="original" href="https://kartaview.org/details/1224381/212">Original on KartaView ↗</a><span id="foot"></span></figcaption>
+      </figure>
+      <figure>
+        <div class="caption"><h2>In the game</h2>
+          <div class="choice" role="group" aria-label="Model">
+            <button data-build="before">0.3.7</button>
+            <button data-build="after">0.4.0</button>
+          </div>
+        </div>
+        <div class="lens"><img id="model" width="1280" height="720" alt=""></div>
+        <figcaption><a id="slide" href="compare/?view=k212">Compare with a slider ↗</a><a id="map" href="city/?layer=blocks">Locate on map ↗</a></figcaption>
+      </figure>
+    </div>
+    <p id="missing" role="alert" hidden>One view could not load. Try the original or select a different frame.</p>
+    <div class="readings">
+      <div>
+        <label for="mark">Pick a detail in the photo</label>
+        <select id="mark"></select>
+        <div class="key"><span class="ring"></span>Marked by hand <span class="cross">+</span><label for="calculation">Projection</label></div>
+        <select id="calculation"></select>
+      </div>
+      <div aria-live="polite">
+        <p id="difference"></p>
+        <p id="estimate"></p>
+      </div>
+      <div class="actions">
+        <button id="outlier">Largest miss ↗</button>
+        <a id="share" href="#study">Link to this detail ↗</a>
+      </div>
+    </div>
+    <div class="spread notes">
+      <div>
+        <p class="label">In this building</p>
+        <h2 id="title"></h2>
+        <p id="change"></p>
+        <p id="result"></p>
+      </div>
+      <div>
+        <p class="label">How to read the marks</p>
+        <h2>Checking the fit</h2>
+        <p>The white ring shows a point we marked by hand. The orange cross shows where the calculation places it. Choose “Marks withheld” to see the result when we leave out this building’s marks in the selected photo. Choose “All marks” to include them.</p>
+        <p>Each photo is 1,280 × 720 pixels. At Terminus we refit the cameras and the windows together. Other features in that photo still help position the camera. “Earlier estimate” uses the old camera and window layout. Both game renders use the corrected camera for a direct comparison. For the other three buildings we keep the cameras fixed.</p>
+      </div>
+    </div>
+  </section>
+  <section class="visit" id="terrace">
+    <p class="label">On foot &nbsp; / &nbsp; Meetings</p>
+    <h2>Coffee with Hiba</h2>
+    <p class="lead">Meet Hiba at the station juice cart. Open <kbd>Tab</kbd> → Map → Café Zhar, then press <kbd>G</kbd> to follow the route. Walk up to a seat and press <kbd>E</kbd>. Choose <strong>Tab → Contacts</strong>, pick someone nearby and use <strong>Join me</strong>. Leave the other chair free. Hold <kbd>Shift</kbd> to wait. When they sit down, press <kbd>E</kbd> to order for 9 DH.</p>
+    <div class="spread">
+      <figure><img src="media/zhar-Hiba-coffee.webp" class="visit-photo" width="1280" height="720" alt="Hiba lifting her cup across a table on the terrace" loading="lazy">
+        <figcaption>Hiba in clear weather</figcaption></figure>
+      <figure><img src="media/zhar-Nadia-coffee.webp" class="visit-photo" width="1280" height="720" alt="Nadia drinking coffee under the canopy, with passing vehicles beyond" loading="lazy">
+        <figcaption>Nadia in rain</figcaption></figure>
+    </div>
+    <div class="spread notes">
+      <div>
+        <h3>The table by the opening</h3>
+        <p id="walk">There are two openings in the wind screens. Friends use the street network to reach your table. End the visit in Friends and walk away to stand up.</p>
+        <a class="action" href="../../play-0.4.0.html?start=foot">Walk from the station ↗</a>
+      </div>
+      <div>
+        <h3>After sunset</h3>
+        <p>Café Zhar is fictional. A mapped café and an older photograph informed the setting. The people, shop hours and prices belong to the game. Use the time controls below to see who takes shelter during rain.</p>
+        <div class="choice" role="group" aria-label="Rain and time of day">
+          <button data-hour="Ordinary-9">9 am</button>
+          <button data-hour="Ramadan-15">Ramadan · 3 pm</button>
+          <button data-hour="Ramadan-22">Ramadan · 10 pm</button>
+        </div>
+        <figure>
+          <img class="visit-photo" id="hour" width="1280" height="720" src="media/zhar-Ordinary-9.webp" alt="People sitting under the covered terrace" loading="lazy">
+          <figcaption id="customers" aria-live="polite"></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section class="visit" id="turn" aria-labelledby="turn-title">
+    <p class="label">Driving &nbsp; / &nbsp; Avenue Al Qadissia → Rue Mohamed Diouri</p>
+    <h2 id="turn-title">Watch the sign on the right</h2>
+    <p class="lead">After the left turn, a billboard passes close to the chase camera. The old view pulled forward as it reached the support. Compare the same steering with a camera that checks all four edges of the sign.</p>
+    <p id="turn-status" role="status">Loading the two drives…</p>
+    <div id="turn-demo" hidden>
+      <div class="bar">
+        <div class="choice" role="group" aria-label="Route">
+          <button data-route="lap">Keyboard lap</button>
+          <button data-route="trip">Cruise to the Sebou</button>
+        </div>
+        <a id="turn-share" href="#turn">Link to this frame</a>
+      </div>
+      <div class="spread" id="turn-images">
+        <figure>
+          <img class="visit-photo" id="turn-prior" width="1280" height="720" alt="" loading="lazy">
+          <figcaption>Earlier camera <span id="prior-step"></span></figcaption>
+        </figure>
+        <figure>
+          <img class="visit-photo" id="turn-current" width="1280" height="720" alt="" loading="lazy">
+          <figcaption>New camera <span id="current-step"></span></figcaption>
+        </figure>
+      </div>
+      <div class="turn-pick">
+        <button id="turn-prev" aria-label="Previous image pair">←</button>
+        <div id="turn-stills" class="choice" role="group" aria-label="Images by frame"></div>
+        <button id="turn-next" aria-label="Next image pair">→</button>
+      </div>
+      <div class="turn-chart">
+        <div class="bar">
+          <h3 id="turn-axis">Camera travel per frame</h3>
+          <div class="choice" role="group" aria-label="Measurement">
+            <button data-scale="step">Travel</button><button data-scale="arm">Following distance</button>
+          </div>
+        </div>
+        <div class="turn-key"><span>Earlier</span> <span>New</span></div>
+        <svg id="turn-plot" role="img" aria-labelledby="turn-axis turn-summary" viewBox="0 0 780 156"></svg>
+        <label for="turn-range">Move through all 53 frames</label>
+        <input id="turn-range" type="range" min="0" max="52" value="26" step="1">
+        <div id="turn-read" aria-live="polite"></div>
+        <div class="bar"><span id="turn-near"></span><button id="turn-peak">Show the biggest jump</button></div>
+        <p id="turn-summary"></p>
+      </div>
+    </div>
+    <div class="spread notes">
+      <div>
+        <h3>Where the car fits</h3>
+        <p>The game uses the mapped 10 m road and estimates the lane markings. Here we check the whole vehicle against the paint, including both bumpers. A negative value means part of the body crossed a line.</p>
+        <div class="turn-table" tabindex="0" role="region" aria-label="Clearance from the painted lines">
+          <table><thead><tr><th scope="col">Route</th><th scope="col">Earlier</th><th scope="col">New</th><th scope="col">Kerb</th></tr></thead>
+            <tbody id="turn-lanes"></tbody></table>
+        </div>
+        <p id="turn-out"></p>
+        <p id="turn-bus"></p>
+      </div>
+      <div>
+        <h3>Back to the station</h3>
+        <p id="turn-back"></p>
+        <p id="turn-lights"></p>
+        <p>The blue and orange traces use the same inputs at a target rate of 24 frames per second. The lab drew six pairs of images on each route. The range control shows each measured frame and keeps the nearest pair in view. Travel uses three dimensions. Following distance is measured on the ground.</p>
+        <a href="./#driving">Watch both drives ↗</a> &nbsp; <a href="data/turn.json">Camera and lane data ↗</a> &nbsp; <a href="west.html">Station at dusk ↗</a>
+      </div>
+    </div>
+  </section>
+  <section class="source">
+    <h2>Sources &amp; limits</h2>
+    <p>Frames 197–203 and 207–223 of <a href="https://kartaview.org/details/1224381/212">KartaView sequence 1224381</a>, contributor 13565, 27 May 2018. © Grab and KartaView Contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Crops, markings and derived measurements use the same licence. The shop uses two panels from frame 222. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+    <p>The images predate completion of the station. Roof heights, horizontal distances, entrances and current uses need checking on the ground. Hold <kbd>P</kbd> at a street photo in the game to see the model. Use <kbd>A</kbd> or <kbd>D</kbd> while driving to take over.</p>
+    <a href="data/diouri.json">Measurements and terrace checks ↗</a> &nbsp; <a href="maamora.html">Next turn on Al Maamora ↗</a>
+  </section>
+</main>
+</body>
+</html>

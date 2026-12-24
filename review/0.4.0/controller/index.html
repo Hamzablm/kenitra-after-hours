@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d2129">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Check your DualSense · Kenitra GTA</title>
+  <link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../release.css">
+  <link rel="stylesheet" href="panel.css">
+  <script defer src="panel.js"></script>
+</head>
+<body>
+<a href="#effects" class="skip">Skip to the effects</a>
+<header>
+  <div class="mast">
+    <a href="../" class="brand"><img src="../city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Controller"><a href="../#controller">Controls</a><a href="#results">My results</a></nav>
+    <a class="action play" href="../../../play-0.4.0.html">Play now <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+  <div class="cover">
+    <div class="wrapper dashboard">
+      <section class="inputs">
+        <p class="label">Controller check &nbsp; / &nbsp; v0.4.0</p>
+        <h1>Check your <em>DualSense.</em></h1>
+        <p>Press a button, move both sticks and squeeze the triggers. Watch the controls light up as you go.</p>
+        <div class="pad">
+          <div class="gauges">
+            <label>L2 <progress id="l2" value="0" max="100"></progress><span>0%</span></label>
+            <label>R2 <progress id="r2" value="0" max="100"></progress><span>0%</span></label>
+          </div>
+          <svg viewBox="0 0 500 284" role="img" aria-label="Live controller. The left and right stick positions follow your thumbs.">
+            <defs>
+              <linearGradient id="shell" x2=".08" y2="1"><stop stop-color="#fffcf0"/><stop offset="1" stop-color="#99b5b8"/></linearGradient>
+              <radialGradient id="grip"><stop stop-color="#415a61"/><stop offset=".78" stop-color="#253e48"/><stop offset="1" stop-color="#132930"/></radialGradient>
+              <path id="arrow" d="M-12 -36 Q0 -40 12 -36V-18L0 -6L-12 -18Z"/>
+            </defs>
+            <g class="shoulder">
+              <path data-key="6" d="M70 43 Q68 4 93 4 H122 Q140 5 137 34Z"/>
+              <path data-key="7" d="M430 43 Q432 4 407 4 H378 Q360 5 363 34Z"/>
+              <path data-key="4" d="M58 63Q59 17 101 17H131Q146 18 148 47Z"/>
+              <path data-key="5" d="M442 63Q441 17 399 17H369Q354 18 352 47Z"/>
+            </g>
+            <path fill="url(#shell)" d="M64 48Q85 33 126 31L248 37L374 31Q414 33 437 48C466 73 494 190 493 235Q492 277 469 277C443 277 425 224 398 197L352 164H148L102 197C75 224 57 277 31 277Q8 277 7 235C6 190 34 73 64 48Z"/>
+            <path fill="#152e39" d="M144 37H356Q372 98 399 145Q421 172 449 243L397 193Q384 181 366 185H134Q116 181 103 193L51 243Q79 172 101 145Q128 98 144 37Z"/>
+            <path data-key="17" class="touch" d="M145 34Q249 27 355 34L341 99Q339 108 328 109H172Q161 108 159 99Z"/>
+            <g fill="#8499a0"><circle cx="235" cy="124" r="2"/><circle cx="245" cy="124" r="2"/><circle cx="255" cy="124" r="2"/><circle cx="265" cy="124" r="2"/></g>
+            <g class="keys">
+              <rect data-key="8" x="125" y="51" width="10" height="22" rx="5" transform="rotate(-17 130 62)"/>
+              <rect data-key="9" x="365" y="51" width="10" height="22" rx="5" transform="rotate(17 370 62)"/>
+              <g transform="translate(88 106)">
+                <use data-key="12" href="#arrow"/><use data-key="15" href="#arrow" transform="rotate(90)"/>
+                <use data-key="13" href="#arrow" transform="rotate(180)"/><use data-key="14" href="#arrow" transform="rotate(270)"/>
+              </g>
+              <circle data-key="3" cx="412" cy="75" r="15"/><circle data-key="0" cx="412" cy="137" r="15"/>
+              <circle data-key="1" cx="443" cy="106" r="15"/><circle data-key="2" cx="381" cy="106" r="15"/>
+            </g>
+            <g fill="none" stroke="#fbf9ed" stroke-width="2.6" class="shapes">
+              <path d="M412 67l8 14h-16Zm-6 64l12 12m-12 0l12 -12"/><circle cx="443" cy="106" r="7.7"/><rect x="374" y="99" width="14" height="14"/>
+            </g>
+            <g transform="translate(163 165)">
+              <circle r="49" fill="#18323c"/><circle r="39" fill="#08191f"/><circle data-key="10" id="left-cap" r="28" class="stick"/>
+            </g>
+            <g transform="translate(337 165)">
+              <circle r="49" fill="#18323c"/><circle r="39" fill="#08191f"/><circle data-key="11" id="right-cap" r="28" class="stick"/>
+            </g>
+            <path fill="none" stroke="#869da1" stroke-width="3" stroke-linecap="round" d="M240 163h20"/>
+          </svg>
+        </div>
+        <div class="reading"><span id="pad-status" role="status">Press a button to connect</span><span id="last">No input yet</span></div>
+        <p class="prompt"><b>L1 / R1</b> Change effect &nbsp; <b>Options</b> View results</p>
+      </section>
+      <section class="check" id="effects">
+        <h2>Test an effect</h2>
+        <div class="ports" role="group" aria-label="Connection in use">
+          <button data-port="USB-C" aria-pressed="false">USB-C</button>
+          <button data-port="Bluetooth" aria-pressed="false">Bluetooth</button>
+        </div>
+        <p class="note" id="source">Choose the connection you’re using. Press left for USB-C or right for Bluetooth.</p>
+        <div class="choose" aria-label="Effect" role="group">
+          <button id="previous" aria-label="Previous effect">L1</button>
+          <div><span id="number"></span><h3 id="selection">Road bumps</h3></div>
+          <button id="next" aria-label="Next effect">R1</button>
+        </div>
+        <p id="instructions"></p>
+        <p id="status" role="status"></p>
+        <div class="buttons">
+          <button id="run" disabled>× &nbsp; Try it</button>
+          <button id="stop" disabled>○ &nbsp; Stop</button>
+          <button id="felt" disabled hidden>□ &nbsp; Worked</button>
+          <button id="missed" disabled hidden>△ &nbsp; No change</button>
+        </div>
+        <div class="access">
+          <button id="permission" disabled>Connect effects</button>
+          <p id="link-state" role="status"></p>
+          <p>Chrome may need a click to open its optional WebHID chooser. Pick one DualSense for trigger resistance and lights. You can skip this step.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="wrapper record" id="results">
+    <div>
+      <p class="label">On this controller</p>
+      <h2>My results</h2>
+      <div class="record-actions">
+        <button class="action" id="download" disabled aria-label="Save results">× &nbsp; Save</button>
+        <button id="back" aria-label="Back to tests">○ &nbsp; Back</button>
+        <a id="play-game" class="action" href="../../../play-0.4.0.html" aria-label="Play now">△ &nbsp; Play</a>
+      </div>
+      <p>Save before you play. Leaving clears the table. Press and release △ to open the game. Use the right stick to scroll.</p>
+      <p>Use L1 and R1 to change effects. Start a test with ×. Press ○ to cancel. After it stops, press □ if it worked or △ if you noticed no change.</p>
+      <p>Each test sends the same kind of signal as the game. Only your answers fill the table. Repeat on the other connection with the cable unplugged for Bluetooth.</p>
+      <p>The page saves a local file when you press ×. It never sends your answers or changes game settings.</p>
+    </div>
+    <table>
+      <caption>Reported by you &nbsp; · &nbsp; — means untested</caption>
+      <thead><tr><th scope="col">Effect</th><th scope="col">USB-C</th><th scope="col">Bluetooth</th></tr></thead>
+      <tbody id="answers"></tbody>
+    </table>
+  </section>
+</main>
+</body>
+</html>

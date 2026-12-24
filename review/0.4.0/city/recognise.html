@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Où sommes-nous ?</title>
+<link rel="icon" href="sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="recognise.css">
+<script type="module" src="recognise.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap row">
+  <strong><img src="sun.svg" width="37" height="37" alt=""><span data-t="banner"></span></strong>
+  <select id="language" aria-label="Langue / Language / اللغة">
+   <option lang="fr" value="fr">Français</option>
+   <option lang="ar" value="ar">العربية</option>
+   <option lang="en" value="en">English</option>
+  </select>
+ </div>
+</header>
+<main class="wrap">
+ <div id="waiting" role="status">Chargement…</div>
+ <section hidden id="survey">
+  <div class="row">
+    <h1 data-t="title"></h1>
+    <span id="number" dir="ltr" aria-live="polite"></span>
+  </div>
+  <p class="lead" data-t="lead"></p>
+  <div class="test">
+   <div>
+    <button type="button" id="open" data-label="zoom"><img id="photo" alt=""><span aria-hidden="true">⤢</span></button>
+    <div class="below row"><span data-t="view"></span><button class="text" data-t="zoom" id="zoomButton"></button></div>
+   </div>
+   <form autocomplete="off">
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <label for="answer" data-t="area"></label>
+    <input id="answer" dir="auto" maxlength="120">
+    <label for="cue" data-t="cue"></label>
+    <textarea id="cue" dir="auto" rows="3" maxlength="350"></textarea>
+    <p data-t="privacy" class="small"></p>
+    <div class="row"><button type="button" class="text" data-t="pass" id="pass"></button>
+      <button type="submit" class="go" id="next"></button></div>
+   </form>
+  </div>
+ </section>
+ <section id="results" hidden>
+  <h1 data-t="thanks" tabindex="-1" id="done"></h1>
+  <p class="lead" data-t="reveal"></p>
+  <div id="responses"></div>
+  <p class="lead" data-t="explain"></p>
+  <div class="actions"><button class="go" id="save" data-t="save"></button>
+  <a href="recognise.html" class="btn" data-t="retry"></a>
+  <a href="./" class="btn line" data-t="atlas"></a></div>
+ </section>
+ <p id="notice" role="status" hidden></p>
+</main>
+<footer class="wrap" hidden>
+ <p class="small" data-t="sharing"></p>
+ <button class="text" id="share" data-t="share"></button>
+ <input readonly hidden id="link" dir="ltr" data-label="share">
+ <p role="status" id="copied"></p>
+</footer>
+<dialog id="large">
+ <img id="big" alt="">
+ <button class="go" id="close" data-label="close">×</button>
+</dialog>
+</body>
+</html>

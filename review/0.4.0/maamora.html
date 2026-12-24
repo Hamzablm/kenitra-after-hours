@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turning onto Rue Al Maamora · Kenitra GTA</title>
+<meta name="description" content="Compare the return drive and the overhead estimates behind 23 model trees in Kénitra.">
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="release.css">
+<link rel="stylesheet" href="maamora.css">
+<script type="module" src="maamora.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the turn</a>
+<header>
+  <div class="mast">
+    <a href="./" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Field guide"><a href="./#driving">Films</a><a href="city/?layer=blocks">Buildings</a><a href="compare/">Street photos</a></nav>
+    <a class="action play" href="../../play-0.4.0.html?start=building&amp;plot=ms%3A64035">Walk here ↗</a>
+  </div>
+</header>
+<main id="main" class="wrapper">
+  <section class="opening-note">
+    <p class="label">Field notes &nbsp; / &nbsp; The station loop</p>
+    <h1>Turning onto Rue Al Maamora</h1>
+    <p>Look left as the car approaches the junction. A tall stand of trees fills the triangle between two streets. We found it in a 2019 estimate of tree height. We still need a street photo facing this way.</p>
+  </section>
+  <p id="loading" role="status">Opening the nine pairs of game frames…</p>
+  <section class="layout" id="study" hidden>
+    <div class="scene">
+      <div class="cap">
+        <h2 id="place">The approach</h2>
+        <div class="modes" role="group" aria-label="Game build">
+          <button id="old" aria-pressed="false">Earlier</button>
+          <button id="new" aria-pressed="true">Updated</button>
+        </div>
+      </div>
+      <figure>
+        <img id="street" width="1280" height="720" alt="">
+        <figcaption><span id="caption" aria-live="polite"></span><a id="film" href="./#lap">Watch from here ↗</a></figcaption>
+      </figure>
+      <div class="steps">
+        <button id="prev" aria-label="Previous camera">←</button>
+        <input id="step" aria-label="Position along the route" type="range" min="1" max="9" value="2">
+        <button id="next" aria-label="Next camera">→</button>
+      </div>
+      <div class="legend"><span>Leave Diouri</span><strong id="count"></strong><span>Towards the station</span></div>
+      <p class="note" id="detail"></p>
+    </div>
+    <div class="plan">
+      <div class="cap">
+        <h2>From above</h2>
+        <select id="layer" aria-label="Overhead evidence">
+          <option value="height">Tree height · 2019</option>
+          <option value="median">Vegetation · 2021</option>
+          <option value="plan">Game planting</option>
+        </select>
+      </div>
+      <canvas id="map" width="832" height="832" aria-label="The mapped approach from Rue Mohamed Diouri turns right along Rue Al Maamora. The main group of tall trees lies to the left of this turn."></canvas>
+      <div class="key"><i></i>Camera view <b></b>Estimated trunk</div>
+      <div class="scale" id="scale"><span id="min"></span><i></i><span id="max"></span></div>
+      <p class="note" id="meaning"></p>
+      <label for="tree">Inspect a tree</label>
+      <select id="tree"></select>
+      <p class="reading" id="reading" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="notes">
+    <div>
+      <p class="label">What changed</p>
+      <h2>Two dates, two clues.</h2>
+      <p>The earlier model put trees at regular intervals. To estimate trunk positions we looked for peaks in a one-metre map of canopy height. The leaves can hang over a road even when the trunk stands behind the kerb. The game leaves room for pedestrians on each side.</p>
+      <p>Separately, we used the median vegetation index for 2021 to place four walkable planting beds. One source cell covers several metres. A green signal could come from trees, shrubs or grass.</p>
+      <p>Each pair uses the same position, lens, heading and controls. Both pictures are rendered in the game. The entrance designs, shutters and courtyard walls on five buildings are estimates. <a href="city/?layer=blocks&amp;plot=ms%3A319066">Inspect a building</a>.</p>
+    </div>
+    <div>
+      <p class="label">Sources and reuse</p>
+      <p>Estimated planting on Rue Al Maamora uses two clipped grids under
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">High Resolution Canopy Height Maps v2</a>,
+        Meta and World Resources Institute, 2026. Source imagery for CHM © 2016 Vantor. Accessed 22 December 2026.
+        <a href="https://registry.opendata.aws/esa-worldcover-vito-composites/">ESA WorldCover project 2021</a> /
+        Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+      </p>
+      <p>Map and buildings <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> under ODbL 1.0, with <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft Global ML Building Footprints</a> under <a href="../../map/0.4.0/CDLA-Permissive-2.0.txt">CDLA Permissive 2.0</a>.</p>
+      <p><a href="data/maamora.json" download>Download the two grids and camera positions</a> · <a href="./#sources">Full credits</a></p>
+      <p>Know this turn? <a href="field/">Suggest a missing view</a> or <a href="city/?layer=blocks">pin a correction</a>.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

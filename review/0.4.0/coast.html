@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d2129">
+  <meta name="description" content="Follow the car from Gare de Kénitra to Mehdia and back. Compare game views, memory and streamed streets along the way.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>The coastal drives · Kenitra GTA</title>
+  <link rel="icon" href="city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="release.css">
+  <link rel="stylesheet" href="report.css">
+  <link rel="stylesheet" href="coast.css">
+  <script type="module" src="coast.js"></script>
+</head>
+<body>
+<a href="#journeys" class="skip">Skip to driving samples</a>
+<header>
+  <div class="mast">
+    <a href="./" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Coastal route"><a href="report.html#check-06">Playtest notebook</a><a href="city/">Street atlas</a><a href="#memory">Memory</a></nav>
+    <a class="action play" href="../../play-0.4.0.html?start=beach">Visit Mehdia <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+<section class="cover" id="journeys">
+  <div class="wrapper deck">
+    <p class="label">Kenitra GTA &nbsp; / &nbsp; Low graphics &nbsp; / &nbsp; v0.4.0</p>
+    <h1>Three trips to <em>Mehdia.</em></h1>
+    <p class="openingLine">Start at the station. Follow the Sebou to the Atlantic. Turn back and do it all again. The car drove the whole route under guidance. Each picture is a sample taken ten driving seconds after the last or at a stop.</p>
+    <p id="pending" role="status">Loading route measurements…</p>
+    <div id="player" hidden>
+      <div class="pickers">
+        <label>Trip <select id="trip"><option value="1">First</option><option value="2">Second</option><option value="3">Third</option></select></label>
+        <label>Heading to <select id="goal"><option value="river">Corniche du Sebou</option><option value="coast">Mehdia Plage</option><option value="station">Gare de Kénitra</option></select></label>
+        <div class="pairing">
+          <button id="match">Nearest on next trip</button>
+          <a id="pin" class="action" href="../../play-0.4.0.html">Open a pin in game ↗</a>
+        </div>
+      </div>
+      <div class="tripGrid">
+        <div class="moving">
+          <figure>
+            <div class="frame"><a id="open"><img id="view" alt="Low graphics coastal driving sample" width="640" height="360"></a><span id="unavailable" role="status" hidden>Picture unavailable</span></div>
+            <figcaption><span id="label">—</span><span id="clock">—</span></figcaption>
+          </figure>
+          <div class="scrub">
+            <button id="back" aria-label="Previous sample">←</button>
+            <input id="seek" type="range" min="0" max="1" value="0" aria-label="Driving sample">
+            <button id="next" aria-label="Next sample">→</button>
+          </div>
+          <div class="hops">
+            <button id="begin">Depart</button><button id="fast">Fastest</button><button id="queue">Most textures</button><button id="end">Arrive</button>
+          </div>
+        </div>
+        <div class="instruments">
+          <svg id="route" viewBox="0 0 450 220" role="img" aria-label="North-up diagram of the three legs from station to river, coast and back">
+            <path id="outline"></path><path id="leg"></path>
+            <g id="stops"></g><circle id="car" r="7"></circle>
+          </svg>
+          <p class="legend">Sampled route · North ↑ · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+          <dl>
+            <div><dt>Speed</dt><dd id="speed">—</dd></div>
+            <div><dt>Active / queued tiles</dt><dd id="tiles">—</dd></div>
+            <div><dt>Geometries</dt><dd id="geometry">—</dd></div>
+            <div><dt>Textures</dt><dd id="textures">—</dd></div>
+            <div><dt>JS heap</dt><dd id="heap">—</dd></div>
+            <div><dt>Process memory</dt><dd id="rss">—</dd></div>
+          </dl>
+          <p id="matchText" role="status"></p>
+          <p><a id="link" href="#journeys">Link to this sample</a></p>
+        </div>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to step through the pictures.</noscript>
+  </div>
+</section>
+<section class="wrapper band" id="memory">
+  <div class="folio"><p class="label">01 &nbsp; / &nbsp; On the move</p><a href="data/stream.json">Driving samples ↗</a></div>
+  <h2>What stayed in memory?</h2>
+  <p class="lead" id="distance">Driving samples were recorded with a software WebGL renderer and a controlled clock.</p>
+  <div class="results" role="region" tabindex="0" aria-label="Three trips with traffic and weather">
+    <table>
+      <caption>At each stop, JavaScript was asked to release unused memory. The last two columns show the JavaScript heap and total process memory in mebibytes (MiB).</caption>
+      <thead><tr><th>Stop</th><th>Leg</th><th>Top speed</th><th>Peak queue</th><th>Geometries</th><th>Textures</th><th>Heap</th><th>Process</th></tr></thead>
+      <tbody id="arrivals"></tbody>
+    </table>
+  </div>
+  <p class="body">The peak queue counts the most tiles waiting to load in a single driving frame. The clock measures driving time. It excludes the waits between legs. Traffic, objects, lighting and the car’s position change from one arrival to another. The renderer only draws at the sample times. These figures cannot establish real-time performance on a particular computer.</p>
+  <div class="subsection" hidden id="extended">
+    <div class="folio"><p class="label">Long drive &nbsp; / &nbsp; <span id="long-returns"></span></p><a href="data/long-route.json" id="long-total">All stops ↗</a></div>
+    <h2>After the fourth departure</h2>
+    <p class="lead" id="long-distance"></p>
+    <div class="endurance">
+      <figure>
+        <img id="long-image" alt="" width="640" height="360" loading="lazy">
+        <figcaption><span id="long-caption"></span><a id="long-link" href="#extended">Link to this stop ↗</a></figcaption>
+      </figure>
+      <div>
+        <div class="leg-options" role="group" aria-label="Compare a stop across trips">
+          <button data-leg="river">Sebou</button><button data-leg="coast">Mehdia</button><button data-leg="station">Station</button>
+        </div>
+        <label for="round">Round trip <strong id="leg-no"></strong></label>
+        <input type="range" id="round" min="1">
+        <p id="long-note" aria-live="polite"></p>
+        <p id="long-pools"></p>
+      </div>
+    </div>
+    <div class="results" role="region" tabindex="0" aria-label="Comparing arrivals at the same point">
+      <table>
+        <caption id="long-title"></caption>
+        <thead><tr><th>Trip</th><th>Time in game</th><th>Tile buffers</th><th>During play</th><th>All buffers</th><th>Heap (MiB)</th><th>Process (MiB)</th></tr></thead>
+        <tbody id="long-arrivals"></tbody>
+      </table>
+    </div>
+    <p class="body" id="long-delta"></p>
+    <details id="owners" hidden>
+      <summary>Which characters came back?</summary>
+      <p class="body" id="long-reuse"></p>
+      <div class="results" role="region" tabindex="0" aria-label="Character reuse and graphics objects by group">
+        <table>
+          <caption id="owner-title"></caption>
+          <thead><tr><th>Group</th><th>Characters</th><th>Also here last trip</th><th>Animation textures</th><th>Geometries</th></tr></thead>
+          <tbody id="owner-counts"></tbody>
+        </table>
+      </div>
+      <p class="body" id="long-linked"></p>
+      <p class="body">We identified a character by its animation skeleton. A returning character uses the same object in memory even if it has changed clothes or moved to a new seat. Counts include people kept ready off screen. A graphics mesh shared across groups appears in the first group that uses it.</p>
+      <p class="body">These checks include the scene and storage for inactive actors. They cannot account for every allocation. The JavaScript heap also includes the renderer and the growing test log.</p>
+    </details>
+    <p class="body">We tested a development build before the latest forecourt and pedestrian tunnel changes. The car followed the same route while the city clock and traffic kept running. Every 20 seconds of driving we rendered one sample on Low at 640 × 360 in software WebGL. At each stop we requested garbage collection, recorded the view and measured memory. Process memory includes the software renderer. The samples give a partial view of memory use between stops.</p>
+    <p class="body">“During play” counts live buffers created for characters, vehicles and other activity away from startup and street loading. A resident can stay in a pool for reuse. Some objects first reach the graphics system much later than their creation. The increases here still need investigation. <a href="report.html#check-08">Inspect the van replay</a>.</p>
+  </div>
+  <div class="subsection" hidden id="allocations">
+    <div class="folio"><p class="label">02 &nbsp; / &nbsp; Inside the renderer</p><a href="data/stream.json">Object counts ↗</a></div>
+    <h2>When does a street enter memory?</h2>
+    <p class="lead">An object can exist at startup and wait several kilometres before the camera sees it. The renderer can wait until that first sighting to send the object to the graphics device.</p>
+    <div class="results" role="region" tabindex="0" aria-label="Live graphics handles by object origin">
+      <table>
+        <caption>Each cell counts live buffers and textures, in that order. The final column counts the tile resources explicitly released since departure. Select a stop to see its frame.</caption>
+        <thead><tr><th>Stop</th><th>Startup</th><th>Street tiles</th><th>During play</th><th>Renderer</th><th>Tiles released</th></tr></thead>
+        <tbody id="origins"></tbody>
+      </table>
+    </div>
+    <p class="body" id="comparison"></p>
+    <p class="body">The test tags each attribute or texture when the game creates it. Street tiles take priority, even at startup. During play includes changing traffic and objects outside those tiles. Renderer includes graphics handles without a tagged owner and the handles already present at the first sample. These are object counts. Their sizes vary.</p>
+  </div>
+  <div class="subsection" id="savings" hidden>
+    <div class="folio"><p class="label">03 &nbsp; / &nbsp; A shared wardrobe</p><a href="data/stream.json">Paired measurements ↗</a></div>
+    <h2>Same journey, fewer copies.</h2>
+    <p class="lead" id="resident-copy"></p>
+    <div class="results" role="region" tabindex="0" aria-label="Before and after sharing models">
+      <table>
+        <caption>Each arrow goes from the previous development build to the revised game. Select an arrival for the matching frame.</caption>
+        <thead><tr><th>Stop</th><th>Live buffers</th><th>Buffer data (MiB)</th><th>Textures</th><th>Heap (MiB)</th></tr></thead>
+        <tbody id="saved-buffers"></tbody>
+      </table>
+    </div>
+    <p class="body" id="returns-change"></p>
+    <p class="body" id="same-controls"></p>
+    <p class="body">Buffer data adds up the source arrays of live WebGL buffers. This excludes texture storage, unused capacity and graphics driver costs. JavaScript heap samples include the test harness. The active scene can keep growing as new characters and cars appear.</p>
+  </div>
+  <div class="subsection">
+    <div class="folio"><p class="label">04 &nbsp; / &nbsp; Fixed view</p><a href="data/lifetime.json">Tile measurements ↗</a></div>
+    <h2>Same street, same lens.</h2>
+    <p class="lead">A separate test freezes the clock, moves only the scenery loader and draws the same view back at the station after every round trip. It covers both the 11.63 km outward leg and the 11.57 km return.</p>
+    <div class="results" role="region" tabindex="0" aria-label="Four returns with the camera in the same position">
+      <table>
+        <caption>Counts at the station after requesting garbage collection. The loader only renders the streamed scenery in this test.</caption>
+        <thead><tr><th>Return</th><th>Geometries</th><th>Textures</th><th>GL buffers</th><th>Old tiles</th><th>Heap</th><th>Process</th></tr></thead>
+        <tbody id="returns"></tbody>
+      </table>
+    </div>
+    <p class="body">Old tiles are former scene groups still reachable through a weak reference. GL buffers count allocations less explicit deletions since this probe started. Process memory includes native allocations and caches. A flat count for one view can miss slower growth elsewhere.</p>
+  </div>
+  <div class="subsection">
+    <div class="folio"><p class="label">05 &nbsp; / &nbsp; Below the car</p><a href="data/edges.json">All terrain joins ↗</a></div>
+    <h2>Where the ground meets.</h2>
+    <p id="contact" class="lead">The probe checks the car’s tile and eight points around it, aligned with the map grid.</p>
+    <p class="body">A second check compares the lens height with the triangle directly below it. These checks cover the ground surface. They can miss floating details, walls crossing the camera or a visual gap between the sampled frames. The full hour on the requested computers remains open.</p>
+    <div class="links"><a href="lab/">Test your computer</a><a href="report.html#check-06">Streaming checks</a><a href="./#driving">Continuous station lap</a></div>
+  </div>
+</section>
+</main>
+</body>
+</html>

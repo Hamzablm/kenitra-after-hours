@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven seconds at the station · Kenitra GTA</title>
+<meta name="description" content="Two photographs, seven seconds apart. Stand on the west side of the station, follow the kerb, then walk into the game.">
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="release.css">
+<link rel="stylesheet" href="west.css">
+<script type="module" src="west.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the photographs</a>
+<header>
+  <div class="mast">
+    <a href="./" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Station"><a href="#walking">On foot</a><a href="#traffic">Traffic</a><a href="diouri.html#turn">Diouri turn</a></nav>
+    <a class="action play" id="start" href="../../play-0.4.0.html?start=dusk">Walk here ↗</a>
+  </div>
+</header>
+<main id="main" class="wrapper">
+  <section id="views">
+    <div class="title">
+      <p class="label">Place de la Gare &nbsp; / &nbsp; Looking west</p>
+      <h1>Seven seconds at the station</h1>
+      <p>Look for the train above the roundabout. As the photographer raises the phone, the sky deepens from pink to violet. Try the second view, then follow the kerb on foot.</p>
+    </div>
+    <p id="loading" role="status">Opening the two photographs…</p>
+    <div id="study" hidden>
+      <div class="bar">
+        <div class="switch" role="group" aria-label="Photograph time">
+          <button data-time="0">First shot</button><button data-time="1">Seven seconds later</button>
+        </div>
+        <label class="targets">Compare <select id="feature">
+          <option value="scene">Whole scene</option>
+          <option value="train">Train nose</option>
+          <option value="kerb">Kerb</option>
+          <option value="south">South roof</option>
+          <option value="north">North roof</option>
+          <option value="tip">Stone tip</option>
+          <option value="crest">Stone crest</option>
+        </select></label>
+        <a id="perspective" href="#views">Link to this view ↗</a>
+      </div>
+      <div class="frames">
+        <figure>
+          <div class="lens">
+            <img id="photo" width="900" height="1200" alt="Photograph looking west from the station, with illuminated stars, a tiled pavement and sunset over the train monument">
+            <svg id="hand" aria-hidden="true"></svg>
+          </div>
+          <figcaption><a id="credit" href="#rights">Photograph ↗</a><span id="light"></span></figcaption>
+        </figure>
+        <figure>
+          <div class="lens">
+            <img id="render" width="900" height="1200" alt="Matching first-person view in the game with three-dimensional pavement, lamps, traffic and sky">
+            <svg id="model" aria-hidden="true"></svg>
+          </div>
+          <figcaption><a id="play" href="../../play-0.4.0.html?start=dusk">Playable view ↗</a><span id="meter"></span></figcaption>
+        </figure>
+      </div>
+      <p id="result" aria-live="polite"></p>
+      <div class="text">
+        <article>
+          <h2>What to look for</h2>
+          <p>The streetlights have come on. In the second photo, a faster shutter and a lower sensitivity leave the street much darker. Both game views use the same weather, a seven-second interval on the city clock and different exposure settings. Watch how the light adjusts as you move away.</p>
+          <p>The game draws the roundabout and traffic in 3D. The two photographs appear only in this guide. Clouds, planting, walls and passing vehicles differ. These views look west. The two eastbound approaches in views 5 and 8 still need photographs.</p>
+        </article>
+        <article>
+          <h2>Where the match breaks</h2>
+          <p>We fitted the viewpoint using the roof, the monument, upright edges and details shared by both pictures. Some landmark sizes are estimates. The first phone location was more than 70 metres from the fitted spot.</p>
+          <p>We left the train nose out of the fit. Choose <button class="inline" id="nose">Train nose</button> to see how far the estimated position falls from the one marked in the photograph. The ring and cross use the same 900 × 1,200 pixel grid. This tests one point in each view.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="walking" class="walk">
+    <p class="label">On foot &nbsp; / &nbsp; Camera exercise</p>
+    <h2>Step away from the lamp</h2>
+    <p class="lead">Start in first person. Press <kbd>Q</kbd> and try <kbd>[</kbd> or <kbd>]</kbd> to change brightness by half a stop. <kbd>0</kbd> restores normal exposure. Press <kbd>Enter</kbd> for a picture or <kbd>Q</kbd> to leave. Walk with <kbd>W</kbd>, switch views with <kbd>C</kbd> and drag to face your character.</p>
+    <div class="steps">
+      <figure><img id="walk" width="900" height="1200" alt="On foot, closer to a van crossing by the roundabout" loading="lazy"><figcaption>Walk towards the island</figcaption></figure>
+      <figure><img id="behind" width="900" height="1200" alt="Third-person view from behind the pedestrian at the crossing" loading="lazy"><figcaption>Change cameras</figcaption></figure>
+      <figure><img id="orbit" width="900" height="1200" alt="Camera facing the pedestrian after orbiting" loading="lazy"><figcaption>Drag to look back</figcaption></figure>
+    </div>
+    <p class="readout" id="stride"></p>
+    <div class="bar">
+      <a class="action" id="leave" href="../../play-0.4.0.html?start=dusk">Start the walk ↗</a>
+      <span>Save manually to keep this trip.</span>
+    </div>
+    <details id="clock">
+      <summary>How far does a two-second walk take you?</summary>
+      <p>Some screen refresh rates used to leave a tiny fraction of time at the end of a step. It was too small for the character to move. The game treated that as a stop and started accelerating all over again. The final simulation step now includes that fraction.</p>
+      <p id="gain"></p>
+      <div class="table">
+        <table>
+          <caption>Same save and W key. Only the rate and start time change between trials. Distances are in metres.</caption>
+          <thead><tr><th scope="col">Frames/s</th><th scope="col">Start (s)</th><th scope="col">Earlier</th><th scope="col">Current</th></tr></thead>
+          <tbody id="runs"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+  <section id="traffic">
+    <p class="label">Traffic &nbsp; / &nbsp; Three vehicles</p>
+    <h2>Inside the passing van</h2>
+    <p class="lead">The side window used to be a dark panel. Now you can see the driver behind the wheel. Look through the windscreen for the wipers, then check the rear partitions and the two sliding panels.</p>
+    <div class="bar">
+      <div role="group" class="switch" aria-label="Vehicle">
+        <button data-kind="van">Van</button><button data-kind="taxi">Petit taxi</button><button data-kind="compact">Hatchback</button>
+      </div>
+      <div role="group" class="switch" aria-label="Camera angle">
+        <button data-angle="0">Front</button><button data-angle="1">Side</button><button data-angle="2">Rear</button>
+      </div>
+      <a id="vehicle" href="#traffic">Link to this pair ↗</a>
+    </div>
+    <div class="frames road">
+      <figure><img id="first" width="960" height="540" loading="lazy" alt="Earlier game vehicle"><figcaption>Earlier build</figcaption></figure>
+      <figure><img id="now" width="960" height="540" loading="lazy" alt="Updated game vehicle"><figcaption>New interior, wheels and lights</figcaption></figure>
+    </div>
+    <p id="fleet" class="readout"></p>
+    <p>These close-ups use a test camera and a frozen traffic clock. Each pair uses the same vehicle, position and lens. The seated figures hold a fixed pose. At a distance the game switches to simpler opaque models.</p>
+    <p id="wheels"></p>
+  </section>
+  <section id="rights">
+    <h2>Photographs and measurements</h2>
+    <p>Station roundabout, Kénitra. Photographs by <bdi lang="ar">المهدي ستالين</bdi>, 1 October 2026. <a href="https://commons.wikimedia.org/?curid=200990973">First exposure</a> and <a href="https://commons.wikimedia.org/?curid=200990970">second exposure</a> via Wikimedia Commons. Both upright, resized WebP copies and their marked crops are available under the same <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence.</p>
+    <p>Game images come from offscreen WebGL runs. The walking tests sample selected frames and use the same input and camera code as the game. Road geometry uses <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</p>
+    <div class="bar"><a href="data/west.json">Camera estimates and test results ↗</a><a href="reference/">30 original locations ↗</a><a href="diouri.html#turn">Watch the turn onto Diouri ↗</a></div>
+  </section>
+</main>
+</body>
+</html>

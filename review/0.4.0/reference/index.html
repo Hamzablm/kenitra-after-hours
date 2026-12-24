@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#0d2129">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+ <title>Photo walk · Kenitra GTA</title>
+ <link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../release.css">
+ <link rel="stylesheet" href="walk.css">
+ <script type="module" src="walk.js"></script>
+</head>
+<body>
+<a href="#walk" class="skip">Skip to the comparison</a>
+<header><div class="mast">
+ <a href="../" class="brand"><img src="../city/sun.svg" width="41" height="41" alt=""><span>Kenitra <small>GTA</small></span></a>
+ <nav aria-label="Photo walk">
+   <a href="#all">All 30 places</a>
+   <a href="../city/">City atlas</a>
+   <a href="../field/">Street cameras</a>
+   <a href="../session.html">Report a detail</a>
+ </nav>
+ <a class="action play" id="enter" href="../../../play-0.4.0.html?start=reference&amp;image=8">Walk here <span aria-hidden="true">↗</span></a>
+</div></header>
+<main>
+<p class="wrapper status" id="loading" role="status">Loading the comparison…</p>
+<noscript><p class="wrapper">Enable JavaScript to browse the photographs. The <a href="../report.html">field report</a> also describes the city and its known gaps.</p></noscript>
+<div class="wrapper" id="walk" hidden>
+ <div class="bar">
+   <div class="kicker">Photo walk <span>/</span> <span id="count"></span></div>
+   <div class="tools">
+     <a id="permalink" href="?image=8">Link to this view</a>
+     <button id="prev" aria-label="Previous place" aria-keyshortcuts="ArrowLeft">←</button>
+     <button id="next" aria-label="Next place" aria-keyshortcuts="ArrowRight">→</button>
+   </div>
+ </div>
+ <div class="heading">
+   <h1 id="title" aria-live="polite" aria-atomic="true"></h1>
+   <div id="modes" class="tools" role="group" aria-label="Comparison view" hidden>
+    <button id="optics" aria-pressed="true">Lens</button>
+    <button id="standard" aria-pressed="false">Walking view</button>
+    <button id="slide" aria-pressed="false">Wipe</button>
+   </div>
+ </div>
+ <div id="pair">
+   <figure>
+    <a class="mat" id="fullPhoto"><span class="stamp">Photograph</span><img id="photo" alt=""></a>
+    <figcaption><a id="attribution"></a><a id="license"></a><span id="date"></span></figcaption>
+   </figure>
+   <figure>
+    <a class="mat" id="fullGame"><span class="stamp">In game</span><img id="frame" alt=""></a>
+    <figcaption><strong id="setting"></strong><span id="format"></span><span id="weather"></span></figcaption>
+   </figure>
+ </div>
+ <figure id="blend" hidden>
+   <div id="reveal">
+     <img id="under" alt="">
+     <img id="over" alt="">
+     <span class="stamp">Photograph</span><span class="stamp end">In game</span>
+     <div class="rule"></div>
+     <input type="range" min="0" max="100" value="50" step="1" id="slider" aria-label="Width of the photograph over the game view">
+   </div>
+   <figcaption><label for="slider">Drag to compare</label><a id="wipeCredit"></a><a id="wipeLicense"></a><a id="wipeGame">Open game still</a></figcaption>
+ </figure>
+ <section class="copy" aria-label="Field notes">
+   <div><h2 id="theme"></h2><p id="look"></p><p id="difference"></p></div>
+   <div>
+    <h2>Try this spot</h2>
+    <p><a id="play">Start on foot</a> in a fresh visit. Use <kbd>C</kbd> for third person. <kbd>W A S D</kbd> moves the player. <span id="hint"></span></p>
+    <p class="quiet">Autosave is paused on these visits. Use the phone to save to a slot if you want to come back.</p>
+   </div>
+ </section>
+ <div class="factrow"><span id="location"></span><span id="origin"></span><span id="check"></span></div>
+ <section class="story" id="plaza" hidden>
+   <div class="storygrid">
+    <div><p class="kicker">At the station</p>
+     <h2>How tall is the sign?</h2>
+     <p>Follow the paving joints to the horizon. With an estimated camera height of 1.61 m, the base sits about 18 m away. The top works out at 11.88 m. Changing the assumed camera and horizon puts that estimate between 9.9 and 14.2 m.</p>
+     <p>Walk right up to the directory and press <kbd>E</kbd> to choose the west footbridge. Over six simulated minutes all 27 walkers crossed the doors. Their closest recorded spacing was 68 cm from centre to centre.</p>
+     <p>Look out for four pairs travelling together. They leave the hall as the regional trains stop. In 40 arrivals with someone standing in the doorway, both companions cleared the entrance during the 26-second stop.</p>
+     <a href="station.json">See the paving measurements, walks and arrivals</a>
+    </div>
+    <a href="directory.webp"><img src="directory.webp" width="960" height="540" loading="lazy" alt="Directory seen from the forecourt after walking up to it"></a>
+   </div>
+ </section>
+ <aside class="return" id="station" hidden><h2>Back to the hall</h2><p id="route"></p></aside>
+ <section class="story" id="banks" hidden>
+   <p class="kicker">A request from Nadia</p>
+   <h2>Two birds and a ship</h2>
+   <p>Start at either bank. Walk ahead until you can press <kbd>E</kbd> to listen. Keep the same game going and use the phone map to find the other bank. Nadia sends the mix to Radio after the second stop.</p>
+   <div class="listen">
+    <article><a href="../../../play-0.4.0.html?start=lake"><img src="lake-start.webp" alt="Gathering by the six posts on the edge of Sidi Boughaba" loading="lazy">Start at the lake</a><audio controls preload="none" aria-label="Bird calls from the reeds" src="reeds.mp3"></audio></article>
+    <article><a href="../../../play-0.4.0.html?start=breakwater"><img src="breakwater-start.webp" alt="The path leading out above the breakwater" loading="lazy">Start at the breakwater</a><audio controls preload="none" aria-label="Waves and a ship whistle" src="waves.mp3"></audio></article>
+    <article><a href="mix.mp3"><img src="breakwater-view.webp" alt="View over the rocks from the edge of the path" loading="lazy">Hear Nadia’s mix</a><audio controls preload="none" aria-label="A duet of birds, ship and surf" src="mix.mp3"></audio></article>
+   </div>
+   <p class="quiet">All three excerpts use the game’s own synthesized sounds. The mix layers two bird calls over breaking waves and a whistle. The tests for both orders used saved positions between banks. <a href="shore.json">Inspect the checks</a>.</p>
+   <div class="heading">
+    <h3>The lake and the breakwater</h3>
+    <div class="tools">
+     <select id="bank" aria-label="Shoreline viewpoint">
+      <option value="east">Six posts</option><option value="west">West bank</option><option value="dusk">Dusk</option><option value="inlet">River mouth</option><option value="head">End of the breakwater</option>
+     </select>
+     <button id="eye" aria-pressed="true">First person</button>
+    </div>
+   </div>
+   <div class="twoup">
+     <figure><a id="old"><img alt="Earlier terrain at the selected viewpoint" loading="lazy"></a><figcaption>Before · earlier shoreline</figcaption></figure>
+     <figure><a id="new"><img alt="Revised shoreline at the selected viewpoint" loading="lazy"></a><figcaption>After · revised shoreline</figcaption></figure>
+   </div>
+   <p class="quiet">Same map positions, facing and clock. Eye height follows the ground. At the lake the earlier shore varied by 14.68 m. All 12,825 checkpoints now meet the water at the same height. All 23,613 road-height samples on the main drive stayed unchanged. At the river mouth, look for walkers and the new rock armour.</p>
+ </section>
+ <section class="story" id="keeper" hidden>
+   <p class="kicker">On the morning round</p>
+   <h2>Zina and Nougat</h2>
+   <p>Follow the pair along the beach. The keeper stops for a photo when you greet him. Step back from the lead rope to fit both animals in the frame. The camera pauses time while you compose.</p>
+   <div class="listen">
+    <a href="caravan-water.webp"><img src="caravan-water.webp" alt="Brahim leading the two dromedaries along the beach" loading="lazy"></a>
+    <a href="caravan-saddle.webp"><img src="caravan-saddle.webp" alt="The two saddles and their woven panels" loading="lazy"></a>
+    <a href="caravan-halter.webp"><img src="caravan-halter.webp" alt="Looking along the lead from the keeper’s hand" loading="lazy"></a>
+   </div>
+   <p class="quiet">The pair follow a 165 m loop on clear days. A walking check reached the keeper, greeted him twice, saved and reopened the encounter. It also tested the orbit at 48 positions. <a href="caravan-pose.webp">See the greeting</a> or <a href="keeper.json">read the checks</a>.</p>
+ </section>
+ <section class="story" id="nassim" hidden>
+   <p class="kicker">Beyond the breakers</p>
+   <h2>The whistle at Bab Jdid</h2>
+   <p>Look out for the blue hull. Nassim rocks with the swell. Wave near the boat, then use the phone map in that game to reach Bab Jdid · Terrace. See <a href="?image=25">the gate</a> for directions. Omar remembers which you visited first.</p>
+   <div class="listen">
+    <a href="trawler-approach.webp"><img loading="lazy" src="trawler-approach.webp" alt="The trawler about twenty metres away at sunset"></a>
+    <a href="trawler-bow.webp"><img loading="lazy" src="trawler-bow.webp" alt="Black tyres and painted hull alongside the swimmer"></a>
+    <a href="trawler-water.webp"><img loading="lazy" src="trawler-water.webp" alt="The player swimming in third person beside the boat"></a>
+   </div>
+   <p class="quiet">The swim started on the boardwalk. A second walk went up the stairs. Saved positions let us try both orders and greet the boat twice. <a href="boat.json">Read the swim and conversation checks</a>.</p>
+ </section>
+ <div class="jump"><a href="#all">Browse the photographs ↓</a> <a id="another"></a></div>
+</div>
+<section id="all" class="library">
+ <div class="wrapper">
+   <p class="kicker">Places and details</p>
+   <h2>Kénitra to the Atlantic</h2>
+   <p>Choose a photograph or use the left and right arrow keys. Each comparison leads to a playable place. You can visit the same spots again at another time of day.</p>
+   <div id="grid"></div>
+   <details id="method">
+    <summary>Photo credits and camera settings</summary>
+    <p>Each picture links to its Wikimedia Commons file and license. The web copies preserve the whole frame, apply the recorded orientation, scale down to fit and use WebP compression. The original licenses apply to the copies. No endorsement is implied.</p>
+    <p>Eleven photographs have a position from the file or Commons. A position can describe the subject, the camera or a nearby place. All headings and camera heights are estimates. The offset measures the game start’s horizontal distance from the tag, using the local Kénitra map.</p>
+    <p>Fourteen files include a 35 mm equivalent lens. The game uses its diagonal field of view. In the comparisons the window follows the picture’s shape. Your desktop may show different edges. Wipe compares those two full frames with a sliding divider. It does not align or warp them.</p>
+    <p>The game images are software renders from the walking checks, with the controls hidden. Each check switched to third person and moved while protecting four populated saves. Weather, the clock and traffic advance while you play. These pictures are separate from the older <a href="../field/">street-camera drives</a>.</p>
+    <p><a href="walk.json">All sources, license links and test results</a> · <a href="../report.html#check-12">Neighborhood coverage</a> · <a href="../#sources">Map and game credits</a></p>
+   </details>
+ </div>
+</section>
+</main>
+<footer><div class="wrapper"><span>Kenitra GTA</span><a href="../">Field guide</a><a href="../#privacy">Privacy</a><a href="../session.html">Share a correction</a></div></footer>
+</body>
+</html>

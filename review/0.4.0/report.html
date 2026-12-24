@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d2129">
+  <meta name="description" content="Kenitra GTA v0.4.0 playtest results. Follow the controls, see the fixes, inspect the release checks and plan a local playtest.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Playtest notebook · Kenitra GTA</title>
+  <link rel="icon" href="city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="release.css">
+  <link rel="stylesheet" href="report.css">
+  <script type="module" src="release.js"></script>
+  <script type="module" src="report.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the report</a>
+<header>
+  <div class="mast">
+    <a href="./" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Playtests">
+      <a href="./">Field guide</a>
+      <a href="#roadmap">30 checks</a>
+      <a href="#matrix">Browsers</a>
+      <a href="#local">Local tests</a>
+      <a href="#issues">Known issues</a>
+    </nav>
+    <a class="action play" href="../../play-0.4.0.html">Play now <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="cover">
+    <div class="wrapper opening">
+      <div>
+        <p class="label">Public preview &nbsp; / &nbsp; v0.4.0</p>
+        <h1>Playtest <em>notebook.</em></h1>
+        <p class="intro">Can you change cars twice, drive to the river and walk the last stretch in the jacket you picked at the station? Follow one player from the fitting room to the Sebou.</p>
+        <a class="action play" href="./#journey">Watch the full trip <span aria-hidden="true">↗</span></a>
+        <p class="hardware">Automated runs · Local reviews pending</p>
+      </div>
+      <figure class="premiere">
+        <a class="expand" href="media/new-angle.webp"><img src="media/new-angle.webp" width="1024" height="576" alt="A scooter gives way as the player enters the turquoise hatchback"></a>
+        <figcaption>Change of cars on Avenue Al Qadissia · 00:30</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrapper band" id="changes">
+    <div class="folio"><p class="label">01 &nbsp; / &nbsp; What changed</p><a href="../0.3.7/">Previous release ↗</a></div>
+    <h2>Keep the door in view.</h2>
+    <p class="lead">A rider stopped to let the player in. From shoulder height, the helmet hid the open door. The camera now rises if traffic is close to the side you're using, then settles behind the car.</p>
+    <div class="pair">
+      <figure>
+        <a class="expand" href="media/old-angle.webp"><img src="media/old-angle.webp" width="1088" height="612" alt="A waiting rider fills most of the old view of the left door"></a>
+        <figcaption>Earlier rehearsal · At shoulder height</figcaption>
+      </figure>
+      <figure>
+        <a class="expand" href="media/new-angle.webp"><img src="media/new-angle.webp" width="1024" height="576" alt="New camera looking down at the player and the open driver's door with the rider in the foreground"></a>
+        <figcaption>Release footage · Same location, new camera height</figcaption>
+      </figure>
+    </div>
+    <div class="notes">
+      <article>
+        <h3>The oncoming bus</h3>
+        <p>At 40 km/h, an early camera check mistook a bus in the next lane for an obstacle in front of the lens. The largest step between frames at this spot fell from 3.57 m to 0.46 m. Both recordings use the same steering and vehicle positions.</p>
+        <a href="./#bus">See the pass at quarter speed ↗</a>
+      </article>
+      <article>
+        <h3>The narrow turn</h3>
+        <p>A van entering Diouri at a shallow angle could trap the car on the last paid job. The braking check now accounts for the front corner of the van. The same merge ran at 6,380 different combinations of timing and traffic phase.</p>
+        <a href="data/tests.json">See the test runs</a>
+      </article>
+      <article>
+        <h3>The first step</h3>
+        <p>When the camera started right on top of the character at Rue Ibn Tammam, a shoulder could cover the street. The camera now moves clear of the player before the full figure appears. Turning or dragging leaves the photo drive.</p>
+        <a href="./#checks">Compare the street views ↗</a>
+      </article>
+    </div>
+    <div id="cab" class="subsection">
+      <p class="label">Camera replay &nbsp; / &nbsp; 24 frames per second</p>
+      <h3>Through the roof and into the driver’s seat</h3>
+      <p>Watch the hands as the dashboard appears. The old lens caught a strip of trim across the wheel. In the revised game the road keeps moving while the wheel and mirrors come into view from the driver’s eye position.</p>
+      <div id="cabTools" hidden>
+        <div role="group" aria-label="Camera change">
+          <button type="button" aria-pressed="true" data-cut="0">Into the cockpit</button>
+          <button type="button" aria-pressed="false" data-cut="1">Back to chase</button>
+        </div>
+        <div class="cabTrack">
+          <button id="cabBack" type="button" aria-label="Previous frame">←</button>
+          <input id="cabFrame" type="range" min="0" max="20" value="15" step="1" aria-label="Replay frame">
+          <button id="cabNext" type="button" aria-label="Next frame">→</button>
+          <output id="cabTime" for="cabFrame">Frame 1879</output>
+        </div>
+      </div>
+      <div class="pair">
+        <figure>
+          <a class="expand" href="media/cab/before-1879.webp"><img src="media/cab/before-1879.webp" loading="lazy" alt="Original switch into the car on Diouri" width="640" height="360"></a>
+          <figcaption>Earlier build <span></span></figcaption>
+        </figure>
+        <figure>
+          <a class="expand" href="media/cab/after-1879.webp"><img src="media/cab/after-1879.webp" loading="lazy" alt="Revised switch into the car on Diouri" width="640" height="360"></a>
+          <figcaption>Revised build <span></span></figcaption>
+        </figure>
+      </div>
+      <p class="fine">Move the slider or use the arrows. Each percentage shows how much of the image changed sharply since the previous frame. We counted pixels where the average colour change exceeded 55 on a scale of 255. These two development replays used the same controls and world camera path. <a href="data/switch.json">Inspect the 42 frame pairs</a>.</p>
+    </div>
+    <div class="fitting">
+      <div class="wardrobe">
+        <figure><img src="media/look-original.webp" width="480" height="640" loading="lazy" alt="Original teal shirt and backpack"><figcaption>First look</figcaption></figure>
+        <figure><img src="media/look-hair.webp" width="480" height="640" loading="lazy" alt="A different face with a side fringe"><figcaption>Hair and face</figcaption></figure>
+        <figure><img src="media/look-outfit.webp" width="480" height="640" loading="lazy" alt="Dark jacket, jeans and sienna boots"><figcaption>Outfit</figcaption></figure>
+        <figure><img src="media/look-face.webp" width="480" height="640" loading="lazy" alt="The saved face with sunglasses"><figcaption>Details</figcaption></figure>
+      </div>
+      <article>
+        <h3>One character, both doors</h3>
+        <p>The editor can share the city’s graphics context. The test saved this look, orbited the car, drove, braked, reversed, reset and stepped outside. The longer trip also visited Hiba, climbed a bench and met Omar.</p>
+        <p>An early test found fingers passing through the armrest and a watch catching the wheel. The revised motion lifts the near hand and draws the wrists back. We checked both doors across two body types and seven outfits, then measured both hands at 280 steering positions. Holding the wheel against its stops uncovered an 8 mm gap. The driver now leans into the turn. In 3,656 more poses at 24, 60 and 120 Hz, the knuckles stayed within a millimetre of their targets.</p>
+        <p><a href="data/startup.json">Editor inputs</a> · <a href="data/pose.json">Clearance and posture</a> · <a href="data/journey.json">Trip log</a></p>
+      </article>
+    </div>
+    <div class="subsection">
+      <h3>From a walk to a sprint</h3>
+      <p>The old action pulled both shoes in at once when the player stopped. Each shoe now keeps its point on the ground until it lifts. We recorded the same character on the same line outside the station before and after the change. The camera stays 4.10 m away. Both takes turn on the same input frame.</p>
+      <p><a href="encounters/">Rear view</a> · <a href="encounters/?clip=side">Side view</a> · <a href="encounters/#testing">Shoe and steering checks</a></p>
+    </div>
+    <div class="subsection">
+      <h3>Keep the speed display visible</h3>
+      <p>The steering wheel used to hide the speed. Moving the display above the centre vents keeps the digits visible even when the driver’s arms cross the dials. We checked the speed, units and gear with the wheel straight, at both stops, <a href="media/dash-forward.webp">accelerating</a> and <a href="media/dash-reverse.webp">reversing</a> on three screen shapes.</p>
+      <div class="pair">
+        <figure>
+          <a class="expand" href="media/dials-old.webp"><img src="media/dials-old.webp" loading="lazy" width="1280" height="720" alt="The wheel hides the digital speed display"></a>
+          <figcaption>After moving the column</figcaption>
+        </figure>
+        <figure>
+          <a class="expand" href="media/dials-new.webp"><img src="media/dials-new.webp" loading="lazy" width="1280" height="720" alt="The display above the centre vents reads zero kilometres per hour in neutral"></a>
+          <figcaption>Above the centre vents · <a href="media/steering.webp">Full right lock</a></figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="subsection" id="hatch">
+      <h3>A single sweep in the rain</h3>
+      <p>The old rear window had a second wiper baked into the glass. The new blade crosses the pane while the car is occupied and parks when the driver gets out. On a wet run from Gare, watch the red strip at the top of the window and the white lights on either side of the plate.</p>
+      <div class="pair">
+        <figure>
+          <a class="expand" href="media/rear-brake.webp"><img src="media/rear-brake.webp" loading="lazy" width="1280" height="720" alt="The hatchback slowing on wet asphalt, with the high brake strip lit"></a>
+          <figcaption>Braking · <a href="media/rear-drive.webp">Before the driver brakes</a></figcaption>
+        </figure>
+        <figure>
+          <a class="expand" href="media/rear-reverse.webp"><img src="media/rear-reverse.webp" loading="lazy" width="1280" height="720" alt="The rear lights turn white in reverse outside the station"></a>
+          <figcaption>In reverse · <a href="media/before-wipe.webp">In the cockpit</a> · <a href="media/cabin.webp">Half a second later</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="conditions" class="cinema">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">02 &nbsp; / &nbsp; Clock and weather</p><a href="data/weather.json">Four route logs</a></div>
+      <h2>Same road, different days.</h2>
+      <p class="lead">Each run starts with a walk to Café Atlas and back. The player then drives to the river and Mehdia. Choose a stop to compare all four runs on Low graphics at 1280 × 720.</p>
+      <div class="stops" role="group" aria-label="Compare the same place" hidden>
+        <button data-place="station" aria-pressed="true">Station</button>
+        <button data-place="approach-cafe" aria-pressed="false">Walk to the café</button>
+        <button data-place="road-450" aria-pressed="false">Coast road</button>
+        <button data-place="mehdia" aria-pressed="false">Mehdia</button>
+      </div>
+      <div class="weather pair">
+        <figure><a class="expand" href="media/low-0-station.webp"><img src="media/low-0-station.webp" width="1280" height="720" loading="lazy" alt="Station on a clear summer day"></a><figcaption>Summer · Clear noon</figcaption></figure>
+        <figure><a class="expand" href="media/low-1-station.webp"><img src="media/low-1-station.webp" width="1280" height="720" loading="lazy" alt="Station on a Ramadan night"></a><figcaption>Ramadan · Clear night</figcaption></figure>
+        <figure><a class="expand" href="media/low-2-station.webp"><img src="media/low-2-station.webp" width="1280" height="720" loading="lazy" alt="Fog around the station at the start of the morning drive"></a><figcaption>Ordinary day · Morning fog</figcaption></figure>
+        <figure><a class="expand" href="media/low-3-station.webp"><img src="media/low-3-station.webp" width="1280" height="720" loading="lazy" alt="Rain on the road by the station on Eid"></a><figcaption>Eid · Rain at noon</figcaption></figure>
+      </div>
+      <p class="footnote">Captions give the starting conditions. The game clock keeps running. These tests used real controls in a software WebGL renderer, with selected frames drawn at each stop. The seasons and opening hours are artistic approximations.</p>
+    </div>
+  </section>
+  <section id="roadmap" class="wrapper band">
+    <div class="folio"><p class="label">03 &nbsp; / &nbsp; Progress</p><a href="#local">Help test the city ↓</a></div>
+    <h2>All 30 checks.</h2>
+    <p class="lead">Each entry names what you can try, which evidence we have and where the test ends. A scripted run can show that a trip is possible. Only players can tell us whether the streets feel familiar or a second lap is worth taking.</p>
+    <div id="find" hidden>
+      <label>Search checks<input type="search" id="query" placeholder="Car, wedding, rooftop…" autocomplete="off"></label>
+      <label>Show<select id="scope">
+        <option value="">All checks</option>
+        <option value="tested">Automated run</option>
+        <option value="local">Needs players</option>
+        <option value="partial">More work</option>
+      </select></label>
+      <button id="show" type="button">Expand all</button>
+      <output id="count" aria-live="polite"></output>
+    </div>
+    <div class="checks">
+      <details id="check-01" data-status="partial">
+        <summary><span class="number">01</span><span>Station drive and camera</span><small>More work</small></summary>
+        <div>
+          <p>Start at the taxi rank outside Gare de Kénitra, turn onto Diouri and return past the station. An earlier set of 104 browser checks covered ordinary play, cameras, dragging, walking, late photos and recovery from failed requests. The photo renderer matched all 127 supplied views at rest and 119 street captures under throttle, including three starts from rest.</p>
+          <p>Watch the billboard as the hatchback turns onto Diouri. The chase camera checks every edge as you go by. With the same steering, the biggest step beside it fell from 1.70 m to 0.46 m on the keyboard lap and from 1.43 m to 0.60 m in cruise. A separate check covered 39,504 positions parallel to the sign and 55,594 orbit positions.</p>
+          <p>Two west-facing photographs taken seven seconds apart in October 2026 give another angle on the train monument. Both are playable in 3D. We walked out of both views on High and Low, then changed viewpoint and rotated the camera. The photos are available in the guide.</p>
+          <p>On Rue Jamal Eddine Al Afghani, follow the steps in the right wall past the meter box. The villa balcony projects over the garden. Look left for the twin diamond panels by the school. Those details come from overlapping street views taken in 2018. The rear elevations on Al Maamora are estimates.</p>
+          <p class="limit">Street geometry and photo playback are separate. With a source held back, every one of the 113 comparisons differed. Views 5 and 8 are estimates, 77 plots lack a matched frontage, and local recognition is still open.</p>
+          <div class="links"><a href="./#driving">Station lap</a><a href="diouri.html#turn-lap-592-step">Sign on Diouri</a><a href="west.html">October photos</a><a href="../../play-0.4.0.html?start=dusk">Walk at dusk</a><a href="data/controls.json">Browser checks</a><a href="./#network">Slow and missing photos</a><a href="./#pixels">Pixel tests</a><a href="data/native.json">Both directions</a><a href="./#turn">116 camera pairs</a><a href="compare/">266 views</a><a href="compare/?view=k346&amp;mode=update">Stepped wall</a><a href="compare/?view=k351&amp;mode=swipe">Villa balcony</a><a href="compare/?view=k352&amp;mode=update">School gates</a><a href="field/?camera=5">Diouri · 5</a><a href="field/?camera=8">Al Qadissia · 8</a></div>
+        </div>
+      </details>
+      <details id="check-02" data-status="tested">
+        <summary><span class="number">02</span><span>Rue Al Jahid and return streets</span><small>Automated run</small></summary>
+        <div>
+          <p>The first leg follows the mapped streets to the Sebou. The route in the issue is about 1.73 km. The driving guide covers about 1.79 km from the parked car to the selected arrival point. The return router respects the mapped one-way directions.</p>
+          <p class="limit">Buildings outside the station study use more estimates. The atlas separates disconnected links and roads outside the main return circuit.</p>
+          <div class="links"><a href="data/motion.json">Outward and return legs</a><a href="data/network.json">Street gaps</a><a href="city/">Inspect the map</a></div>
+        </div>
+      </details>
+      <details id="check-03" data-status="local">
+        <summary><span class="number">03</span><span>Car handling</span><small>Needs players</small></summary>
+        <div>
+          <p>Brake before the junction, try the handbrake and change to the cockpit. The car has steering lag, grip limits, weight transfer, working suspension, a rear view and collision feedback. The tests cover steering, braking and spring recovery.</p>
+          <p class="limit">Give five people ten minutes without a goal. Record who voluntarily takes another lap. The target is at least three.</p>
+          <div class="links"><a href="./#lap">See one lap</a><a href="#cab">Cockpit replay</a><a href="data/tests.json">Handling checks</a><a href="#local">Run the test</a></div>
+        </div>
+      </details>
+      <details id="check-04" data-status="tested">
+        <summary><span class="number">04</span><span>The same character at the river</span><small>Automated run</small></summary>
+        <div>
+          <p>Create a face, choose hair, clothing, shoes and accessories. Walk, run, sprint, jump, climb and orbit. The test greeted Hiba, climbed onto a bench, changed vehicles twice from opposite sides and met Omar on the bank in the original outfit.</p>
+          <div class="snapshots">
+            <figure><a class="expand" href="media/transfer.webp"><img src="media/transfer.webp" width="800" height="450" loading="lazy" alt="Red hatchback with its right door open on Avenue Al Qadissia"></a><figcaption>The player steps out on the pavement side.</figcaption></figure>
+            <figure><a class="expand" href="media/exit.webp"><img src="media/exit.webp" width="800" height="450" loading="lazy" alt="The same character standing beside the red hatchback"></a><figcaption>The door has closed and the walking camera has taken over.</figcaption></figure>
+          </div>
+          <p class="limit">The two changes were continuous. In a separate test, 4,872 samples checked the moving character against the car’s roof, pillars and sill. This sample does not cover every street and outfit combination.</p>
+          <div class="links"><a href="./#journey">Trip and timeline</a><a href="data/journey.json">Current journey data</a><a href="data/character.json">Earlier browser checks</a><a href="data/pose.json">Door measurements</a></div>
+        </div>
+      </details>
+      <details id="check-05" data-status="local">
+        <summary><span class="number">05</span><span>Recognising the city</span><small>Needs players</small></summary>
+        <div>
+          <p>Judge the station silhouette, lattice, doors, platform access, train monument and shopfronts. The station study uses four calibrated views and shared points. Proportions, materials and occluded faces still involve judgement.</p>
+          <p><a href="reference/?image=8">Compare the east forecourt at dusk</a>. The paving lines in Fauve’s photograph helped place the directory and palms. Nineteen simulated pedestrians used the doors over six minutes. From <a href="reference/?image=10">the rail views</a>, four walks crossed the footbridge to within 73 cm of the hall pin.</p>
+          <p class="limit">Five people familiar with Kénitra need to name the starting point and reach the river with no map. Log first guesses and wrong turns before offering help.</p>
+          <div class="links"><a href="recognition.html">Thirty-second clip</a><a href="#local">Facilitator notes</a></div>
+        </div>
+      </details>
+      <details id="check-06" data-status="partial">
+        <summary><span class="number">06</span><span>Streaming to the coast</span><small>More work</small></summary>
+        <div>
+          <p>The game builds the nearby streets and scenery as the car moves. Three return trips recorded 298 browser samples without an impact. A second test logged 140,810 frames over 69.89 km at 24 updates per second, with no collisions. At the third station return, sharing resources for clothes and cars and revising shadows reduced the live WebGL buffer count from 7,645 to 4,811. The count still rose across the three arrivals.</p>
+          <p>The ground mesh also passed 742,396 height comparisons on 14,764 tile boundaries. That includes 62 joins where one side has finer triangles than the other. No measured mismatch in the model exceeded 1 mm.</p>
+          <p class="limit"><span id="frozen-resources">With the scene frozen, four returns to the station each showed 99 geometries, 54 textures and 702 WebGL buffers. The JavaScript heap measured 409–410 MiB at those stops. The process used 606–1473 MiB in total. All 70,272 ground checks passed.</span> Those counts cannot rule out leaks or prove that every frame is free of holes.</p>
+          <div class="links"><a href="coast.html">Inspect the coastal drive</a><a href="coast.html#savings">Nine arrivals compared</a><a href="data/coast.json">Browser samples</a><a href="data/motion.json">Software run</a><a href="data/edges.json">Terrain edges</a></div>
+        </div>
+      </details>
+      <details id="check-07" data-status="tested">
+        <summary><span class="number">07</span><span>Mehdia on foot</span><small>Automated run</small></summary>
+        <div>
+          <p>Park at Mehdia, leave the car, walk to the break and return to the lot. The beach has breaking waves, a surf hut, swimming, volleyball and a café with walkable stairs. Summer brings additional spectators and umbrellas.</p>
+          <p>On the <a href="reference/?image=29">morning walk</a>, catch up with Brahim and the two dromedaries. Press E to ask for a pause and Q to frame a photo. Their feet follow the slope, and the keeper stops if you step into the path.</p>
+          <p>From <a href="reference/?image=30">the boardwalk</a>, the swimming test reached a fishing boat, stopped at the hull and backed out. Nassim rocks with the waves. Wave to hear a clue from Omar, then follow the map to Bab Jdid · Terrace.</p>
+          <p>Compare <a href="reference/?image=27#banks">the earlier and revised shore</a> at three lake views and two breakwater views. The water used to climb the bank. Terrain now meets it at a single height, without changing any road heights sampled on the main drive.</p>
+          <p class="limit">The coast follows mapped contours with a modelled beach profile. Props and businesses are fictional. The ability of a newcomer to find the car unaided still needs observation.</p>
+          <div class="links"><a href="../../play-0.4.0.html?start=beach">Beach parking</a><a href="../../play-0.4.0.html?start=surf">Surf school</a><a href="media/morning.webp">At the break</a><a href="media/terrace.webp">Café terrace</a></div>
+        </div>
+      </details>
+      <details id="check-08" data-status="tested">
+        <summary><span class="number">08</span><span>Traffic and crossings</span><small>Automated run</small></summary>
+        <div>
+          <p>Red taxis, buses, vans and scooters share the streets with vendors and pedestrians. Two half-hour rush simulations each tracked 1,497 vehicles. Neither reported persistent gridlock or vehicle overlaps. A separate junction suite varied approach times, traffic and weather.</p>
+          <p>On the fourth departure from the station, our guided car clipped a van as two lanes merged. The guide now checks where both lanes will meet, even as our car slows down. In the van replay the car started braking 24 m earlier. The old rule produced 12 overlaps, nine of them impacts, in 1,540 trials. The fix cleared all 1,540 and passed a wider test of 24,400 starts.</p>
+          <p>During “The first flag” a scooter swerved around a parked car across the avenue and stopped beside the teal car. The player waited more than a minute. Drivers now make room across the centre line only for a pass that needs it. The old path blocked 190 of 370 departures. After the fix all 370 cleared the bays. Another test checked 197,620 vehicle placements for contact with the parked cars, including bus tails on the bend.</p>
+          <p>Two return routes from La Cigogne and Khabbazate stalled on the right into Al Qadissia. The guided car now follows a wider bend and keeps going once its rear is clear of the crossing. Both routes reached the station. All 26,004 tests on the three approaches to this junction finished without a collision, overlap or timeout.</p>
+          <p>A bus needs both same-direction lanes as it turns. Its tail swept up to 1.17 m beyond the dashed divider in 88 timed turns. A car waiting in the inner lane made the bus pause in 104 of 184 additional tests. Each time it finished the turn after the car moved.</p>
+          <div id="merge" hidden>
+            <div class="mergeControls">
+              <label for="otherVehicle">Outer lane</label>
+              <select id="otherVehicle">
+                <option value="van">Van</option><option value="bus">Bus</option><option value="compact">Hatchback</option>
+                <option value="taxi">Taxi</option><option value="scooter">Scooter</option>
+              </select>
+              <button id="brakePoint" type="button">First brake</button>
+              <button id="meetPoint" type="button">Lane merge</button>
+            </div>
+            <div class="pair">
+              <figure><h3>Earlier rule</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+              <figure><h3>Revised rule</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+            </div>
+            <div class="mergeTime">
+              <input id="mergeStep" aria-label="Time after departure" type="range" min="0" max="180" value="147" step="1">
+              <output id="mergeClock" for="mergeStep"></output>
+            </div>
+            <p class="fine" id="mergeReadout"></p>
+            <p class="fine">Move the slider to follow the orange car and the blue vehicle. Both plots use the same scale and clock. Each grid line marks five metres along the avenue. Outlines show the collision boxes. The dashed tracks show the last two seconds. A run freezes on impact.</p>
+          </div>
+          <h3>Leaving the river after the race</h3>
+          <p>We left a van on Rue Al Jahid, came back in the gold car and got out. A passing hatchback stopped against our rear bumper. The game still offered to drive to the festival, but the car could not move.</p>
+          <p>Drivers now check the space beside both parked vehicles and finish the pass on the side they chose. In the first test, 202 of 1,417 starts led to an overlap. All 1,417 passed on the new line. The wider test covered 126,095 starts on dry and wet roads, including starts without the van. Every guided car reached 26 m without contact.</p>
+          <div id="riverPass" hidden>
+            <div class="mergeControls">
+              <button id="riverStart" type="button">Start of pass</button>
+              <button id="riverAlong" type="button">Alongside</button>
+              <button id="riverBoard" type="button">Back at the wheel</button>
+              <button id="riverEnd" type="button">Departure</button>
+            </div>
+            <div class="pair">
+              <figure><h3>Where we got stuck</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+              <figure><h3>Passing on the left</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+            </div>
+            <div class="mergeTime">
+              <input id="riverStep" aria-label="Time in the passing test" type="range" min="0" max="236" value="0" step="1">
+              <output id="riverClock" for="riverStep"></output>
+            </div>
+            <p class="fine" id="riverResult"></p>
+            <p class="fine">The first plot shows the stopped cars from the campaign. Move the slider to follow a controlled replay in the second plot. Blue marks the passing hatchback, white the parked van and gold the player. The grid is spaced every two metres. The view follows the gold car as it leaves.</p>
+          </div>
+          <h3 id="diouriPass">Room for two on Diouri</h3>
+          <p>After the Maamora sprint, we left the first car in the lane towards the river. On the way back in another car, the guide stopped opposite it. A compact coming the other way had begun to pass. We watched both cars wait for 70 seconds in two campaign runs.</p>
+          <p>Traffic had already shifted 1.2 m to the right to make room for that pass. The guide now follows the same line. Move the slider to compare the two approaches, or jump to the moment the cars meet.</p>
+          <div id="diouriReplay" hidden>
+            <div class="mergeControls">
+              <button type="button" id="meetApproach">Approach</button>
+              <button type="button" id="meetPass">Passing</button>
+              <button type="button" id="meetClear">Clear of the car</button>
+            </div>
+            <div class="pair">
+              <figure><h3>Before · in the middle of the lane</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+              <figure><h3>Now · keeping right</h3><svg aria-hidden="true"></svg><figcaption></figcaption></figure>
+            </div>
+            <div class="mergeTime">
+              <input id="meetStep" aria-label="Time on Rue Mohamed Diouri" type="range" min="28" max="82" step="1" value="56">
+              <output id="meetClock" for="meetStep"></output>
+            </div>
+            <p class="fine" id="meetResult"></p>
+            <p class="fine">A short replay at night, starting just after a scooter took the lead. Gold goes right towards the station. Blue goes left towards the Sebou. Red stays parked. Dots trace the driven paths, sampled ten times per second. The precise meeting point depends on the traffic.</p>
+          </div>
+          <p class="limit">The routes and signal phases are designed for the game. Traffic density and waiting times have not been measured on the real streets.</p>
+          <div class="links"><a href="data/merge.json">Merge replays</a><a href="data/parking.json">River tests</a><a href="data/station-bays.json">Station bays</a><a href="data/diouri-pass.json">Diouri replay</a><a href="diouri.html#turn">Lane clearance</a><a href="west.html#traffic">Inside the van</a><a href="data/rush.json">Dry rush hour</a><a href="data/rain.json">Rain at night</a><a href="data/tests.json">Junction runs</a></div>
+        </div>
+      </details>
+      <details id="check-09" data-status="local">
+        <summary><span class="number">09</span><span>Weather, seasons and observances</span><small>Needs players</small></summary>
+        <div>
+          <p>The clock changes lighting, crowds, businesses and sound. Rain changes braking, wets streets and moves beachgoers out of the open. Low-quality runs covered walking, the river and the coast in daylight, darkness, fog and rain.</p>
+          <p class="limit">Ramadan nights, Eid, summer rhythms and calls to prayer are approximations. Local review of timing, recording choice and context is pending. Radio settings include an independent switch for the call.</p>
+          <div class="links"><a href="#conditions">Compare four runs</a><a href="data/weather.json">Route evidence</a></div>
+        </div>
+      </details>
+      <details id="check-10" data-status="local">
+        <summary><span class="number">10</span><span>Where’s the uncle?</span><small>Needs players</small></summary>
+        <div>
+          <p>Tap the horn twice at the station. Wait for the van, regroup and follow the wedding cars to the family photograph. The uninterrupted run finished in 14 min 47 s. The late run ended with a night postcard. Other tests took a wrong turn, restarted and handed the lead to Hiba.</p>
+          <p class="limit">Can four of five first-time players bring a follower back without help? The answer needs an observed session.</p>
+          <div class="links"><a href="media/wedding.webp">Family photo</a><a href="data/convoy.json">Shared wedding run</a><a href="data/stories.json">Five wedding runs · spoilers</a></div>
+        </div>
+      </details>
+      <details id="check-11" data-status="local">
+        <summary><span class="number">11</span><span>District boundaries and access</span><small>Needs players</small></summary>
+        <div>
+          <p>The provisional 178.41 km² area includes 41 mapped place labels. Tests covered 656 district drives, 172 two-way walking legs across two conditions, 92 neighbourhood boundaries and pedestrian links on bridges. The atlas marks known gaps.</p>
+          <p class="limit">Boundaries, sidewalk continuity and place names still need local agreement. Many roads lack separately mapped pavements. Check the mapped and estimated layers before judging a shortcut.</p>
+          <div class="links"><a href="city/">Coverage atlas</a><a href="data/districts.json">Drive results</a><a href="city/#crossings">Try a crossing</a><a href="data/paths.json">Walking tests</a><a href="data/connections.json">Crossings and road ends</a></div>
+        </div>
+      </details>
+      <details id="check-12" data-status="local">
+        <summary><span class="number">12</span><span>Neighbourhood character</span><small>Needs players</small></summary>
+        <div>
+          <p>Each of 41 district boards has two credited street photos with matching in-game views, an arrival point and a local activity. Explore stalls, football, different shopfronts, street sounds and the fictional rivalries.</p>
+          <p>The <a href="reference/#all">photo walk</a> pairs 30 more sources with playable 3D views. Eleven have location data and 14 have lens metadata. Where a start moves to dry land or another street, the comparison gives its distance from the recorded location.</p>
+          <p class="limit">The images show particular streets at specific dates. Local players should flag names, jokes, everyday details and things they expect to see but cannot find.</p>
+          <div class="links"><a href="city/#notes">Street boards</a><a href="city/recognise.html">Five blind views</a></div>
+        </div>
+      </details>
+      <details id="check-13" data-status="tested">
+        <summary><span class="number">13</span><span>Interiors and transactions</span><small>Automated run</small></summary>
+        <div>
+          <p>Visit the garage, apartment, café, market, clothing shop, studio and gym. Sit, order a coffee, change clothes and return to the same parked car. Take the stairs to the terrace in Mehdia or try the rooftop route near the station.</p>
+          <p>On <a href="diouri.html#terrace">Café Zhar’s terrace</a>, the awning shelters three tables. Two gaps in the wind screens stay open to pedestrians. In rain, four customers sat inside at 9 am. During Ramadan we recorded none at 3 pm and four at 10 pm.</p>
+          <p>The <a href="data/diouri.json">chair check</a> approached each of 42 seats across town from both sides, ordered once for 9 DH and stood up. A walk from the station to the café covered 315 m.</p>
+          <p class="limit">Entry is available at selected doors. Many shopfronts and private buildings remain scenery.</p>
+          <div class="links"><a href="../../play-0.4.0.html?start=home">Apartment</a><a href="../../play-0.4.0.html?start=roof">Roof stairs</a><a href="media/coffee.webp">Coffee stop</a></div>
+        </div>
+      </details>
+      <details id="check-14" data-status="tested">
+        <summary><span class="number">14</span><span>Friends, routines and encounters</span><small>Automated run</small></summary>
+        <div>
+          <p>Meet Hiba at the juice cart and eight other recurring residents around the city. Call someone nearby, invite them into the passenger seat and drop them off. Timetables, weather, reputation and friendship shape invitations, performances, football and convoys. The blue-chair errand can start without taking a story job.</p>
+          <p>In a fresh game, the player met Hiba, walked 318 m from the juice cart to Café Zhar, invited her through Contacts and shared a coffee. The balance fell from 240 to 231 DH. Their friendship reached 2/10 without starting a mission.</p>
+          <p>In <a href="day.html">An afternoon off</a> the player furnished Dar Lina, had coffee, met Hiba and caught a taxi and the 07 bus. Borrowing her car triggered an invitation outside the station. After the trip to Mehdia, a reload preserved 148 DH, one postcard and the friendship without completing a campaign mission. Skipping the taxi and bus left 161 DH. In another run we left the convoy on Diouri. Two saves let us return alone or resume with the other cars.</p>
+          <p>Hiba previously stopped 106 m short of this table. Friends now plan longer walks using the street network. <a href="media/zhar-Hiba-coffee.webp">Hiba in clear weather</a> and <a href="media/zhar-Nadia-coffee.webp">Nadia in rain</a> each reached the café and returned after a reload.</p>
+          <p>The new contact and portrait also work with <a href="data/restore.json">five earlier saves</a>. The walk, boarding, trip to Mehdia and café visit all resumed. After a full campaign the player still had 25 completed missions, 5,825 DH and 10/10 friendship with Hiba.</p>
+          <p class="limit">Hiba joined a drive to the Sebou, continued to Mehdia and walked alongside the player after a reload. Her friendship score rose from one to three. Short routines can repeat. Vendors and incidental pedestrians have simpler behaviour.</p>
+          <div class="links"><a href="media/blue-chair.webp">Mina’s café</a><a href="media/delivered.webp">Tailor’s window</a><a href="media/party.webp">Evening outing</a><a href="data/stories.json">Outing record · story spoilers</a></div>
+        </div>
+      </details>
+      <details id="check-15" data-status="tested">
+        <summary><span class="number">15</span><span>Getting across town</span><small>Automated run</small></summary>
+        <div>
+          <h3 id="through">Gare to the Sebou for 13 DH</h3>
+          <p>Start at the station in free roam. Press <kbd>F</kbd> to get out, then walk east along the pavement to the blue 07 sign. Under <strong>Tab → Transit</strong>, choose Diouri for 9 DH. At Diouri press <kbd>E</kbd> to take the bus for 4 DH. Once it leaves, press <kbd>E</kbd> again to request Sebou.</p>
+          <div id="throughGuide" hidden>
+            <div class="mergeControls">
+              <select id="throughSelect" aria-label="Moment in the journey"></select>
+              <button id="throughBack" type="button">Previous</button>
+              <button id="throughNext" type="button">Next</button>
+            </div>
+            <div class="transferMap">
+              <a class="expand" id="throughZoom" href="media/cross-pavement.webp"><img id="throughPhoto" src="media/cross-pavement.webp" loading="lazy" width="1056" height="594" alt="The pavement next to the red car at Gare de Kénitra"></a>
+              <div>
+                <svg id="throughMap" role="img" aria-label="Position in the game world" preserveAspectRatio="xMidYMid slice"></svg>
+                <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+              </div>
+            </div>
+            <div aria-live="polite" aria-atomic="true">
+              <p id="throughReading"></p>
+              <p id="throughNote"></p>
+            </div>
+            <p class="method"><span id="throughMethod"></span> <a href="./#sources">Map credits</a></p>
+          </div>
+          <p>Look for the yellow bike beside a bench. Press <kbd>E</kbd>, ride back along the kerb towards the zebra crossing, brake with <kbd>Space</kbd> and park with <kbd>E</kbd>. Cross to the gold car. Taking it with <kbd>F</kbd> can bring a patrol. You can also stay at the river and <a href="../../play-0.4.0.html?start=boat">try the launch</a>.</p>
+          <div class="snapshots">
+            <figure><a class="expand" href="media/bike.webp"><img src="media/bike.webp" width="1280" height="720" loading="lazy" alt="Cyclist and yellow bicycle seen from the side at the station"></a><figcaption>Press E to borrow the bicycle. Hold W to pedal.</figcaption></figure>
+            <figure><a class="expand" href="media/scooter.webp"><img src="media/scooter.webp" width="1280" height="720" loading="lazy" alt="Helmeted rider on a green scooter at the station"></a><figcaption>The scooter picks up speed faster. Start braking earlier.</figcaption></figure>
+          </div>
+          <p class="limit">The five modes use one continuous session. Ten separate bus runs covered boarding, the aisle view, requesting and cancelling a stop and stepping off. Timetables and destinations are fictional.</p>
+          <div class="links"><a href="../../play-0.4.0.html">Begin at Gare</a><a href="../../play-0.4.0.html?start=bus">Skip to the stop</a><a href="../../play-0.4.0.html?start=train">Platform</a><a href="data/cross-town.json">Route and fares</a><a href="media/outside.webp">Gare stop</a><a href="media/onboard.webp">Aisle</a><a href="media/stop.webp">Stop requested</a><a href="data/bus.json">Bus inputs</a><a href="media/train.webp">On the train</a></div>
+          <h3 id="departure">Watch the platform roof</h3>
+          <p>At <a href="../../play-0.4.0.html?start=train">Kénitra-Ville</a>, press <kbd>E</kbd> for the 8 DH train. Look for the red doors as you pull away. Press <kbd>C</kbd> to see the track ahead. Ask to get off with <kbd>E</kbd> while moving or stay aboard for the 2.78 km round trip via Mimosa and Bir Rami.</p>
+          <div id="departureStudy" hidden>
+            <div class="mergeControls">
+              <button id="railStart" type="button">At rest</button>
+              <button id="railPost" type="button">Pass the mast</button>
+              <button id="railEnd" type="button">Leave the platform</button>
+            </div>
+            <label class="mergeTime"><input id="railFrame" aria-label="Train departure sample" type="range" min="0" max="9" value="6" step="1"><output id="railClock" for="railFrame"></output></label>
+            <div class="snapshots">
+              <figure><a class="expand" id="railOldLink" href="media/rail-previous-8.webp"><img id="railOld" loading="lazy" width="832" height="468" src="media/rail-previous-8.webp" alt="Previous camera looking down at the train roof from above the canopy"></a><figcaption id="railOldNote">Earlier camera</figcaption></figure>
+              <figure><a class="expand" id="railNewLink" href="media/rail-departure-8.webp"><img id="railNew" loading="lazy" width="832" height="468" src="media/rail-departure-8.webp" alt="New camera showing the carriage between the tracks beyond the platform"></a><figcaption id="railNewNote">Current camera</figcaption></figure>
+            </div>
+            <p id="railNote" aria-live="polite"></p>
+          </div>
+          <p>Power masts used to pull the outside camera in towards the train. At eight seconds the view had climbed almost eight metres. Both directions now clear the masts at all three tested heights. The largest single step as the view swung around at a terminus fell from 1.61 m to 0.51 m at 30 updates per second, or 0.31 m with reduced motion.</p>
+          <p class="limit">These matched samples use a local WebGL rehearsal. The fixed-obstacle check covered 11,122 positions, spaced 25 cm apart across both directions. A separate test of <kbd>C</kbd> found a black frame at the windscreen. The revised path clears a box around the carriage by at least 35 cm in 6,252 simulated switches.</p>
+          <div id="switches" hidden>
+            <h4>Six switches in five seconds</h4>
+            <p>Press play or step through the recording. After the first two changes, we tapped <kbd>C</kbd> four more times before the view could settle. We checked all 152 rendered frames at 30 updates per second. None went dark.</p>
+            <div class="trainCut">
+              <video id="railMovie" preload="none" width="640" height="360" controls muted playsinline aria-label="Six train camera changes at speed, no audio" poster="media/rail-change-0.webp" src="media/rail.mp4"></video>
+              <div class="trackReadout">
+                <output id="railTime" for="railTick"></output>
+                <p id="railMetrics"></p>
+                <input type="range" id="railTick" min="0" max="151" step="1" value="0" aria-label="Recorded frame">
+                <div class="mergeControls"><button id="railPrev">−1 frame</button><button id="railNext">+1 frame</button></div>
+                <div id="railCuts" class="mergeControls" role="group" aria-label="Jump to a camera change"></div>
+                <a href="media/rail.mp4" download>Save the 640 × 360 clip</a>
+              </div>
+            </div>
+            <div class="railStrip" id="railStills"></div>
+            <p class="fine">Twelve stills from the packaged game on Low. Open any still to see the image before video compression. The brightness check samples one pixel in every 239. The lowest range was 179 out of 255.</p>
+          </div>
+          <div class="links"><a href="media/rail-stop.webp">Waiting</a><a href="media/rail-board-33.webp">Step aboard</a><a href="media/rail-aisle.webp">Track ahead</a><a href="media/rail-blocked.webp">C before</a><a href="media/rail-follow2.webp">C after</a><a href="media/rail-street.webp">Mimosa</a><a href="data/rail.json">Measurements</a></div>
+        </div>
+      </details>
+      <details id="check-16" data-status="tested">
+        <summary><span class="number">16</span><span>Save and restore</span><small>Automated run</small></summary>
+        <div>
+          <p>The first trip, four rotating automatic saves and three manual slots keep the character, wallet, vehicle state, home, contacts and story choices. Photos live in a separate album shared across slots. Download them individually before changing devices.</p>
+          <p class="limit">Tests covered an older save format, damaged data, a second tab, reload and a fresh process. A JSON backup restores progress. Use Previous to recover an earlier version of a slot.</p>
+          <p>For the <a href="data/portable.json">offline test</a>, we moved the standalone file into an empty folder and blocked both browser storage APIs. The game warned that it couldn’t save. We drove, opened two embedded photographs and steered back onto the street without a network request. This check used software WebGL in Node. Individual browsers set their own rules for local files.</p>
+          <div class="links"><a href="./#save">Restore a save</a><a href="data/tests.json">Save suite</a><a href="#recovery">Recovery rehearsal</a></div>
+        </div>
+      </details>
+      <details id="check-17" data-status="tested">
+        <summary><span class="number">17</span><span>Work, home and garage</span><small>Automated run</small></summary>
+        <div>
+          <p>Borrow a car and earn dirhams from taxi runs, deliveries or repairs. Rent a room, buy furnishings, use the wardrobe, add garage space and pay for paint or tuning. Both fares and deliveries can fund the first purchase.</p>
+          <p class="limit">The job tests track payment on handover and check purchases after reload. Prices and earnings belong to the game economy.</p>
+          <div class="links"><a href="media/flat.webp">At home</a><a href="media/taxi.webp">First fare</a><a href="../../play-0.4.0.html?start=taxi">Taxi stand</a><a href="data/stories.json">Career results</a></div>
+        </div>
+      </details>
+      <details id="check-18" data-status="tested">
+        <summary><span class="number">18</span><span>Consequences and progression</span><small>Automated run</small></summary>
+        <div>
+          <p>A witness can call in a traffic offense, an assault or a car taken in the street. A patrol can give chase and get out at the kerb. At five stars all five units can be in pursuit. Damage and local reputation affect jobs. Police never charge a fine. Driving, stamina, fitness and social skills improve through play.</p>
+          <p>In eight solo runs, the player beat five officers after a break to recover, dodged a civilian and took two cars. Defeat, surrender and a one-star arrest each led to <bdi lang="ar">سجن عكاشة</bdi>. The wallet stayed at 240 DH throughout. Officers spotted the player twice on foot and once in a taxi. In each escape the player then stayed out of view for ten seconds.</p>
+          <p>The <a href="data/controller-street.json">eight simulated controller runs</a> reached the same outcomes and peak wanted levels as the keyboard recordings. In each custody run, Salmalicious walked in the cell and used <strong>□</strong> to serve the sentence. She returned to play with 240 DH.</p>
+          <p>In a separate <a href="data/encounters.json">return to work test</a>, Salmalicious spent 120 DH on rent and 70 DH on furniture. A collision started a pursuit and blocked the fare “The next train”. After serving her sentence she could take that fare again. She still had 50 DH after missing the deadline in “First corner”, retrying from the checkpoint and leaving the race.</p>
+          <p class="limit">These rules describe the game. They do not simulate real law enforcement.</p>
+          <div class="links"><a href="encounters/?clip=win">Win and recover</a><a href="encounters/?clip=down">Defeat</a><a href="encounters/?clip=stop">One-star arrest</a><a href="encounters/?clip=call">Five stars</a><a href="encounters/?clip=cover">Using cover</a><a href="encounters/?clip=compact">Taking a car</a><a href="data/encounters.json">Eight runs</a><a href="./#controls">Driving controls</a><a href="data/tests.json">Balance and persistence</a></div>
+        </div>
+      </details>
+      <details id="check-19" data-status="tested">
+        <summary><span class="number">19</span><span>Phone and mission tools</span><small>Automated run</small></summary>
+        <div>
+          <p>Press Tab for contacts, messages, the map, jobs, photos and invitations. The same objective system sequences driving, conversations, scenes, passengers, timed legs and choices. The route checks cover reachable destinations.</p>
+          <p class="limit">A guided route can be cancelled. Some goals require stepping out and talking to a character before the next direction appears.</p>
+          <div class="links"><a href="./#controls">Phone and navigation</a><a href="data/stories.json">Completed objectives</a></div>
+        </div>
+      </details>
+      <details id="check-20" data-status="tested">
+        <summary><span class="number">20</span><span>The first chapter</span><small>Automated run</small></summary>
+        <div>
+          <p>Take the wedding from the station, follow the family to Garage 00 and hear the story on Radio Sebou. Five opening missions use original Darija lines, subtitles and decisions that change later scenes.</p>
+          <p class="limit">Both branches have been exercised. The voices are synthesized from a single model. Local review of dialogue and delivery remains open.</p>
+          <div class="links"><a href="./#sources">Script and audio credits</a><a href="media/drive.webp">The separated van</a></div>
+        </div>
+      </details>
+      <details id="check-21" data-status="tested">
+        <summary><span class="number">21</span><span>Three acts and an ending</span><small>Automated run</small></summary>
+        <div>
+          <p>The wedding opens a 25-mission campaign with three endings. After the browser checks, three new runs started from the same wedding save. Each played the remaining 24 missions, reloaded the ending and walked around with the original appearance and all 25 completions.</p>
+          <p class="limit">A separate character completed all 40 side jobs and kept 7,588 DH after reloading. The story log gives away the endings and records all eleven choices per run.</p>
+          <div class="links"><a href="data/stories.json">Endings and jobs · spoilers</a><a href="./#save">Keep a branch</a></div>
+        </div>
+      </details>
+      <details id="check-22" data-status="tested">
+        <summary><span class="number">22</span><span>Sports, roofs and discoveries</span><small>Automated run</small></summary>
+        <div>
+          <p>Climb to a roof, practise a serve, try a workout or surf at Mehdia without completing a mission. Play football and tennis, race a clock, look for special cars and collect 44 Radio Sebou murals across the districts and destination areas.</p>
+          <p>Listen beside <a href="../../play-0.4.0.html?start=lake">the reeds</a> and on <a href="../../play-0.4.0.html?start=breakwater">the breakwater</a> during the same game. Nadia saves <a href="reference/?image=28#banks">a new mix</a> to Radio. Both orders survived a reload after each discovery. Repeated listens did not duplicate her messages.</p>
+          <p class="limit">The mural route checked every discovery, including runs from prepared saves. Walking and jumping do not make every building accessible.</p>
+          <div class="links"><a href="../../play-0.4.0.html?start=football">Football</a><a href="../../play-0.4.0.html?start=tennis">Tennis</a><a href="../../play-0.4.0.html?start=volleyball">Volleyball</a><a href="media/rally.webp">Beach rally</a></div>
+        </div>
+      </details>
+      <details id="check-23" data-status="local">
+        <summary><span class="number">23</span><span>Music, voices and news</span><small>Needs players</small></summary>
+        <div>
+          <p>Radio Sebou, Garage FM and Atlantic 7 have original synthesized scores. The offline Darija reel contains 65 cues, including the opening lines of missions, radio news and personal voice notes. Calls and headlines react to decisions.</p>
+          <p>In a Chrome audio test, all three player recording slots played alongside the street and radio. We used distinct test tones and measured a peak of 0.36 on a scale of 0 to 1. Clearing the recordings silenced all three slots.</p>
+          <p class="limit">The player has no recorded voice. The three Darija lines in the optional preview still need a performance and a listening test in traffic. The trailer uses its own mix of the first station’s score and four spoken cues.</p>
+          <div class="links"><a href="../../play-0.4.0.html?voice=review">Try Tab → Radio</a><a href="data/mix.json">Audio measurements</a><a href="./#sources">Music and voice credits</a><a href="media/trailer-en.vtt">Trailer transcript</a></div>
+        </div>
+      </details>
+      <details id="check-24" data-status="tested">
+        <summary><span class="number">24</span><span>Share a challenge or photo</span><small>Automated run</small></summary>
+        <div>
+          <p>Send a versioned ghost challenge, route or photo link. A Chrome run to the Sebou replayed in Brave with matching traffic at 18 checkpoints. Guided times carry a separate label.</p>
+          <p class="limit">The link carries the data. Some messaging apps truncate long links. Use the JPEG download for photos if a link is cut short.</p>
+          <div class="links"><a href="./#friends">Challenge instructions</a><a href="data/tests.json">Replay checks</a></div>
+        </div>
+      </details>
+      <details id="check-25" data-status="partial">
+        <summary><span class="number">25</span><span>Share the same car</span><small>More work</small></summary>
+        <div>
+          <p>One driver and up to three passengers can join a private ride. The four-seat test exercised swapping, a fifth connection, stalled inputs, rejoining and leaving. Two independent browser processes also completed the wedding together over WebRTC.</p>
+          <p>In a separate simulation with 120–280 ms of delay each way, the guest changed throttle, steering and brake pressure. The connection dropped 22 of 244 messages. After the guest stopped responding with the accelerator held, the host got the wheel back with the accelerator released.</p>
+          <div class="snapshots">
+            <figure><a class="expand" href="media/room.webp"><img src="media/room.webp" width="840" height="473" loading="lazy" alt="The driver sees a second rider join at the station"></a><figcaption>Local room. A second player joins the red car at Gare.</figcaption></figure>
+            <figure><a class="expand" href="media/guest-night.webp"><img src="media/guest-night.webp" width="840" height="473" loading="lazy" alt="Moonlit shops and the saved postcard message on Route Mahdia"></a><figcaption>Separate two-browser run. The guest receives a postcard at the end of the wedding drive.</figcaption></figure>
+          </div>
+          <p class="limit">The tests ran on one machine. Real long-distance networks still need testing. No relay service is provided, and the host leaving ends the shared drive. Solo play stays available.</p>
+          <div class="links"><a href="data/convoy.json">Both sides of the wedding</a><a href="media/backseat.webp">Passenger seat</a><a href="./#friends">Start a room</a></div>
+        </div>
+      </details>
+      <details id="check-26" data-status="local">
+        <summary><span class="number">26</span><span>Languages and accessibility</span><small>Needs players</small></summary>
+        <div>
+          <p>Choose English, French or right-to-left Arabic. Remap the keys, adjust subtitle size, reduce camera movement, use a controller or turn on visual sound cues. The checks include language switching and a simulated gamepad.</p>
+          <p class="limit">Darija, jokes, signs and place names need local review. The controller can enter text in the game. Chrome controls the file picker and the optional DualSense permission prompt, which may need a keyboard or pointer.</p>
+          <div class="links"><a href="../../play-0.4.0.html?lang=ar">العربية</a><a href="../../play-0.4.0.html?lang=fr">Français</a><a href="./#controls">Accessibility settings</a></div>
+        </div>
+      </details>
+      <details id="check-27" data-status="partial">
+        <summary><span class="number">27</span><span>Desktop browsers</span><small>More work</small></summary>
+        <div>
+          <p>Ten configurations ran the same driving, walking, interaction and navigation checks. Chrome on macOS and Debian repeated all ten on the release build. The game detects WebGL 2 and provides a recovery message on unsupported setups.</p>
+          <p class="limit">Both versions of Safari still need testing. The WebKit result covers the Playwright engine. The other Mac browsers still need a full run on this version.</p>
+          <div class="links"><a href="#matrix">Tested versions</a><a href="data/browsers.json">Per-browser results</a><a href="#startup-help">Startup messages</a></div>
+        </div>
+      </details>
+      <details id="check-28" data-status="partial">
+        <summary><span class="number">28</span><span>Desktop performance</span><small>More work</small></summary>
+        <div>
+          <p>On the M4 Pro the first drive reached movement in 12.385 seconds with a 25 Mbps cap. The six scene averages ranged from 59.57–59.83 fps at 720p and 57.20–59.84 fps at 1080p.</p>
+          <p class="limit">A previous build had longer stalls under load. The target laptop and gaming PC still need separate tests.</p>
+          <div class="links"><a href="lab/">Test your computer</a><a href="coast.html#memory">Repeated trips</a><a href="#performance">Hardware and method</a><a href="data/timing.json">Samples</a></div>
+        </div>
+      </details>
+      <details id="check-29" data-status="local">
+        <summary><span class="number">29</span><span>Fifty local playtests</span><small>Needs players</small></summary>
+        <div>
+          <p>Use the station and district exercises, then pin a problem in the game. A report can include the street, current scene and optional frame times. Reviewers can open saved reports in the atlas and return to a pin without sharing the original note.</p>
+          <p>In a test with a synthetic report, the guide drove to within 3.1 m of a pin on Al Qadissia without a collision. All four stored saves remained byte-for-byte unchanged.</p>
+          <p class="limit">No responses from local players are included. Recruitment, observing 50 players, sorting reports and retesting fixes are still open.</p>
+          <div class="links"><a href="#local">Start a session</a><a href="city/recognise.html">District exercise</a><a href="field/">Compare a local photo</a><a href="city/#reports">Review map reports</a><a href="data/pin-test.json">Test drive to a pin</a><a href="#changes">Development fixes</a></div>
+        </div>
+      </details>
+      <details id="check-30" data-status="partial">
+        <summary><span class="number">30</span><span>Public preview and recovery</span><small>More work</small></summary>
+        <div>
+          <p>The release includes the desktop game, trailer, controls, data notices, credits, feedback tools and known issues. We followed the wedding convoy from the station to Mehdia in an ordinary browser and tested a separate backup through full Chrome restarts.</p>
+          <p class="limit">Both checks used local game files. A first-time player returning to the public link the following day remains a separate test.</p>
+          <div class="links"><a href="../../">Public game</a><a href="./#privacy">Privacy</a><a href="#recovery">Rollback test</a><a href="#issues">Known issues</a><a href="../../play-0.3.7.html">Previous game</a></div>
+        </div>
+      </details>
+    </div>
+    <p class="no-matches" hidden>No matches. Try a shorter search or show all checks.</p>
+  </section>
+  <section id="matrix" class="routes">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">04 &nbsp; / &nbsp; Compatibility</p><a href="data/browsers.json">Raw browser checks ↗</a></div>
+      <h2>Ten desktop configurations.</h2>
+      <p class="lead">Chrome 159 on macOS and Debian passed ten controls on the release files, including talking to Hiba at the juice cart. The other eight rows with results cover earlier builds.</p>
+      <div class="measure">
+        <div class="results" tabindex="0" role="region" aria-label="Browser matrix">
+          <table>
+            <caption>Game start and controls · WebGL 2</caption>
+            <thead><tr><th scope="col">Browser or engine</th><th scope="col">Version</th><th scope="col">System</th><th scope="col">Passed</th></tr></thead>
+            <tbody>
+              <tr data-id="chrome"><th scope="row">Chrome <small>0.4.0</small></th><td>159.0.8154.113</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="chrome158"><th scope="row">Chrome</th><td>158.0.8127.107</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="edge159"><th scope="row">Edge</th><td>159.0.4402.72</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="edge158"><th scope="row">Edge</th><td>158.0.4370.61</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="firefox162"><th scope="row">Firefox</th><td>162.0.2</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="firefox161"><th scope="row">Firefox</th><td>161.0.1</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="brave"><th scope="row">Brave <small>Chromium version</small></th><td>147.0.7727.56</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="webkit"><th scope="row">WebKit <small>Playwright</small></th><td>27.2</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="firefox"><th scope="row">Firefox <small>Playwright</small></th><td>162.0</td><td>Mac</td><td>10 / 10</td></tr>
+              <tr data-id="linux"><th scope="row">Chrome for Testing <small>0.4.0</small></th><td>159.0.8154.112</td><td>Debian</td><td>10 / 10</td></tr>
+              <tr class="pending"><th scope="row">Safari</th><td>27.0.1</td><td>Mac</td><td>Untested</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="explain">
+          <article>
+            <h3>What the driver did</h3>
+            <p>Accelerate, brake, reverse, leave the passenger side with a custom character, jump, change the camera, talk, open the phone, follow a route and take back the wheel. The Mac release check used simulated keys and clicks in an isolated Chrome profile.</p>
+          </article>
+          <article>
+            <h3>Where it ran</h3>
+            <p>Apple M4 Pro, Mac16,8, 12 CPU cores and 24 GB of unified memory running macOS 27.0.1. Firefox may show a generic GPU name for privacy.</p>
+            <p>The Debian 13 arm64 test used three virtual CPUs and SwiftShader software rendering. At 3.5 GiB of RAM, the virtual machine ran out of memory after six checks and stopped Chrome. The table reports the separate 5.5 GiB run. We used this setup to check the controls.</p>
+          </article>
+          <article>
+            <h3>What is still open</h3>
+            <p>Remote automation was disabled in Safari. Both Safari releases still need hands-on testing. The Playwright WebKit row describes a separate engine build. Windows and dedicated PC graphics are also pending.</p>
+          </article>
+        </div>
+      </div>
+      <details id="startup-help">
+        <summary>When the game can’t start</summary>
+        <p>We hid WebGL 2 or map decompression in a fresh Chrome window for each language. At 640 × 360 and 945 × 533, the message and Reload button fit the window. On the Arabic screens we pressed Enter on the button and checked the page again after reloading.</p>
+        <div class="notes">
+          <figure>
+            <a href="media/webgl2-en.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/webgl2-en.webp" alt="English instructions to enable graphics acceleration or try another browser"></a>
+            <figcaption>English · WebGL 2</figcaption>
+          </figure>
+          <figure>
+            <a href="media/webgl2-fr.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/webgl2-fr.webp" alt="French instructions to enable graphics acceleration or try another browser"></a>
+            <figcaption>French · WebGL 2</figcaption>
+          </figure>
+          <figure>
+            <a href="media/webgl2-ar.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/webgl2-ar.webp" alt="Arabic instructions to enable graphics acceleration or try another browser"></a>
+            <figcaption>Arabic · WebGL 2</figcaption>
+          </figure>
+        </div>
+        <div class="notes">
+          <figure>
+            <a href="media/gzip-en.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/gzip-en.webp" alt="English instructions to update the browser to read compressed maps"></a>
+            <figcaption>English · Map decompression</figcaption>
+          </figure>
+          <figure>
+            <a href="media/gzip-fr.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/gzip-fr.webp" alt="French instructions to update the browser to read compressed maps"></a>
+            <figcaption>French · Map decompression</figcaption>
+          </figure>
+          <figure>
+            <a href="media/gzip-ar.webp" class="expand"><img width="640" height="360" loading="lazy" src="media/gzip-ar.webp" alt="Arabic instructions to update the browser to read compressed maps"></a>
+            <figcaption>Arabic · Map decompression</figcaption>
+          </figure>
+        </div>
+        <a href="data/diagnostics.json">All twelve checks ↗</a>
+      </details>
+      <div class="subsection" id="performance">
+        <div class="folio"><h3>Frame times and loading</h3><a href="data/timing.json">Download the readings ↗</a></div>
+        <p>Kenitra GTA 0.4.0 on an Apple M4 Pro laptop, model Mac16,8, with 12 CPU cores, 24 GB of unified memory and macOS 27.0.1. The in-app browser ran on mains power. Other local checks, including virtual machines, ran in the background. Low renders at 1280 × 720 and Balanced at 1920 × 1080.</p>
+        <p><strong>12.385 seconds to move.</strong> The first drive used a fresh local address, uncached HTTP responses and a 25 Mbps cap shared by all files. The server added 42 ms per request. The compressed game script took 5.706 seconds to deliver. The machine could reuse previously compiled graphics shaders.</p>
+        <p>The six-scene tests used a normal local connection. The station loaded and moved in 5.263 s at 720p and 6.518 s at 1080p. The longest frame in those tests took 299.9 ms in “Drive in the rain” at 1080p.</p>
+        <p>On an earlier build during video exports, station loads took 28.94 seconds at 720p and 32.61 at 1080p. Its first 1080p rain test stalled for 11.8 seconds after moving 2 cm. The meter now keeps that delay and waits for the next step. The table shows complete runs on the new build.</p>
+        <div class="results" tabindex="0" role="region" aria-label="Release frame times">
+          <table id="release-times">
+            <caption>Movement includes loading. The 95th percentile is the time within which 95% of frames arrived. Heap readings exclude graphics memory.</caption>
+            <thead><tr><th scope="col">Scene</th><th scope="col">Movement</th><th scope="col">Frames/s</th><th scope="col">95th</th><th scope="col">Slowest</th><th scope="col">Over 50 ms</th><th scope="col">JS heap</th></tr></thead>
+            <tbody><tr><th scope="row">First drive<small>720p · 25 Mbps · 45 s</small></th><td>12.385 s</td><td>59.73</td><td>18.2 ms</td><td>133.4 ms</td><td>2</td><td>757–804 MiB</td></tr>
+<tr><th scope="row">To Mehdia and back<small>720p · 1 hour</small></th><td>4.091 s</td><td>59.98</td><td>18.2 ms</td><td>216.5 ms</td><td>12</td><td>622–1644 MiB</td></tr>
+<tr><th scope="row">Station drive<small>720p · 30 s</small></th><td>5.263 s</td><td>59.63</td><td>18.1 ms</td><td>116.7 ms</td><td>2</td><td>988–1021 MiB</td></tr>
+<tr><th scope="row">Station drive<small>1080p · 30 s</small></th><td>6.518 s</td><td>59.20</td><td>18.2 ms</td><td>150 ms</td><td>4</td><td>617–639 MiB</td></tr>
+<tr><th scope="row">The souk<small>720p · 30 s</small></th><td>4.179 s</td><td>59.77</td><td>18.2 ms</td><td>82.7 ms</td><td>2</td><td>1603–1619 MiB</td></tr>
+<tr><th scope="row">The souk<small>1080p · 30 s</small></th><td>4.029 s</td><td>59.80</td><td>18.3 ms</td><td>100.8 ms</td><td>1</td><td>1212–1239 MiB</td></tr>
+<tr><th scope="row">Apartment<small>720p · 30 s</small></th><td>4.270 s</td><td>59.83</td><td>18.2 ms</td><td>99.9 ms</td><td>1</td><td>1400–1426 MiB</td></tr>
+<tr><th scope="row">Apartment<small>1080p · 30 s</small></th><td>4.169 s</td><td>59.83</td><td>18.2 ms</td><td>100 ms</td><td>1</td><td>1449–1473 MiB</td></tr>
+<tr><th scope="row">Rooftop stairs<small>720p · 30 s</small></th><td>3.784 s</td><td>59.83</td><td>18.1 ms</td><td>100.3 ms</td><td>1</td><td>1983–2008 MiB</td></tr>
+<tr><th scope="row">Rooftop stairs<small>1080p · 30 s</small></th><td>4.273 s</td><td>59.84</td><td>18.3 ms</td><td>100 ms</td><td>1</td><td>2038–2064 MiB</td></tr>
+<tr><th scope="row">Drive in the rain<small>720p · 30 s</small></th><td>4.461 s</td><td>59.57</td><td>18.2 ms</td><td>115.8 ms</td><td>2</td><td>2560–2591 MiB</td></tr>
+<tr><th scope="row">Drive in the rain<small>1080p · 30 s</small></th><td>4.464 s</td><td>57.20</td><td>18.4 ms</td><td>299.9 ms</td><td>3</td><td>2614–2641 MiB</td></tr>
+<tr><th scope="row">Football<small>720p · 30 s</small></th><td>4.518 s</td><td>59.80</td><td>18.3 ms</td><td>99.4 ms</td><td>1</td><td>1303–1344 MiB</td></tr>
+<tr><th scope="row">Football<small>1080p · 30 s</small></th><td>4.432 s</td><td>57.37</td><td>18.5 ms</td><td>116.4 ms</td><td>1</td><td>955–986 MiB</td></tr></tbody>
+          </table>
+        </div>
+        <p>In one hour, the guide drove 43.2 km and reached a destination 5 times. The browser recorded 215,921 frames with no reported collisions. The chart covers 720 readings, including the final window.</p>
+        <figure id="readings" hidden>
+          <figcaption><label>Test <select id="readingTrip"></select></label>
+            <label>Measure <select id="readingValue">
+              <option value="fps">Frames per second</option><option value="peak">Longest frame · ms</option>
+              <option value="jsHeapMiB">JavaScript heap · MiB</option><option value="crowd">People nearby</option>
+            </select></label>
+          </figcaption>
+          <p id="readingRange"></p>
+          <svg viewBox="0 0 800 128" preserveAspectRatio="none" aria-hidden="true">
+            <path class="grid-lines" d="M0 4H800 M0 64H800 M0 124H800"></path>
+            <path id="readingLine"></path>
+            <path id="readingMarker"></path>
+          </svg>
+          <input type="range" min="0" id="readingTime" aria-label="Sample in the selected test" aria-describedby="readingDetail">
+          <output id="readingDetail" for="readingTime readingTrip readingValue"></output>
+        </figure>
+        <p>Each scene used a new session. The timer starts with the game page and stops at the first movement or football action. After startup, each reading covers roughly five seconds of animation callbacks. Slow frames count in full. The films use a separate clock and cannot measure performance.</p>
+        <p><a href="lab/">Test your computer</a> for 45 seconds, six scenes or an hour of driving. The original targets still need a 720p integrated-graphics laptop and a midrange 1080p gaming PC.</p>
+        <details class="earlier-times">
+          <summary>Earlier development measurements</summary>
+          <p>High graphics at 1920 × 1080 in Chrome on the same Mac. The first run used an empty cache and an emulated 25 Mbps connection with 42 ms latency. The second used a local connection. <a href="data/measurements.json">Earlier data ↗</a></p>
+        <div class="results" tabindex="0" role="region" aria-label="Development timing samples">
+          <table>
+            <caption>Earlier development builds · The content grew after these samples</caption>
+            <thead><tr><th scope="col">Scene</th><th scope="col">Length</th><th scope="col">First movement</th><th scope="col">Average</th><th scope="col">Slowest frame</th><th scope="col">JS heap</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Station <small>25 Mbps</small></th><td>30 s</td><td>6.242 s</td><td>60.0 fps</td><td>16.8 ms</td><td>374–405 MiB</td></tr>
+              <tr><th scope="row">Garden <small>Local</small></th><td>15 s</td><td>2.992 s</td><td>60.0 fps</td><td>16.8 ms</td><td>421–443 MiB</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+      </div>
+    </div>
+  </section>
+  <section id="recovery" class="wrapper band">
+    <div class="folio"><p class="label">04 B &nbsp; / &nbsp; Recovery</p><a href="data/restore.json">Check the results ↗</a></div>
+    <h2>Back to Mehdia.</h2>
+    <p class="lead">Hiba led the convoy. After one stop for Driss and 14 minutes 48 seconds on the road, all three cars reached the beach at sunset. The phone showed 500 DH and the next mission, “A second key.”</p>
+    <div class="measure"><p>We used the horn and cruise controls in an earlier 0.4.0 browser build. We left the page and used Continue that evening and after midnight. Both returns restored the same position, the car, the wedding decision, 2/10 friendship with the old juice cart contact and the identical 223,610-byte postcard.</p><p class="footnote">Visits by date in Paris · 2026-12-23 · 2026-12-23 · 2026-12-24</p><p>Chrome reopened the same profile after a full shutdown on 2026-12-24. In this release, Continue restored the car, 500 DH and a new 37,350-byte beach photo, byte for byte. An earlier 0.4.0 build also kept its 37,377-byte photo across two restarts on 2026-12-23 and 2026-12-24 in Paris.</p><p>The Story screen said “1 stops” after that drive. We reopened that backup in this release. Story now shows “1 stop” and Hiba carries over the friendship and wedding choice.</p></div>
+    <div class="pair">
+      <figure>
+        <a class="expand" href="media/rollback.webp"><img loading="lazy" width="704" height="396" src="media/rollback.webp" alt="Driving the red hatchback beside the station after restoring the older homepage"></a>
+        <figcaption>Old homepage · Drove at 19 km/h and stopped</figcaption>
+      </figure>
+      <figure>
+        <a class="expand" href="media/recovered.webp"><img loading="lazy" width="800" height="450" src="media/recovered.webp" alt="The red car back at Mehdia after reloading the new game"></a>
+        <figcaption>New homepage · Same car at Mehdia Plage after Continue</figcaption>
+      </figure>
+    </div>
+    <div class="notes">
+      <article>
+        <h3>Resume an older story</h3>
+        <p>We tried each ending saved before the rename. Open house, Keys for everyone and The night shift all resumed with 25 story missions completed, the same appearance and 5,825 DH. Each test left the original checkpoint untouched.</p>
+        <p>Nine old game links opened the expected station start, street photos or numbered views with a manual save present. View 5 still shows an estimate of Rue Mohamed Diouri.</p>
+      </article>
+      <article>
+        <h3>Keep a manual save</h3>
+        <p>Once, Chrome closed with a manual checkpoint on disk and no automatic save. The next visit offered no way to continue from the welcome screen. <strong>Enter</strong> now opens the latest valid save of either kind. Automatic saves leave manual slots alone.</p>
+        <a href="./#save">How to keep a copy ↗</a>
+      </article>
+      <article>
+        <h3>Keep the photos too</h3>
+        <p>The photo album stays in this browser. Moving a JSON backup to another browser brings the trip with you. Download the photos separately before moving or clearing storage.</p>
+      </article>
+    </div>
+    <div class="pair">
+      <figure>
+        <a class="expand" href="media/character.webp"><img loading="lazy" width="1024" height="576" src="media/character.webp" alt="A custom player in the wardrobe outside Gare de Kénitra"></a>
+        <figcaption>Chrome on Debian · The character editor after loading the manual save</figcaption>
+      </figure>
+      <figure>
+        <a class="expand" href="media/wanted.webp"><img loading="lazy" width="1024" height="576" src="media/wanted.webp" alt="The recovered taxi in a two-star pursuit with the police visible on the map"></a>
+        <figcaption>Same player · The red taxi and both stars came back. The player surrendered, served time and kept all 240 DH.</figcaption>
+      </figure>
+    </div>
+    <div class="notes">
+      <article>
+        <h3>Move the save</h3>
+        <p>A separate test used Open backup to import the Chrome trip. The game kept the character, money, actions, car, messages and friendships. A new contact, Mina, started at zero.</p>
+      </article>
+      <article>
+        <h3>Undo a release</h3>
+        <p>In a local Git copy, we restored the old homepage and cover, played the previous build with four save records present, then switched back. The records were unchanged and Enter resumed the trip.</p>
+      </article>
+      <article>
+        <h3>Recover a damaged slot</h3>
+        <p>We simulated an interrupted write with an incomplete copy of the latest automatic save. The previous generation opened. Both versions of the manual slot also loaded. We used copies of browser storage and a software WebGL renderer.</p>
+      </article>
+    </div>
+  </section>
+  <section id="local" class="wrapper band">
+    <div class="folio"><p class="label">05 &nbsp; / &nbsp; In person</p><a href="session.html">Open the session sheet ↗</a></div>
+    <h2>Let the player lead.</h2>
+    <p class="lead">We are looking for people familiar with different parts of Kénitra. No player responses are included in the automated results above. Ask before taking notes and skip names, addresses and contact details.</p>
+    <div class="notes">
+      <article>
+        <p class="label">01 / Before the map</p>
+        <h3>Where are you?</h3>
+        <p>Show just the <a href="recognition.html">unlabelled drive</a> in full screen. Keep the guide and address bar out of view. Ask for the first location that comes to mind, then the first detail that looks wrong.</p>
+        <p>Use the <a href="city/recognise.html">five district views</a> before giving a tour. Save the player’s words, including uncertainty. Do not give hints.</p>
+      </article>
+      <article>
+        <p class="label">02 / Ten free minutes</p>
+        <h3>Would they go again?</h3>
+        <p>Offer the controls with no destination. After ten minutes, see whether the player starts another lap voluntarily. Compare the first five sessions against the goal of three returns.</p>
+        <p>Next, hide the display with <kbd>H</kbd>. Ask the player to find the river. Mark wrong turns and any time the player needed a hint. Avoid naming streets in advance.</p>
+      </article>
+      <article>
+        <p class="label">03 / A second visit</p>
+        <h3>Where did it break?</h3>
+        <p>Show how to join a wedding. Watch for the first missed horn or separated van. Let the player try a recovery. After a finish, check the save and close the browser. Have the player open the same link the next day.</p>
+        <p>For a problem, use <strong>Tab → Map → Report a map error</strong> or <strong>O → Playtest report</strong>. Review the file together before the player decides whether to share it.</p>
+      </article>
+    </div>
+    <div class="callout">
+      <div>
+        <h3>One sheet per player</h3>
+        <p>Choose English, French or Arabic. Record the results locally and combine saved sheets to count completed tests. The goal is 50 people across neighbourhoods and devices.</p>
+      </div>
+      <div>
+        <a href="session.html" class="action">Session sheet ↗</a>
+        <a href="./#privacy">Privacy and sharing</a>
+      </div>
+    </div>
+  </section>
+  <section id="issues" class="sources">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">06 &nbsp; / &nbsp; Known issues</p><a href="./#feedback">Report a problem ↗</a></div>
+      <h2>Where to take care.</h2>
+      <p class="lead">The city is a playable interpretation of Kénitra. The map combines observations from different years with estimated scenery. Use a current street map for real journeys.</p>
+      <div class="notes">
+        <article>
+          <h3>Streets and photographs</h3>
+          <p>Shops, pedestrians and plants can repeat. The 2018 photos predate parts of the new station. Cars and trees can double between cameras, especially near turns. Steer or drag to return to the 3D road. Hold <kbd>P</kbd> on a photo to check the model.</p>
+          <p>Views 5 and 8 have no matching source angle. Some paths end at breaks in the map. Footways, opening hours and district outlines need field checks.</p>
+        </article>
+        <article>
+          <h3>Doors and traffic</h3>
+          <p>Close spaces can hide part of the view, and hands or clothing may intersect a seat. Try the other side of a car if a wall blocks your door. A long wait can occur at a busy junction. Toggle <kbd>G</kbd> to take over and drive manually.</p>
+          <p>In <a id="station-sign" href="./?frame=2280#lap">the side view at 1:35</a>, the Rue Ibn Tammam sign briefly hides the car as it passes the station. Keep the camera behind the car for a clear view.</p>
+          <p>Private rides need a willing host and a compatible network. If the direct connection fails, try a local network or share a ghost challenge.</p>
+        </article>
+        <article>
+          <h3>Graphics and saves</h3>
+          <p>Use a desktop browser with WebGL 2. Try Low graphics if a scene stutters. The game and survey images are large. Mobile play and older graphics drivers are unverified.</p>
+          <p>Photos and saves live in this browser. Before clearing data, <a href="./#save">export a backup</a> and download your photos. A private window can lose both when you leave.</p>
+        </article>
+      </div>
+      <div class="switcher">
+        <a href="../../play-0.4.0.html" class="action">Back to the city ↗</a>
+        <a href="./#controls">Read the controls</a>
+        <a href="../../play-0.3.7.html">Open v0.3.7</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrapper">
+    <span>Kenitra GTA &nbsp; / &nbsp; v0.4.0</span>
+    <a href="./">Field guide</a><a href="./#privacy">Privacy</a><a href="#local">Local tests</a>
+    <a href="#main">Back to top ↑</a>
+    <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+  </div>
+</footer>
+<dialog aria-labelledby="alt">
+  <form method="dialog"><button aria-label="Close enlarged image">×</button></form>
+  <img alt="">
+  <p id="alt"></p>
+</dialog>
+</body>
+</html>

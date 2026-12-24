@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data: 'self'; img-src data:"
+  />
+  <title>30 s · 2 questions</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 24px 20px 60px;
+      max-width: 880px;
+      background: #101a25;
+      color: #f2f4f6;
+      font: 16px/1.5 system-ui;
+    }
+    a { color: #a6d6d1 }
+    .credit { font-size: 13px; margin: .65em 0 1em; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      line-height: 1.15;
+      margin: 12px 0;
+    }
+    p {
+      color: #b7c9dc;
+      margin: 12px 0 18px;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: #050b10;
+      border-radius: 8px;
+      display: block;
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-top: 18px;
+    }
+    textarea,
+    select {
+      color: inherit;
+      font: inherit;
+      border-radius: 6px;
+      border: 1px solid #506479;
+      background: #192838;
+      padding: 10px;
+    }
+    textarea {
+      width: 100%;
+      display: block;
+      margin-top: 7px;
+      resize: vertical;
+      min-height: 70px;
+    }
+    button {
+      color: #101a25;
+      font: 600 16px system-ui;
+      background: #ffca7c;
+      border: none;
+      border-radius: 7px;
+      padding: 12px 20px;
+      cursor: pointer;
+      margin-top: 16px;
+    }
+  </style>
+  <header>
+    <h1>30 s · 2 questions</h1>
+    <select aria-label="Language">
+      <option value="fr">Français</option>
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </header>
+  <p id="intro"></p>
+  <video controls playsinline preload="metadata" src="drive-test.mp4"></video>
+  <div class="credit" dir="ltr"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></div>
+  <form>
+    <label><span></span><textarea dir="auto" required maxlength="1000"></textarea></label>
+    <label><span></span><textarea dir="auto" required maxlength="1000"></textarea></label>
+    <button type="submit"></button>
+    <p id="note"></p>
+  </form>
+  <script>
+    const copy = {
+      fr: [
+        'Regardez la vidéo une fois, sans chercher le lieu. Répondez avec vos propres mots.',
+        'Où pensez-vous être ? Si vous ne reconnaissez pas le lieu, dites-le.',
+        'Quel détail vous a fait penser en premier à une simulation ? À quel moment ?',
+        'Enregistrer mes réponses',
+        'Vos réponses restent sur cet appareil. Pour les partager, envoyez le fichier texte à la personne qui vous a montré la vidéo.',
+      ],
+      en: [
+        'Watch the clip once without looking up the location. Answer in your own words.',
+        'Where do you think you are? It’s fine to say you don’t recognise the place.',
+        'What first gave away the simulation? When did you notice it?',
+        'Save answers',
+        'Answers stay on this device. To share them, send the text file to the person who showed you this clip.',
+      ],
+      ar: [
+        'شاهد المقطع مرة واحدة من دون البحث عن المكان. أجب بكلماتك الخاصة.',
+        'أين تعتقد أنك الآن؟ إذا لم تتعرّف على المكان، يمكنك قول ذلك.',
+        'ما أول تفصيل جعلك تشعر بأن المشهد محاكاة؟ متى لاحظته؟',
+        'حفظ الأجوبة',
+        'تبقى أجوبتك على هذا الجهاز. لمشاركتها، أرسل الملف النصي إلى من عرض عليك المقطع.',
+      ],
+    }
+    const language = document.querySelector('select')
+    const labels = document.querySelectorAll('label span')
+    const titles = {
+      en: ['30 seconds · 2 questions', 'Language', 'A drive with no sound'],
+      fr: ['30 secondes · 2 questions', 'Langue', 'Trajet en voiture sans le son'],
+      ar: ['٣٠ ثانية · سؤالان', 'اللغة', 'جولة بالسيارة من دون صوت'],
+    }
+    for (const code of navigator.languages ?? [navigator.language]) {
+      const name = code.split('-')[0].toLowerCase()
+      if (Object.hasOwn(copy, name)) {
+        language.value = name
+        break
+      }
+    }
+    function render() {
+      const lang = language.value,
+        strings = copy[lang]
+      document.documentElement.lang = lang
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+      const [title, name, description] = titles[lang]
+      document.title = title
+      document.querySelector('h1').textContent = title
+      language.setAttribute('aria-label',name)
+      document.querySelector('video').setAttribute('aria-label',description)
+      document.querySelector('#intro').textContent = strings[0]
+      labels.forEach((label, i) => (label.textContent = strings[i + 1]))
+      document.querySelector('button').textContent = strings[3]
+      document.querySelector('#note').textContent = strings[4]
+    }
+    language.onchange = render
+    render()
+    document.querySelector('form').onsubmit = (e) => {
+      e.preventDefault()
+      const inputs = Array.from(document.querySelectorAll('textarea'))
+      const empty = inputs.find(input=>!input.value.trim())
+      if (empty) { empty.value=''; empty.reportValidity(); return }
+      const text = 'A · 0.4.0 · '+language.value+'\n\n'+Array.from(
+        document.querySelectorAll('textarea'),
+        (input, i) => labels[i].textContent + '\n' + input.value.trim(),
+      ).join('\n\n')
+      const a = document.createElement('a')
+      a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }))
+      a.download = 'drive-feedback.txt'
+      a.click()
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000)
+    }
+  </script>
+</html>

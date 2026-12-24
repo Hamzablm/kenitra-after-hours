@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d2129">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; media-src 'none'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Tests en personne · Kenitra GTA</title>
+  <link rel="icon" href="city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="release.css">
+  <link rel="stylesheet" href="session.css">
+  <script type="module" src="session.js"></script>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <a class="brand" dir="ltr" href="./"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Navigation">
+      <a href="#record" data-t="one"></a>
+      <a href="#results" data-t="all"></a>
+      <a href="report.html#local" data-t="notes"></a>
+    </nav>
+    <select id="lang" aria-label="Langue · Language · اللغة">
+      <option value="fr" lang="fr">Français</option>
+      <option value="ar" lang="ar">العربية</option>
+      <option value="en" lang="en">English</option>
+    </select>
+  </div>
+</header>
+<main>
+  <noscript>Activez JavaScript pour remplir la fiche. Enable JavaScript to complete the form. فعّل جافاسكريبت لملء الاستمارة.</noscript>
+  <section class="cover">
+    <div class="wrapper">
+      <p class="label" data-t="eyebrow"></p>
+      <h1 data-t="title"></h1>
+      <p class="intro" data-t="intro"></p>
+      <div class="actions">
+        <a class="play action" href="recognition.html" target="_blank" rel="noopener noreferrer" data-t="clip"></a>
+        <a href="city/recognise.html" target="_blank" rel="noopener noreferrer" data-t="pictures"></a>
+        <a href="../../play-0.4.0.html" target="_blank" rel="noopener noreferrer" data-t="game"></a>
+      </div>
+    </div>
+  </section>
+  <section class="wrapper band split" id="record">
+    <div>
+      <h2 data-t="one"></h2>
+      <p data-t="instructions"></p>
+      <p data-t="privacy"></p>
+      <details>
+        <summary data-t="resume"></summary>
+        <p data-t="loadHelp"></p>
+        <input type="file" id="load" accept=".json,application/json">
+      </details>
+      <p id="load-result" role="status"></p>
+    </div>
+    <form id="sheet" autocomplete="off">
+      <fieldset id="player">
+        <legend data-t="profile"></legend>
+        <label><span data-t="id"></span><input id="order" required type="number" min="1" max="9999" step="1"></label>
+      </fieldset>
+      <fieldset id="recognise">
+        <legend data-t="landmark"></legend>
+        <p data-t="blind"></p>
+      </fieldset>
+      <fieldset id="handling">
+        <legend data-t="handling"></legend>
+        <p data-t="free"></p>
+        <div class="row timer">
+          <time id="clock" datetime="PT600S" dir="ltr">10:00</time>
+          <button class="go" type="button" id="start" data-t="start"></button>
+          <button type="button" id="restart" data-t="restart"></button>
+          <span role="status" id="finished"></span>
+        </div>
+      </fieldset>
+      <fieldset id="navigation">
+        <legend data-t="navigation"></legend>
+        <p data-t="noMap"></p>
+      </fieldset>
+      <fieldset id="return">
+        <legend data-t="follow"></legend>
+        <p data-t="horn"></p>
+      </fieldset>
+      <fieldset id="feedback">
+        <legend data-t="feedback"></legend>
+        <p data-t="map"></p>
+      </fieldset>
+      <div class="row">
+        <button type="submit" class="action" data-t="save"></button>
+        <button id="clear" type="button" data-t="clear"></button>
+      </div>
+      <p id="state" role="status"></p>
+    </form>
+  </section>
+  <section class="routes" id="results">
+    <div class="wrapper band split">
+      <div>
+        <h2 data-t="all"></h2>
+        <p data-t="explain"></p>
+        <p data-t="first5"></p>
+        <label for="files" data-t="files"></label>
+        <input type="file" id="files" accept=".json,application/json" multiple>
+        <p id="imported" role="status"></p>
+      </div>
+      <div class="board">
+        <h3 data-t="total"></h3>
+        <output id="total"></output>
+        <progress value="0" max="50"></progress>
+        <div id="counts"></div>
+        <div class="row">
+          <button id="download" class="action" type="button" disabled data-t="download"></button>
+          <button id="forget" type="button" data-t="forget"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrapper">
+    <span dir="ltr">Kenitra GTA &nbsp; / &nbsp; v0.4.0</span>
+    <a href="./#privacy" data-t="rights"></a>
+    <a href="report.html#issues" data-t="issues"></a>
+    <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d2129">
+<meta name="description" content="A free, original desktop game set in Kénitra. Take a borrowed hatchback, meet Hiba and follow the Sebou to Mehdia. Find controls, films, street comparisons and playtest results.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta property="og:title" content="Kenitra GTA · Field guide">
+<meta property="og:image" content="https://hamzablm.github.io/kenitra-after-hours/station.jpg">
+<meta property="og:description" content="Walk out onto Place de la Gare, find a friend and take the long way to Mehdia.">
+<title>Kenitra GTA · Field guide</title>
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="release.css">
+<script type="module" src="release.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the guide</a>
+<header>
+  <div class="mast">
+    <a href="#main" class="brand"><img src="city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Field guide">
+      <a href="#controls">Controls</a>
+      <a href="#driving">Films</a>
+      <a href="city/">City atlas</a>
+      <a href="compare/">Compare views</a>
+      <a href="report.html">Playtests</a>
+    </nav>
+    <a class="action play" href="../../play-0.4.0.html">Play now <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="cover">
+    <div class="wrapper opening">
+      <div>
+        <p class="label">Field guide &nbsp; / &nbsp; v0.4.0</p>
+        <h1>Take the long way to <em>Mehdia.</em></h1>
+        <p class="intro">A borrowed hatchback. A friend by the fruit cart. A wedding party missing one uncle. Your afternoon starts outside Gare de Kénitra.</p>
+        <a class="action play" href="../../play-0.4.0.html">Play from the station <span aria-hidden="true">↗</span></a>
+        <p class="hardware">Desktop · WebGL 2 · No account or install</p>
+        <p class="languages"><a href="../../play-0.4.0.html?lang=fr" lang="fr">Jouer en français</a><a href="../../play-0.4.0.html?lang=ar" lang="ar" dir="rtl">العب بالعربية</a></p>
+      </div>
+      <figure class="premiere">
+        <div class="screen">
+          <video id="trailer" playsinline controls preload="none" poster="media/station.webp" src="media/trailer.mp4" aria-label="Kenitra GTA gameplay trailer" aria-describedby="trailer-description">
+            <track kind="captions" src="media/trailer-en.vtt" label="English" srclang="en" default>
+            <track kind="captions" src="media/trailer-fr.vtt" label="Français" srclang="fr">
+            <track kind="captions" src="media/trailer-ar.vtt" label="العربية" srclang="ar">
+            <a href="media/trailer.mp4">Watch the trailer</a>
+          </video>
+          <button class="slate" hidden aria-controls="trailer"><span aria-hidden="true">▶</span> Watch trailer</button>
+        </div>
+        <figcaption id="trailer-description"><span>From the station square to the Atlantic</span> <a href="media/trailer.mp4" download>MP4 ↓</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrapper band" id="walk">
+    <div class="folio"><p class="label">01 &nbsp; / &nbsp; Free roam</p><a href="#controls">All controls ↓</a></div>
+    <h2>Leave the car for a minute.</h2>
+    <p class="lead">Start as Salmalicious at the station. Meet Hiba, cross the square and visit the river before taking your first job.</p>
+    <div class="sequence">
+      <article>
+        <a class="expand" href="media/character.webp"><img src="media/character.webp" alt="A player trying a brown jacket and dark glasses in the character editor" width="640" height="360"></a>
+        <h3>Two lives in the city</h3>
+        <p>Press <kbd>U</kbd> to switch between Salmalicious and your own character. Open <kbd>K</kbd> to edit your look. You share the story, friends and money. Your save remembers who you were playing.</p>
+      </article>
+      <article>
+        <a class="expand" href="media/hello.webp"><img src="media/hello.webp" alt="The player and Hiba wave to each other in the station square" width="640" height="360"></a>
+        <h3>Say hello</h3>
+        <p>Walk to the fruit cart. Press <kbd>E</kbd> beside Hiba. Try her voice note in Messages, or invite her along from Contacts. Use <kbd>Space</kbd> in front of a bench to climb it.</p>
+      </article>
+      <article>
+        <a class="expand" href="media/doors.webp"><img src="media/doors.webp" alt="Getting into the turquoise hatchback as a scooter waits" width="640" height="360"></a>
+        <h3>Change cars</h3>
+        <p>Walk back down the line of parked cars. <kbd>F</kbd> gets you in. Hold <kbd>A</kbd> or <kbd>D</kbd> as you get out to pick a clear side. Try the turquoise car, then the yellow one.</p>
+      </article>
+      <article>
+        <a class="expand" href="media/river.webp"><img src="media/river.webp" alt="The same character on foot beside the yellow car at the Sebou stop" width="640" height="360"></a>
+        <h3>Reach the Sebou</h3>
+        <p>Follow the gold line or press <kbd>G</kbd> to let the car follow it. At the blue 07 stop, step out towards the water. Save a photo with <kbd>Q</kbd>.</p>
+      </article>
+    </div>
+    <div class="switcher">
+      <a class="action" href="../../play-0.4.0.html?start=foot">Start on foot <span aria-hidden="true">↗</span></a>
+      <a href="day.html">Spend an afternoon with Hiba ↗</a>
+      <a href="#journey">Watch the whole trip ↓</a>
+      <a href="encounters/">Compare the walk, run and sprint ↗</a>
+    </div>
+  </section>
+  <section class="routes" id="routes">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">02 &nbsp; / &nbsp; Around town</p><a href="city/">All 41 neighbourhoods ↗</a></div>
+      <h2>Pick a place to start.</h2>
+      <p class="lead">Each shortcut begins a new outing. To pick up an earlier trip, use <strong>Tab → Saves</strong> in the game.</p>
+      <div class="routes-grid">
+        <article>
+          <a class="expand" href="media/coffee.webp"><img src="media/coffee.webp" loading="lazy" alt="Coffee on the station plaza" width="640" height="360"></a>
+          <p class="label">Place de la Gare</p>
+          <h3>Hiba’s directions</h3>
+          <p>Listen for the blue chairs. Drive past the café and turn towards the yellow spool. Mina needs someone with steady hands. Hold <kbd>Z</kbd> to walk with her coffee.</p>
+          <a href="../../play-0.4.0.html?start=foot">Meet Hiba ↗</a>
+        </article>
+        <article>
+          <a class="expand" href="media/wedding.webp"><img src="media/wedding.webp" loading="lazy" alt="Three wedding cars at Mehdia in a saved sunset postcard" width="640" height="360"></a>
+          <p class="label">Story · Chapter one</p>
+          <h3>Where’s the uncle?</h3>
+          <p>Answer the station cars with two taps on <kbd>J</kbd>. When the van falls behind, slow down or double-tap again for Hiba to take the lead. Your convoy photo goes into Photos.</p>
+          <a href="../../play-0.4.0.html">Lead the wedding ↗</a>
+        </article>
+        <article>
+          <a class="expand" href="media/cabin.webp"><img src="media/cabin.webp" loading="lazy" alt="Street lamps and wipers in the cockpit in the rain" width="640" height="360"></a>
+          <p class="label">Avenue Al Qadissia</p>
+          <h3>The night drive</h3>
+          <p>Try rain after dark in <strong>Tab → Clock</strong>. Pick a station in Radio, then try the coast road with <kbd>N</kbd>. Leave more room to brake on wet asphalt.</p>
+          <a href="../../play-0.4.0.html?start=cockpit">Get behind the wheel ↗</a>
+        </article>
+        <article>
+          <a class="expand" href="media/cross-windshield.webp"><img src="media/cross-windshield.webp" loading="lazy" alt="View between the front seats of a petit taxi on the way to Diouri" width="640" height="360"></a>
+          <p class="label">Bus 07 · Petit taxi · Train</p>
+          <h3>Someone else drives</h3>
+          <p>Try <a href="report.html#through">Gare to Sebou for 13 DH</a>. Take a taxi to Diouri and catch Bus 07. Press <kbd>C</kbd> for a view from the back seat or down the aisle. Press <kbd>E</kbd> on the bus to request a stop. Hold <kbd>Shift</kbd> to shorten the wait. For the train, <a href="report.html#departure">compare the views from the platform</a>.</p>
+          <p>On foot, choose <strong>Tab → Map → Underpass · South</strong>. Press <kbd>G</kbd> to follow the ramp under the tracks. At the far end, turn back towards Centre-ville.</p>
+          <a href="../../play-0.4.0.html?start=train">Find the platform ↗</a>
+        </article>
+        <article>
+          <a class="expand" href="media/stand.webp"><img src="media/stand.webp" loading="lazy" alt="A resident invites the player to a game at a street stall" width="640" height="360"></a>
+          <p class="label">Street league</p>
+          <h3>One more round</h3>
+          <p>Visit a stall, meet the neighbours and play for a print to hang at home. Look in <strong>Tab → Street league</strong> to see where to play next.</p>
+          <a href="../../play-0.4.0.html?start=souk">Go to the market ↗</a>
+        </article>
+        <article>
+          <a class="expand" href="media/surf.webp"><img src="media/surf.webp" loading="lazy" alt="Carving across a wave at Mehdia Plage" width="640" height="360"></a>
+          <p class="label">Mehdia Plage</p>
+          <h3>Catch a wave</h3>
+          <p>Pick up a board with <kbd>E</kbd>, paddle out and turn along the break. Try the volleyball court, swim or walk up to the shaded café terrace.</p>
+          <a href="../../play-0.4.0.html?start=surf">Head to the water ↗</a>
+        </article>
+      </div>
+      <p class="lead"><a href="diouri.html#terrace">Have coffee with Hiba</a> at Café Zhar. Say hello by the fruit cart, choose the terrace on the phone map and press <kbd>G</kbd> to walk there. Sit down and invite her through Contacts.</p>
+      <p class="lead"><a href="reference/?image=8">Take the photo walk</a> to see the real forecourt beside the game at dusk. Walk into 30 views, try a long lens at the station or follow a trawler’s whistle out to sea.</p>
+      <details class="more">
+        <summary>More starting points</summary>
+        <div class="links">
+          <a href="../../play-0.4.0.html?start=home">At home</a>
+          <a href="../../play-0.4.0.html?start=arcade">Shop arcade</a>
+          <a href="../../play-0.4.0.html?start=roof">Rooftop stairs</a>
+          <a href="../../play-0.4.0.html?start=diouri">Diouri</a>
+          <a href="../../play-0.4.0.html?start=river">Corniche</a>
+          <a href="../../play-0.4.0.html?start=garden">Parc Sidi El Boukhari</a>
+          <a href="../../play-0.4.0.html?start=chaabi">Masjid Chaabi</a>
+          <a href="../../play-0.4.0.html?start=kasbah">Kasbah de Mehdia</a>
+          <a href="../../play-0.4.0.html?start=passage">Inside Bab Jdid</a>
+          <a href="../../play-0.4.0.html?start=lake">Sidi Boughaba</a>
+          <a href="../../play-0.4.0.html?start=breakwater">Mehdia breakwater</a>
+          <a href="../../play-0.4.0.html?start=beach">Beach parking</a>
+          <a href="../../play-0.4.0.html?start=bike">Bicycle</a>
+          <a href="../../play-0.4.0.html?start=scooter">Scooter</a>
+          <a href="../../play-0.4.0.html?start=van">Van</a>
+          <a href="../../play-0.4.0.html?start=taxi">Taxi</a>
+          <a href="../../play-0.4.0.html?start=boat">Boat</a>
+          <a href="../../play-0.4.0.html?start=bus">Bus</a>
+          <a href="../../play-0.4.0.html?start=football">Football</a>
+          <a href="../../play-0.4.0.html?start=tennis">Tennis</a>
+          <a href="../../play-0.4.0.html?start=gym">Gym</a>
+          <a href="../../play-0.4.0.html?start=volleyball">Beach volleyball</a>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section class="wrapper band" id="controls">
+    <div class="folio"><p class="label">03 &nbsp; / &nbsp; Controls</p><a href="../../play-0.4.0.html?quality=low">Start on low graphics ↗</a></div>
+    <h2>Choose how to play.</h2>
+    <p class="lead">Press <kbd>×</kbd> on a DualSense to play or continue. <a href="#controller">See the controller layout and two recorded trips</a>. On the keyboard, use the arrows or <kbd>W A S D</kbd>. Try <kbd>Z Q S D</kbd> on a French keyboard. Press <kbd>O</kbd> to remap keys.</p>
+    <div class="keys">
+      <article>
+        <h3>On foot</h3>
+        <dl>
+          <dt><kbd>Z</kbd> / <kbd>Shift</kbd></dt><dd>Walk / sprint</dd>
+          <dt><kbd>Space</kbd></dt><dd>Jump, climb or play</dd>
+          <dt><kbd>E</kbd></dt><dd>Talk, use, buy or board</dd>
+          <dt><kbd>F</kbd></dt><dd>Enter a car or pull a driver out</dd>
+          <dt><kbd>J</kbd> / <kbd>X</kbd></dt><dd>Punch / dodge in free roam</dd>
+          <dt><kbd>U</kbd> / <kbd>K</kbd></dt><dd>Switch character / edit look</dd>
+          <dt><kbd>Y</kbd> / <kbd>Backspace</kbd></dt><dd>Join / decline, leave or surrender</dd>
+        </dl>
+      </article>
+      <article>
+        <h3>Behind the wheel</h3>
+        <dl>
+          <dt><kbd>W</kbd> / <kbd>S</kbd></dt><dd>Accelerate / reverse</dd>
+          <dt><kbd>Space</kbd> / <kbd>X</kbd></dt><dd>Brake / handbrake</dd>
+          <dt><kbd>Shift</kbd></dt><dd>Go faster</dd>
+          <dt><kbd>J</kbd> / <kbd>L</kbd></dt><dd>Horn / mirror</dd>
+          <dt><kbd>I</kbd> / <kbd>T</kbd></dt><dd>Cockpit / swap seats</dd>
+          <dt><kbd>F</kbd></dt><dd>Get out when stopped</dd>
+          <dt><kbd>Backspace</kbd></dt><dd>Surrender when stopped</dd>
+        </dl>
+      </article>
+      <article>
+        <h3>Take a look around</h3>
+        <dl>
+          <dt>Drag / <kbd>C</kbd></dt><dd>Orbit / change view</dd>
+          <dt><kbd>Tab</kbd> / <kbd>O</kbd></dt><dd>Phone / settings</dd>
+          <dt><kbd>M</kbd> / <kbd>G</kbd></dt><dd>Map / follow a pin</dd>
+          <dt><kbd>N</kbd> / <kbd>B</kbd></dt><dd>Route to beach / station</dd>
+          <dt><kbd>Q</kbd> / <kbd>H</kbd></dt><dd>Camera / hide display</dd>
+          <dt><kbd>R</kbd></dt><dd>Reset to the station</dd>
+        </dl>
+      </article>
+    </div>
+    <details id="wanted">
+      <summary>Street encounters, wanted stars and hiding</summary>
+      <p>In solo free roam, use <kbd>J</kbd> to punch and <kbd>X</kbd> to dodge on foot. Hold <kbd>A</kbd> to step left. At the driver’s door of a stopped compact or petit taxi, <kbd>F</kbd> pulls the driver out. A pedestrian or driver may fight back or run and call the police.</p>
+      <p>Each star calls another patrol. Break their line of sight and stay out of the blue areas until the last star clears. If they see you, the chase resumes. Stop and press <kbd>Backspace</kbd> to surrender.</p>
+      <p>You and the officers each have 100 health. Avoid hits for a few seconds to recover. Knock out every officer to walk free. A one-star stop, surrender or defeat can land you in <bdi lang="ar">سجن عكاشة</bdi>. Press <kbd>E</kbd> inside to serve your time. You keep your money.</p>
+      <p><a href="encounters/?clip=win">Win a fight</a> · <a href="encounters/?clip=down">See inside the cell</a> · <a href="encounters/?clip=call">Watch a five-star pursuit</a> · <a href="encounters/?clip=cover">See how to use cover</a> · <a href="encounters/?clip=taxi">Take the wheel of a taxi</a></p>
+    </details>
+    <details>
+      <summary>Phone, directions and story</summary>
+      <p>In <strong>Map</strong>, pick a destination, then press <kbd>G</kbd> outdoors. Steer or brake to take over. On foot, set a pin first. Use <strong>Jobs</strong> for paid work and <strong>Story</strong> for the family campaign. Press <kbd>E</kbd> at a gold marker, then <kbd>1</kbd> or <kbd>2</kbd> when a decision appears.</p>
+      <p>Meet someone first to add them to <strong>Contacts</strong>. Invite a nearby friend with <strong>Come with me</strong>. They can walk with you, join your car or stay at a stop. End an outing from their contact card.</p>
+      <p>The player is silent in normal play. In <a href="../../play-0.4.0.html?voice=review">voice review</a>, open <strong>Tab → Radio</strong> to read three Darija lines and preview their subtitles. You can try a recording of your own. It stays in the tab until you remove it or reload.</p>
+      <p>In photo mode, <kbd>Space</kbd> takes the shot, <kbd>E</kbd> toggles a grid and <kbd>1</kbd>–<kbd>4</kbd> change the framing. Use <kbd>[</kbd> and <kbd>]</kbd> to adjust exposure by half a stop, <kbd>0</kbd> to reset it and <kbd>Q</kbd> to return to play.</p>
+    </details>
+    <details id="controller">
+      <summary>DualSense, subtitles and accessibility</summary>
+      <p><a href="controller/"><strong>Check your DualSense</strong></a> before you play. Move the sticks, try the two triggers and test seven effects. Record what you feel and see separately for USB-C and Bluetooth. Press Options to see your results and × to save them before you leave. From there, press and release △ to play.</p>
+      <p>These silent Chrome recordings use <strong>simulated DualSense input</strong>. Watch the prompts along the bottom. The first film cuts at the page reload. The second shows a complete job.</p>
+      <div class="pair">
+        <figure>
+          <video controls playsinline preload="none" width="1280" height="720" aria-label="Switch from Salmalicious to the other character and back" src="media/protagonists.mp4" poster="media/protagonists.webp"></video>
+          <figcaption><a href="media/protagonists.mp4">Switch and continue</a> Follow Salmalicious out of the car. Switch twice, save and reload both positions.</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" width="1280" height="720" aria-label="Drive, reconnect the controller and deliver oranges to Café Atlas" src="media/station-to-cafe.mp4" poster="media/station-to-cafe.webp"></video>
+          <figcaption><a href="media/station-to-cafe.mp4">Three Oranges</a> Reconnect, mark the map and deliver the fruit. The balance rises from 240 to 305 DH.</figcaption>
+        </figure>
+      </div>
+      <p>Press <strong>×</strong> to play or continue, or <strong>□</strong> to edit your character. Use the left stick to move or steer and the right stick to look. R3 changes the view. Press <strong>○</strong> to get in or out. Squeeze R2 to accelerate or L2 to brake and reverse. L1 sounds the horn. Press <strong>△</strong> to follow a route.</p>
+      <p>On foot, use R1 to sprint, L3 to walk, <strong>×</strong> to jump or climb and <strong>□</strong> to interact. In free roam, L1 punches, D-pad left dodges and D-pad down surrenders when stopped. Hold the stick left to dodge left. At the driver’s door of a stopped compact or taxi, use <strong>○</strong> to take the wheel. In <bdi lang="ar">سجن عكاشة</bdi>, press <strong>□</strong> to serve your sentence.</p>
+      <p>In a shared car, press <strong>D-pad up</strong> to ask for the wheel. The host can hand it over with the same button, and the new driver can use it to give the wheel back.</p>
+      <p><strong>Options</strong> opens the phone and <strong>Create</strong> opens Actions, including character switching. Use the D-pad, <strong>×</strong> and <strong>○</strong> to select, confirm and go back. A keyboard appears when you select a text field. D-pad up opens GPS. If you disconnect, reconnect, release everything and press <strong>×</strong>.</p>
+      <p>Open <strong>Options → Settings → DualSense</strong> to adjust vibration, trigger resistance and pursuit lights separately. Chrome may ask you to select your controller for advanced effects. Skip that prompt to keep playing with standard controls. Physical input and effects on USB-C and Bluetooth still need a Mac playtest.</p>
+      <p>In <strong>Settings</strong>, choose English, French or Arabic, remap keys, enlarge subtitles up to 175%, reduce movement or turn on visual sound cues. If play stutters, try Balanced or Low graphics.</p>
+    </details>
+    <details id="save">
+      <summary>Save, restore or move to another browser</summary>
+      <p>Press <kbd>Enter</kbd> to resume the newest working save, including a manual one. Choose a specific trip in <strong>Tab → Saves</strong>. Fifteen seconds of active play triggers an automatic save. The first trip stays available alongside four rotating trips. Save to one of three manual slots before experimenting. Automatic saves leave those slots alone. <strong>Previous</strong> recovers an earlier version when available.</p>
+      <p>Choose <strong>Export JSON</strong> before clearing site storage or moving between devices. In the new browser choose <strong>Open backup</strong>, then save to a slot. Photos have their own downloads. Private windows may erase progress when closed.</p>
+    </details>
+    <details id="friends">
+      <summary>Ghost races and private rides for up to four people</summary>
+      <img class="inset" src="media/backseat.webp" width="640" height="360" loading="lazy" alt="A passenger watching the driver from the back seat">
+      <p>Choose <strong>Tab → Friends</strong> to race from the station. Finish the drive, then copy the challenge link. It carries the route, time, weather and traffic for this version. Assisted drives are labelled separately.</p>
+      <p>For a live ride, choose <strong>Share the car → Host a ride</strong>. Invite another tab or choose <strong>Another device</strong>. For two devices, give a trusted friend the invitation and paste their private reply back into the host window. Repeat for each seat. Keep the host window open.</p>
+      <p><kbd>T</kbd> passes or requests the wheel. Answer the wedding horn together. If the host leaves, the others can keep playing solo. Direct connections can fail on some networks. Try the same Wi-Fi and keep invitations private.</p>
+    </details>
+  </section>
+  <section id="driving" class="cinema">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">04 &nbsp; / &nbsp; In motion</p><a href="compare/">Compare 266 views ↗</a></div>
+      <h2>Two uninterrupted trips.</h2>
+      <p class="lead">Follow each turn from the player’s camera. Both films use the game’s WebGL scene with the display hidden. The renderer draws one frame at a time for playback at 24 frames per second. These are silent recordings, separate from the speed tests.</p>
+      <p>Watch the driver change cars, steer from the cockpit and step out at the Sebou. We recorded both trips with the same game code as the public preview. Replaying the controls with drawing off reproduced the paths and camera positions at the precision of the logs across all 8,215 frames. <a href="data/replay.json">Check the two runs ↗</a></p>
+      <article class="film" id="lap">
+        <div class="player">
+          <video controls playsinline preload="none" poster="media/lap.webp" src="media/lap.mp4" aria-label="Uncut lap around the station district" aria-describedby="lap-note"></video>
+          <p><a href="media/lap.mp4" download>Download lap</a><a href="data/lap.json">Position and inputs</a></p>
+        </div>
+        <div class="strip">
+          <h3>The station loop</h3>
+          <p id="lap-note">Start at the taxi rank, brake at Diouri and take the return streets. Watch the signal on the way back.</p>
+          <div class="tracker" hidden><svg viewBox="0 0 400 232" aria-hidden="true"></svg><p><span class="where"></span><span class="speed"></span></p></div>
+          <div class="chapters" aria-label="Lap chapters" hidden>
+            <button data-at="0"><time>0:00</time> Place de la Gare</button>
+            <button data-at="16"><time>0:16</time> Turn into Diouri</button>
+            <button data-at="26"><time>0:26</time> Pass the bus</button>
+            <button data-at="70"><time>1:10</time> Approach the light</button>
+            <button data-at="87"><time>1:27</time> Return past the station</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" id="journey">
+        <div class="player">
+          <video controls playsinline preload="none" poster="media/journey.webp" src="media/journey.mp4" aria-label="Station to the Sebou on foot and in three cars" aria-describedby="journey-note"></video>
+          <p><a href="media/journey.mp4" download>Download trip</a><a href="data/journey.json">Position and inputs</a></p>
+        </div>
+        <div class="strip">
+          <h3>The same jacket</h3>
+          <p id="journey-note">The look from the editor above carries through two car changes, a guided drive and a walk at the river. Watch the doors as the player steps out on opposite sides.</p>
+          <div class="tracker" hidden><svg viewBox="0 0 400 100" aria-hidden="true"></svg><p><span class="where"></span><span class="speed"></span></p></div>
+          <div class="chapters" aria-label="Trip chapters" hidden>
+            <button data-at="0"><time>0:00</time> Step out</button>
+            <button data-at="6"><time>0:06</time> Greet Hiba and jump</button>
+            <button data-at="14"><time>0:14</time> Climb the bench</button>
+            <button data-at="21"><time>0:21</time> Change cars twice</button>
+            <button data-at="40"><time>0:40</time> Follow the river route</button>
+            <button data-at="77"><time>1:17</time> Switch to the cockpit</button>
+            <button data-at="219"><time>3:39</time> Walk along the Sebou</button>
+            <button data-at="231"><time>3:51</time> Meet Omar</button>
+          </div>
+        </div>
+      </article>
+      <details id="bus">
+        <summary>Camera repair · Watch the same bus pass twice</summary>
+        <div class="before">
+          <figure>
+            <div class="labels"><strong>Before</strong><strong>After</strong></div>
+            <video controls playsinline preload="none" muted loop poster="media/bus.webp" src="media/bus.mp4" aria-label="Side by side comparison of the chase camera as an oncoming bus passes"></video>
+            <figcaption>The same controls and clock, shown at quarter speed.</figcaption>
+          </figure>
+          <div>
+            <h3>A bus in the next lane</h3>
+            <p>Compare the <a href="media/old-bus.webp">old coach</a> with <a href="media/new-bus.webp">the front of Bus 07</a> at the same station bend.</p>
+            <p>Watch the car’s rear window. The camera used to jump towards it when an oncoming bus passed on the left. The game now checks how much of the line of sight the vehicle blocks. Walls and vehicles directly in the way still pull the camera in.</p>
+            <p id="step"></p><a href="data/camera.json">Compare camera positions</a>
+          </div>
+        </div>
+      </details>
+      <p><a href="diouri.html#turn-lap-592-step">Pass the billboard on Diouri ↗</a> Move one frame at a time through the old and new views. Switch to <a href="diouri.html#turn-trip-1725-step">the guided drive</a> to see the same corner at a different speed.</p>
+      <p><a href="diouri.html">Look up at four façades on Diouri ↗</a> Follow 391 marks in 24 photographs from Café Terminus to the shop beyond the terrace. Choose <strong>Largest miss</strong> to see where a building fits least well.</p>
+      <p><a href="maamora.html">Follow the turn onto Rue Al Maamora ↗</a> Compare nine pairs of game frames with two overhead estimates of planting along the route.</p>
+      <p class="footnote">Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. Buildings, props and passing traffic include estimates and fiction.</p>
+    </div>
+  </section>
+  <section class="wrapper band" id="checks">
+    <div class="folio"><p class="label">05 &nbsp; / &nbsp; Field notes</p><a href="report.html">Read all 30 checks ↗</a></div>
+    <h2>Where the photo ends.</h2>
+    <p class="lead">A photo drive can reproduce an image exactly at its camera position. Step away and the game has to supply depth, walls, passing cars and light. The difference is easiest to see on foot.</p>
+    <p><a href="west.html">Seven seconds at the station ↗</a> Compare two west-facing photographs from October 2026, then <a href="../../play-0.4.0.html?start=dusk">walk into the evening traffic</a>. Look for the train on the roundabout. The lens opens up as you leave the kerb.</p>
+    <div class="pair" id="tammam">
+      <figure>
+        <a class="expand" href="media/old-step.webp"><img loading="lazy" width="640" height="360" alt="In the old test the first step put the lens inside the player’s head" src="media/old-step.webp"></a>
+        <figcaption>Earlier test · The first step obscured the street</figcaption>
+      </figure>
+      <figure>
+        <a class="expand" href="media/new-step.webp"><img loading="lazy" width="640" height="360" alt="The same step in the new build opens onto Rue Ibn Tammam" src="media/new-step.webp"></a>
+        <figcaption>Repaired · Same input, same point on Rue Ibn Tammam</figcaption>
+      </figure>
+    </div>
+    <div class="test-it">
+      <div>
+        <h3>Try the first step</h3>
+        <p>Hold <kbd>P</kbd> to reveal the model. Release it, then walk with <kbd>W</kbd>. The camera now lets the character move clear before drawing them. <kbd>C</kbd> recalls the photo within six metres. Walk farther and it switches perspective.</p>
+      </div>
+      <a class="action" href="../../play-0.4.0.html?photo=mi">Stand on Ibn Tammam ↗</a>
+    </div>
+    <details id="cameras">
+      <summary>Drive through the survey photos</summary>
+      <p>In the game, press <kbd>V</kbd> to cycle viewpoints. Use <kbd>W</kbd> and <kbd>S</kbd> on a photographed road. <kbd>[</kbd> and <kbd>]</kbd> step from camera to camera. Steer or drag to return to the model. Views 5 and 8 are estimates.</p>
+      <div class="links">
+        <a href="../../play-0.4.0.html?view=11">Avenue FAR</a>
+        <a href="../../play-0.4.0.html?view=9">Turn at Diouri</a>
+        <a href="../../play-0.4.0.html?view=12">Diouri approach</a>
+        <a href="../../play-0.4.0.html?view=14">Al Qadissia</a>
+        <a href="../../play-0.4.0.html?view=15">Al Afghani</a>
+        <a href="../../play-0.4.0.html?photo=120699397">Station entrance</a>
+        <a href="../../play-0.4.0.html?photo=120856001">Daylight station</a>
+        <a href="../../play-0.4.0.html?photo=172112732">Night station</a>
+        <a href="../../play-0.4.0.html?view=5">Southbound estimate</a>
+        <a href="../../play-0.4.0.html?view=8">Eastbound estimate</a>
+      </div>
+    </details>
+    <details id="network">
+      <summary>What happens if a picture never arrives?</summary>
+      <p>We held the station surface file until the 12-second limit and failed the retry. The game restored the on-screen controls and identified the 3D model. After walking into the plaza and returning with <kbd>C</kbd>, the photograph loaded at exactly the same position and focal length.</p>
+      <div class="pair">
+        <figure>
+          <a class="expand" href="media/timeout-unavailable.webp"><img loading="lazy" width="768" height="432" alt="The game’s lattice, palms and station signs without the photograph" src="media/timeout-unavailable.webp"></a>
+          <figcaption>While offline · The 3D station</figcaption>
+        </figure>
+        <figure>
+          <a class="expand" href="media/timeout-recovered.webp"><img loading="lazy" width="768" height="432" alt="At the same angle, people crossing the plaza in the original photograph" src="media/timeout-recovered.webp"></a>
+          <figcaption>After retry · <a href="https://commons.wikimedia.org/?curid=120699397">Photo by Bertrand SOUBEYRAND</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+        </figure>
+      </div>
+      <p>On a moving route, the car waits at the last good camera while the next image loads. If it fails, the game keeps you driving on the 3D street. Select the route again to retry. These captures show the game canvas without the interface. The test records include the labels.</p>
+      <div class="links"><a href="data/timeout.json">Station timeout and retry</a><a href="media/timeout-walk.webp">First steps in the plaza</a><a href="data/handoff.json">Held and failed street downloads</a></div>
+    </details>
+    <details id="pixels">
+      <summary>Pixel tests and missing photographs</summary>
+      <p>In an earlier test, Chrome decoded the source images and read back the WebGL canvas at native size with the display hidden. The <a href="data/metrics.json">127 stopped views</a> matched across 213,561,647 RGB pixels. The <a href="data/drive-metrics.json">119 street cameras under throttle</a> matched across 144,764,928. Those include three starting positions at rest and 116 moving crossings.</p>
+      <p>In a separate <a href="data/native.json">software WebGL run</a>, all 503,091,503 RGB pixels matched. This covered 127 stopped views, then 119 cameras in each direction on the three routes. Both passes included 113 moving crossings and six stopped endpoints. The advance was 80 ms per step.</p>
+      <p><a href="data/intermediate.json">Another 1,044 positions</a> sample each gap at nine points. The two camera surfaces and the backing layer covered all 346,374,144 pixels in the software WebGL check. The <a href="#turn">comparison tool</a> shows where the pictures still disagree.</p>
+      <p>When the photographs cover the entire view, the game skips drawing the street underneath. At <a href="../../play-0.4.0.html?photo=k346">camera k346</a>, <span id="photo-calls">WebGL draw calls fell from 1004 to one at rest, and from 1019–1038 to six while moving.</span> All <a href="data/covered.json">14 frames</a> matched a control that still drew the street byte for byte, including the model on <kbd>P</kbd> and the first frame after steering away. This test measured drawing commands at 1280 × 720 on Low.</p>
+      <p>The input photo is available to the renderer in those tests. When we hid one texture at a time, <strong>all 113 comparisons differed</strong>. The geometry still used the full set of photos. Trees, pedestrians and passing cars can stretch or double between views.</p>
+      <p>At each of the 116 joins, we checked ten views in Chrome at 640 × 360. <span id="changed-pixels">At the worst midpoint, 11 pixels changed sharply on Mac and 25 on Linux. Neither run found an uncovered pixel.</span> We counted a change when the absolute differences in red, green and blue added up to more than 90 across the midpoint. The two runs used different renderers and development builds. <a href="data/continuity.json">Mac</a> · <a href="data/continuity-linux.json">Debian with SwiftShader</a></p>
+      <p>The <a href="data/omitted.json">withheld textures</a> and <a href="data/frames.json">1,276 samples between cameras</a> cover different failure modes. The <a href="compare/">comparison viewer</a> keeps the independent 3D street and the original photos separate.</p>
+      <p>Do you have a photo looking along <a href="field/?camera=5">Rue Mohamed Diouri</a> or <a href="field/?camera=8">Avenue Al Qadissia</a>? The nearest available frames face the other way. The camera guide shows the bearing, lets you align your own photo with the model and offers the same comparison at <a href="field/?camera=osm%3A526768142">149 buildings</a>. Photos stay in the tab. Only your note and the game location go into the optional text file.</p>
+    </details>
+    <details id="turn">
+      <summary>Between photos · Compare all 116 crossings</summary>
+      <p>The moving camera projects each neighbouring photograph onto a 3D surface. At the halfway point the two views should agree wherever both see the same object. Move the divider across the street, or open the two frames side by side.</p>
+      <div id="midpoint" hidden>
+        <div class="pair-controls">
+          <button type="button" id="prior-pair" aria-label="Previous midpoint">←</button>
+          <select aria-label="Choose a pair of cameras"></select>
+          <button type="button" id="next-pair" aria-label="Next midpoint">→</button>
+          <button id="layout-pair" type="button" aria-pressed="false">Side by side</button>
+        </div>
+        <div class="pair wipe">
+          <figure><a class="expand"><img width="1280" height="720" alt="Earlier projection"></a><figcaption>Previous calibration</figcaption></figure>
+          <figure><a class="expand"><img width="1280" height="720" alt="Revised projection"></a><figcaption>v0.4.0</figcaption></figure>
+        </div>
+        <label id="divider">Earlier <input type="range" min="0" max="100" value="50" aria-label="Reveal the earlier projection"> v0.4.0</label>
+        <p role="status" aria-live="polite"></p>
+        <p id="lens-area"></p>
+        <nav aria-label="Midpoint links" class="links">
+          <a id="pair-game">Drive from here ↗</a>
+          <a id="pair-source">See the source angle</a>
+          <a id="pair-permalink">Link to this crossing</a>
+        </nav>
+      </div>
+      <p id="mid-error" hidden>Couldn’t load the comparisons. The measurement files below are also available separately.</p>
+      <p>Look for the lamp on <a href="?pair=k346#turn">Al Afghani</a>, the <a href="?pair=k0#turn">westbound turn</a> and the building sign on <a href="?pair=k200#turn">Diouri</a>. At the tree-lined bend, inspect <a href="?pair=k357#turn">the first approach</a> and <a href="?pair=k358#turn">the tree beside the lamp</a>. Some leaves still stretch across the sky.</p>
+      <p>The software WebGL test used the same visible pixels in both versions, before blending. <span id="midpoint-average">Across 73,046,412 shared pixels, the average absolute difference between the two projections fell from 7.98 to 6.54 per colour channel out of 255.</span> Each of the 116 midpoints carries equal weight. All 116 had lower error.</p>
+      <p><span id="midpoint-areas">The two cameras overlapped across 76,385,319 pixels in the earlier model and 74,045,886 in the revised one.</span> Where only one can see a surface the test excludes it from both scores. No independent photograph exists at the halfway point. The slider shows compressed copies of the final blends.</p>
+      <p><a href="data/optics.json">All 116 measurements</a> · <a href="data/overlap.json">Earlier Chrome run</a> · <a href="compare/?view=k196">See the turn from a fixed camera</a></p>
+      <section id="crossing" hidden aria-labelledby="crossing-title">
+        <h3 id="crossing-title">Along the crossing <span id="crossing-name"></span></h3>
+        <p id="crossing-total"></p>
+        <p>Pick a position between the cameras. Shorter bars mean the two views agree more closely. The scale follows each crossing. The thumbnails show the final blend.</p>
+        <div id="crossing-images">
+          <figure><div><img width="960" height="1080" alt=""></div><figcaption>Previous calibration</figcaption></figure>
+          <figure><div><img width="960" height="1080" alt=""></div><figcaption>v0.4.0</figcaption></figure>
+        </div>
+        <p id="crossing-fallback" hidden>The thumbnails couldn’t load. You can still check the scores below.</p>
+        <div class="legend"><span>Earlier</span><span>Revised · lower</span><span>Revised · higher</span></div>
+        <div id="crossing-plot" role="group" aria-label="Distance between cameras. Use arrow keys to move between readings."></div>
+        <p role="status" id="crossing-score"></p>
+        <p id="crossing-area"></p>
+        <div class="pair-controls">
+          <button type="button" id="play-crossing">Play 9 frames</button>
+          <button type="button" id="next-higher">Next higher reading →</button>
+          <a id="crossing-link">Link to this frame</a>
+        </div>
+        <p>These samples use 768 × 432 pixels. The larger slider above uses 1280 × 720, so the scores at 50% can differ. A foreground object can hide a surface seen by only one camera. Near either end, the final blend favours the closer photo.</p>
+        <p id="crossing-cover"></p>
+        <p><a href="data/crossings.json">Download all 1,044 readings</a> · <a href="#midpoint">Choose another crossing ↑</a></p>
+      </section>
+      <p id="crossing-error" hidden>Couldn’t load the nine readings per crossing. <a href="data/crossings.json">Open the measurements</a></p>
+    </details>
+    <details id="minaret">
+      <summary>A second angle on Masjid Lalla Khadija</summary>
+      <div class="pair">
+        <figure>
+          <a class="expand" href="media/khadija-north.jpg"><img loading="lazy" src="media/khadija-north.jpg" width="960" height="720" alt="Street photograph looking towards the minaret between buildings"></a>
+          <figcaption><a href="https://commons.wikimedia.org/wiki/File:Masjid_Lalla_Khadija,_Kenitra_-_panoramio_(1).jpg">Ashraf Ring</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption>
+        </figure>
+        <figure>
+          <a class="expand" href="media/minaret.webp"><img loading="lazy" src="media/minaret.webp" width="960" height="720" alt="Model of the minaret, entrance and surrounding streets"></a>
+          <figcaption>In the game · Estimated second lens</figcaption>
+        </figure>
+      </div>
+      <p>Compare the tower, the gate and the taller building on the left. The height, pavement, shadows and plantings still differ. <a href="compare/?view=53530063">Check the first angle and its earlier model.</a></p>
+    </details>
+    <div class="callout" id="feedback">
+      <div>
+        <h3>Know these streets?</h3>
+        <p>Try five unnamed views before you look at the map. What did you recognise first? Where did the model lose you?</p>
+        <p>In the game, choose <strong>Tab → Map → Report a map error</strong> to place a pin. For controls or performance, choose <strong>O → Playtest report</strong>. Review the report and share it privately with the person who invited you. Nothing is submitted automatically.</p>
+      </div>
+      <div>
+        <a class="action" href="city/recognise.html">Try five views ↗</a>
+        <a href="recognition.html">Try the station test ↗</a>
+        <a href="report.html#local">Run a playtest ↗</a>
+        <a href="city/#reports">Review saved reports ↗</a>
+      </div>
+    </div>
+  </section>
+  <section id="sources" class="sources">
+    <div class="wrapper band">
+      <div class="folio"><p class="label">06 &nbsp; / &nbsp; Credits</p><a href="report.html#changes">What changed ↗</a></div>
+      <h2>Made from many viewpoints.</h2>
+      <p class="lead">Kenitra GTA is an independent work of fiction. The characters, music, stories and businesses are original. Real street locations anchor the game. Times, dimensions and activities include estimates. Please use a real map for travel.</p>
+      <details id="privacy">
+        <summary>Privacy and sharing</summary>
+        <p>The game keeps saves, settings and photos on this device. There are no analytics, accounts, public profiles or automatic uploads. GitHub Pages receives normal requests for the site and its media. External links take you to their respective sites.</p>
+        <p>A shared challenge carries the route and conditions. A report can include an in-game location, your note and optional performance details. A ride shares a character and live driving data. Anyone with a link may be able to read it. Keep personal details out.</p>
+        <p>Direct WebRTC rides can reveal network addresses to peers and to an optional STUN server used to find a connection. No microphone or camera is needed. Stop sharing by leaving the ride. Export saves before clearing the site’s data.</p>
+      </details>
+      <details id="map-data">
+        <summary>Streets, buildings and elevation</summary>
+        <p>Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. The derived road and building databases are available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. The regional extract uses <a href="https://download.geofabrik.de/africa/morocco.html">Geofabrik Morocco</a>, 1 December 2026. Elevation uses NASA SRTM and <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen terrain tiles</a>.</p>
+        <p>Additional outlines from <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft Global ML Building Footprints</a> under <a href="../../map/0.4.0/CDLA-Permissive-2.0.txt">CDLA Permissive 2.0</a>. Hand-drawn estimates and local corrections are marked in the <a href="city/?layer=blocks">building records</a>.</p>
+        <p>Download the <a href="../../map/0.4.0/region.json.gz" download>regional database</a>, <a href="../../map/0.4.0/district.json" download>station district</a> and <a href="../../map/0.4.0/passage.json" download>railway approaches</a>. The atlas reports accessibility in the game. Its boundaries have yet to be agreed with residents.</p>
+      </details>
+      <details id="credits">
+        <summary>Street and station photography</summary>
+        <p>Estimated planting on Rue Al Maamora uses two clipped grids under
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">High Resolution Canopy Height Maps v2</a>,
+        Meta and World Resources Institute, 2026. Source imagery for CHM © 2016 Vantor. Accessed 22 December 2026.
+        <a href="https://registry.opendata.aws/esa-worldcover-vito-composites/">ESA WorldCover project 2021</a> /
+        Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+      </p>
+        <p>Street imagery <a href="https://kartaview.org/terms">© Grab and KartaView Contributors</a>, contributor 13565, 27 May 2018. The drives use frames 178–230 of <a href="https://kartaview.org/details/1224381/197">1224381</a>, 0–23 of <a href="https://kartaview.org/details/1224367/5">1224367</a> and 345–386 of <a href="https://kartaview.org/details/1224361/353">1224361</a>. Additional frames support the <a href="compare/">comparison viewer</a> and <a href="city/#notes">district references</a>. Follow each photo for its source.</p>
+        <p><a href="https://commons.wikimedia.org/?curid=120699397">Station entrance</a> and <a href="https://commons.wikimedia.org/wiki/File:Gare_ONCF_TGV_Kenitra.jpg">Gare ONCF TGV Kenitra</a> by Bertrand SOUBEYRAND, <a href="https://commons.wikimedia.org/?curid=120856001">daylight station</a> by M.Amgas, <a href="https://commons.wikimedia.org/?curid=153918838">train monument</a> by Slomaslo, <a href="https://commons.wikimedia.org/?curid=172112732">night station</a> and <a href="https://commons.wikimedia.org/?curid=172113564">Kénitra-Ville</a> by RACHID BAYA via Wikimedia Commons. <a href="https://www.mapillary.com/app/?pKey=305029074672702&amp;focus=photo">Rue Ibn Tammam</a> via Mapillary.</p>
+        <p>The photographs above and their adaptations retain <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Adaptations include recropped glazing and paving, perspective-corrected windows, clock, grille, storefront signs and projected depth views. The camera comparisons include differently lit, compressed game renders.</p>
+        <p>Masjid Lalla Khadija by Ashraf Ring, <a href="https://commons.wikimedia.org/?curid=53530063">tower detail</a> and <a href="https://commons.wikimedia.org/wiki/File:Masjid_Lalla_Khadija,_Kenitra_-_panoramio_(1).jpg">second angle</a>, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The tower texture was rectified and cropped.</p>
+        <p>The <a href="reference/#all">30 Wikimedia Commons photographs</a> in the photo walk retain their individual author credits and licences. They are resized and re-encoded, with orientation corrected where needed. These files appear only in the guide.</p>
+        <p>Architectural references include the <a href="https://cdn.archilovers.com/projects/025ba3f9-a8ad-484b-a44f-4c741d39c660.pdf">station design brief</a>, <a href="https://commons.wikimedia.org/wiki/File:Kasbah_Mehdia_Portail-wtajri.jpg">Wafaa Tajri’s gateway photograph</a> and <a href="https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Bma%3Bmon01%3B31%3Bfr">Kamal Lakhdar’s account of the kasbah</a> for Museum With No Frontiers.</p>
+      </details>
+      <details>
+        <summary>Cast, music and sound</summary>
+        <p>Original scripts, radio themes, instrument parts and effects. The Darija recordings are synthetic, made with <a href="https://huggingface.co/maromoya/piper-darija/tree/main">maromoya’s Piper Darija M1 v2</a>, DODa / AtlasIA and <a href="https://huggingface.co/datasets/Jip7e/doda-darija-cosyvoice2">Jip7e</a>. Lines were rendered, paced and mixed for the characters. Attributions under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Native speaker review is pending.</p>
+        <p><a href="https://commons.wikimedia.org/wiki/File:Muslim_calling_to_prayer.ogg">Muslim calling to prayer</a> by Aishatu98, CC0, transcoded to MP3. The ambient call plays near mosques at approximate game times. The hours and seasonal routines are fictional and unsuitable for real schedules.</p>
+      </details>
+      <details>
+        <summary>Models, textures and engine</summary>
+        <p>Custom character rigs, hair and clothing adapted from <a href="https://www.makehumancommunity.org/mpfb/faq/build_other_chargen.html">MakeHuman Community</a> assets, CC0. The character editor uses original combinations, wardrobe details and accessories.</p>
+        <p>CC0 models from Mint include a <a href="https://mint.gg/free-3d-models/1990s-compact-hatchback">compact hatchback</a> and simplified figures in a <a href="https://mint.gg/free-3d-models/moroccan-man-in-djellaba">djellaba</a>, <a href="https://mint.gg/free-3d-models/woman-in-hijab">hijab</a>, <a href="https://mint.gg/free-3d-models/student-with-backpack">backpack</a> and <a href="https://mint.gg/free-3d-models/man-in-jeans">jeans</a>. Paint, working doors, trim, cockpit and vehicle details were adapted for play.</p>
+        <p><a href="https://polyhaven.com/license">Poly Haven</a> CC0 assets include <a href="https://polyhaven.com/a/aerial_sand">sand by Rob Tuytel</a>, <a href="https://polyhaven.com/a/asphalt_04">asphalt</a>, <a href="https://polyhaven.com/a/concrete_pavement_02">paving</a>, <a href="https://polyhaven.com/a/palm_tree_bark">bark</a>, <a href="https://polyhaven.com/a/plastered_wall">plaster</a>, <a href="https://polyhaven.com/a/island_tree_02">foliage</a>, stone and <a href="https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky">sky</a>. Textures were cropped, compressed and relit.</p>
+        <p>Built with TypeScript, Vite and <a href="https://threejs.org/">Three.js</a> (<a href="data/three.txt">MIT licence</a>). Gameplay films used an offscreen <a href="https://github.com/drawcall-ai/webgl">WebGL context</a>. Browser checks used separate, disposable profiles.</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrapper">
+    <span>Kenitra GTA &nbsp; / &nbsp; v0.4.0</span>
+    <a href="#privacy">Privacy</a><a href="#feedback">Feedback</a>
+    <a href="report.html#issues">Known issues</a><a href="../0.3.7/">Previous release</a>
+    <a href="#main">Back to top ↑</a>
+    <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+  </div>
+</footer>
+<dialog aria-labelledby="alt">
+  <form method="dialog"><button aria-label="Close enlarged image">×</button></form>
+  <img alt="">
+  <p id="alt"></p>
+</dialog>
+</body>
+</html>

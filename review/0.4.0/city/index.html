@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Street atlas · Kenitra GTA</title>
+<meta name="description" content="Explore the game map of Kénitra. Find places to play, trace tested journeys, compare local street photographs and report a missing detail.">
+<link rel="icon" href="sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="atlas.css">
+<script type="module" src="atlas.js"></script>
+</head>
+<body>
+<a href="#notes" class="skip">Skip to the photographs</a>
+<header class="mast">
+ <a href="../" class="brand"><img src="sun.svg" alt="" width="41" height="41"><span>Kenitra <small>GTA</small></span></a>
+ <span class="separator"></span>
+ <h1>Street atlas</h1>
+ <nav aria-label="City tools">
+  <a href="#notes">Street views</a>
+  <a href="recognise.html">Recognition test</a>
+  <button id="help">Map key</button>
+  <a class="btn go" id="play" href="../../../play-0.4.0.html">Play from the station <span>↗</span></a>
+ </nav>
+</header>
+<main>
+ <div id="status" role="status">Opening the Kénitra map…</div>
+ <div class="workspace" hidden>
+  <aside class="index">
+   <div class="above">
+    <div class="row"><h2 id="directoryName">Districts</h2><span class="count">41</span></div>
+    <label class="find">
+     <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+     <input type="search" id="search" autocomplete="off" placeholder="Find a place" aria-label="Search by district, street, venue or landmark">
+    </label>
+   </div>
+   <nav id="places" aria-label="District list"></nav>
+  </aside>
+  <section class="map" aria-label="Map and routes">
+    <div id="field">
+     <canvas id="city" tabindex="0" aria-label="Map of the study area. Use the arrow keys to move, plus and minus to zoom, and Home to reset. Choose a district from the list."></canvas>
+     <div id="layers" role="group" aria-label="Map layer">
+       <button data-layer="streets" aria-pressed="true">Streets</button>
+       <button data-layer="blocks">Buildings</button>
+       <button data-layer="paths">Footways</button>
+       <button data-layer="places">Landmarks</button>
+       <button data-layer="gaps">Gaps</button>
+       <button data-layer="cars">Traffic</button>
+     </div>
+     <div class="tools panel" aria-label="Map view">
+       <button id="in" aria-label="Zoom in" title="Zoom in">+</button>
+       <button id="out" aria-label="Zoom out" title="Zoom out">−</button>
+       <button id="home" aria-label="Fit city" title="Fit city"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="19" height="19"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15M8 12H16M12 8V16"/></svg></button>
+     </div>
+     <div id="locator" hidden></div>
+     <div id="tooltip" role="status" hidden></div>
+     <div id="legend"></div>
+     <div class="signed">
+      <span id="scale"></span>
+      <span>Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></span>
+     </div>
+     <div id="pinControls" hidden><span>Choose a point on the map or position the crosshair.</span><button id="centrePin">Use centre</button><button id="cancelPin">Cancel</button></div>
+    </div>
+    <div class="row" id="reviewBack" hidden>
+     <button class="text" id="backToList">Return to playtest reports</button>
+     <span class="fine" id="pinNumber"></span>
+    </div>
+    <div class="routing" id="study" hidden>
+     <div class="row">
+      <span class="eyebrow">Gare de Kénitra · 300 m</span>
+      <button class="text" id="fitStudy">Fit study</button>
+     </div>
+     <div class="row controls">
+      <select id="evidence" aria-label="Filter building evidence"></select>
+      <button id="fitPlot" class="line">Find building</button>
+      <button class="pin">Pin a note</button>
+     </div>
+     <div id="buildingNumbers" class="row numbers"></div>
+    </div>
+    <div class="routing" id="journey">
+     <div class="row">
+      <label for="trip" class="eyebrow">Tested journey</label>
+      <button class="text" id="fit">Fit journey</button>
+     </div>
+     <div class="row controls">
+      <select id="trip" aria-label="Choose a tested journey"></select>
+      <div class="switch" id="mode" role="group" aria-label="Travel mode">
+        <button data-mode="drive">Drive</button><button data-mode="detour">Detour</button><button data-mode="walk">Walk</button>
+      </div>
+     </div>
+     <div class="row numbers" id="numbers"></div>
+    </div>
+  </section>
+  <aside id="plotDetail" aria-label="Building record" aria-live="polite" hidden>
+    <button class="frame" id="streetImage" aria-label="Enlarge the game view"><img alt="" id="pavement"><span class="flag" id="screenedLabel">In game · On foot</span><span class="expand" aria-hidden="true">⤢</span></button>
+    <div class="detailBody">
+     <div class="row">
+      <span class="eyebrow" id="record"></span>
+      <div class="switch">
+       <button id="previousPlot" aria-label="Previous building">←</button>
+       <button id="nextPlot" aria-label="Next building">→</button>
+      </div>
+     </div>
+     <h2 id="building"></h2>
+     <p id="streetName"></p>
+     <div class="pair"><a id="visitPlot" class="btn go">Visit on foot ↗</a><button id="flagPlot">Correct it</button></div>
+     <div class="fact"><h3 id="statusTitle"></h3><p id="observationPlot"></p>
+      <button id="showNear" hidden type="button"></button>
+      <details id="sightline" hidden>
+       <summary>Why is this frontage still open?</summary>
+       <div id="candidate">
+        <p class="eyebrow" id="candidateCaption"></p>
+        <button id="toggleFrame" type="button" aria-pressed="false">
+         <img id="candidatePhoto" loading="lazy" width="1280" height="720" alt="">
+         <span id="projection" aria-hidden="true"></span>
+         <span id="switchCaption"></span>
+        </button>
+        <p id="candidateReason"></p>
+        <div id="candidateLinks"></div>
+       </div>
+       <p id="searchSummary" class="fine"></p>
+      </details>
+      <div id="sources"></div></div>
+     <div class="fact"><h3>In the model</h3><dl id="dimensions"></dl><p class="fine" id="estimates"></p></div>
+     <p class="fine" id="creditsPlot"></p>
+    </div>
+  </aside>
+  <aside id="detail" aria-live="polite">
+   <button class="frame" id="arrival" aria-label="Enlarge the in-game arrival"><img id="hero" alt=""><span class="flag" id="flag"></span><span class="expand" aria-hidden="true">⤢</span></button>
+   <div class="detailBody">
+    <div class="row"><span class="eyebrow" id="part"></span><div class="switch">
+      <button id="prev" aria-label="Previous area">←</button><button id="next" aria-label="Next area">→</button></div></div>
+    <h2 id="district"></h2><div id="arabic" lang="ar" dir="rtl"></div>
+    <p id="placeName"></p>
+    <div class="localGame"><span id="stamp"></span><span><strong id="activity"></strong><small id="soundscape"></small></span></div>
+    <p id="task"></p>
+    <a id="visit" class="btn go">Start here on foot <span aria-hidden="true">↗</span></a>
+    <div class="pair">
+      <a href="#notes" class="btn line">Compare photos ↓</a>
+      <button class="line pin">Pin a note</button>
+    </div>
+    <div class="fact"><h3>Nearby on the map</h3><div id="nearby"></div></div>
+    <p class="fine">Each stall, host and challenge is fictional. The district name comes from a mapped place label.</p>
+   </div>
+  </aside>
+ </div>
+ <section class="paper" id="surveyNotes" hidden>
+   <span class="eyebrow">34.252907° N &nbsp; 6.582254° W</span>
+   <h2>The station study</h2>
+   <div class="coverage">
+    <div><h3>What is on the map?</h3><p>These are the buildings whose source outlines touch the 300 m circle, measured from the approach on Avenue Al Qadissia. The white dashes on a selected building trace its source outline. The fill is the footprint used by the game. The orange arrow points from the player towards the building.</p>
+    <p>Choose a building by name, street, number or source ID. Use <b>Visit on foot</b> to look around. Press C in the game for a third-person view. A wall, trees or another building can hide a frontage. The map shows the nearest named street, which may differ from the address.</p></div>
+    <div><h3>What still needs a photograph?</h3><p>A frontage reference can cover just one detail or one side. Some references date to 2018. Roof observations help distinguish the skyline but leave the façades unchecked. Grey-purple buildings have no photo match. Building heights and entrances are estimates unless a surveyed figure is given.</p>
+    <p>The outlines use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft Global ML Building Footprints</a> and approximate infill from <a href="https://kartaview.org">KartaView</a>. Read the <a href="../#sources">credits</a> and <a href="../../../map/0.4.0/district.json" id="shapes">download the study geometry</a>.</p></div>
+   </div>
+   <div class="footer row"><button class="text" id="backToCity">See all districts</button><button class="text" id="copyPlot">Copy building link</button></div>
+ </section>
+ <section class="paper" id="notes" hidden>
+   <div class="row wide">
+    <div>
+      <span class="eyebrow" id="date"></span>
+      <h2 id="title"></h2>
+    </div>
+    <div class="switch" id="lens" role="group" aria-label="Game camera">
+      <button data-lens="lane" aria-pressed="true">Nearby lane</button><button data-lens="location">Original geotag</button>
+    </div>
+   </div>
+   <p id="observation"></p>
+   <div id="pairs"></div>
+   <p class="credit">Street photography <a href="https://kartaview.org/terms">© Grab and KartaView Contributors</a>, contributor 13565. The photographs are unchanged and licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Archive dates and links appear under each frame. The game views show the playable 3D world with no photograph overlaid.</p>
+   <section class="coverage">
+    <div><span class="eyebrow">Source coverage</span><h2 id="surveyArea"></h2><p id="streets"></p></div>
+    <div><dl id="details"></dl><p class="fine" id="localSource"></p></div>
+   </section>
+   <div class="review row">
+     <div><h3>What would you change?</h3><p>Mark a missing street, shopfront, crossing or local detail. You can write in Arabic, French or English. A report stays on your device until you share it.</p></div>
+     <button class="pin go">Pin a correction</button>
+   </div>
+   <div class="footer row"><button class="text" id="method">Data, limits and route checks</button><button class="text" id="readReports">Review playtest reports</button><button class="text" id="copy">Copy this view</button><a href="#">Back to the map ↑</a></div>
+ </section>
+</main>
+<dialog id="zoom">
+ <div class="row"><h2 id="caption"></h2><button aria-label="Close image" data-close>×</button></div>
+ <img id="full" alt="">
+ <div id="attribution"></div>
+</dialog>
+<dialog id="info">
+ <div class="row"><h2>How to read the atlas</h2><button aria-label="Close map key" data-close>×</button></div>
+ <div id="overview"></div>
+ <h3>What the layers show</h3>
+ <p><b>Streets</b> shows the roads of the playable area. The station, Sebou and Mehdia have their own game zones. The outer dashed line is a proposed play boundary. Residents have yet to confirm it.</p>
+ <p><b>Buildings</b> opens the station study. Choose any coloured outline to see the model, inspect its sources, walk there or suggest a correction. The list filters by street, number or source ID. For a missing façade, open the explanation to see where the camera search led. Press a marked photograph to switch to the same view in the game.</p>
+ <p><b>Footways</b> separates mapped paths, sidewalk tags on roads and separately mapped sidewalks. A sidewalk tag may refer to just one side. Other visible pavement is an estimate. Foot journeys can include time on roads.</p>
+ <p><b>Landmarks</b> shows nearby places from the map extract, including mosques, pitches and cafés. Icons indicate source records. Only certain places in the game have activities or accessible interiors.</p>
+ <p><b>Gaps</b> marks road segments outside the round trip from the station and walking links on a separate network. Cul-de-sacs are marked separately. Some gaps are expected at one-way ramps and outer edges. Pin a correction where the game misses a real connection.</p>
+ <p><b>Traffic</b> shows the station circuit and selected neighbourhood and motorway routes. The lines are centre lines. The vehicles follow smoothed lanes and yield at junctions.</p>
+ <h3>How the checks work</h3><div id="checks"></div>
+ <section id="crossings" hidden aria-labelledby="crossing-title">
+  <h3 id="crossing-title">Try a crossing</h3>
+  <p>Each footbridge was walked both ways. On the nine road decks, the tests followed both edges in both directions. Two decks carry separate one-way roads.</p>
+  <label>Bridge<select id="span"></select></label>
+  <div id="spanDetail" aria-live="polite">
+   <p id="spanTests"></p>
+   <p id="spanIds" class="fine"></p>
+  </div>
+  <div class="pair"><button class="line" id="locateSpan">Find on map</button><a class="btn go" id="walkSpan">Walk across ↗</a></div>
+  <p class="fine"><a href="../data/paths.json">Walking tests</a> · <a href="../data/connections.json">Driving tests</a> · <a href="../data/districts.json">Districts</a></p>
+ </section>
+ <h3>Street photographs</h3>
+ <p>The nearest photographs sometimes show only an approach road. Each caption gives the distance to the map label. Both cameras follow the archived heading. Two estimated headings use the next section of a track. The nearby lane camera can shift up to 13 m and uses the game's 1.5× viewfinder. Neither lens is calibrated to the original camera.</p>
+ <h3>Sources and reuse</h3>
+ <p id="source"></p>
+ <p>These routes are for the game. Consult local sources for real travel. The atlas does not request your physical location. It runs the comparisons on this device.</p>
+</dialog>
+<dialog id="reports" aria-labelledby="reportsTitle">
+ <div class="row"><h2 id="reportsTitle">Playtest reports</h2><button data-close aria-label="Close playtest reports">×</button></div>
+ <p>Open one or more JSON reports saved in the game or street atlas. You can also resume a saved review from this release.</p>
+ <label class="fine" for="imports">Choose files on this device</label>
+ <div class="reviewFiles">
+  <input id="imports" type="file" accept=".json,application/json" multiple autocomplete="off">
+  <button id="forgetList" class="line" disabled>Clear list</button>
+ </div>
+ <p class="fine" id="importResult" role="status">Reports stay in memory in this tab. Save your review before closing the page. Nothing is sent.</p>
+ <div id="workList" hidden>
+  <div class="filters">
+   <label>Topic<select id="topic"></select></label>
+   <label>Status<select id="stage"></select></label>
+   <label>Search<input type="search" id="words" maxlength="160" autocomplete="off" dir="auto"></label>
+  </div>
+  <div class="row reportNav"><strong id="reviewCount"></strong>
+   <div>
+    <button id="prevReport" aria-label="Previous report">←</button>
+    <button id="nextReport" aria-label="Next report">→</button>
+   </div>
+  </div>
+  <div id="selectedNote">
+   <select id="which" aria-label="Choose a report"></select>
+   <article class="paper">
+    <h3 id="topicTitle" dir="auto"></h3>
+    <p id="context" class="fine" dir="auto"></p>
+    <p id="message" dir="auto"></p>
+    <p id="measure" class="fine" dir="auto"></p>
+    <div class="pair">
+     <button id="viewNote" class="line">Locate on map</button>
+     <a class="btn go" id="testPin" target="_blank" rel="noopener noreferrer">Check in game ↗</a>
+    </div>
+    <p class="fine">The game link carries the pin and a standard prompt. Private comments and performance details stay here.</p>
+   </article>
+   <div class="filters">
+    <label>Review status<select id="resolution"></select></label>
+    <label class="long">Change or retest notes<textarea id="followUp" dir="auto" rows="2" maxlength="720" autocomplete="off" spellcheck="false"></textarea></label>
+   </div>
+  </div>
+  <div class="pair">
+    <button id="saveList" class="go">Save private review</button>
+    <button id="saveTally" class="line">Save counts only</button>
+  </div>
+  <p class="fine">Both exports cover the full list. The private review contains the original comments. The counts file omits notes, locations and device details. These are reports, not a count of players.</p>
+  <p class="fine" role="status" id="fileReceipt"></p>
+ </div>
+</dialog>
+<dialog id="report">
+ <div class="row"><h2>Pin a correction</h2><button data-close aria-label="Close report">×</button></div>
+ <p id="where"></p>
+ <label>Topic<select id="category"><option>Map correction</option><option>Missing detail</option><option>Performance</option><option>Controls</option></select></label>
+ <label>What needs attention?<textarea id="note" rows="5" dir="auto" maxlength="480" placeholder="A street name, a missing place or a detail you remember…"></textarea></label>
+ <p class="fine">Leave out names, phone numbers and private addresses. Anyone you share the link with can read the note and see the pin. This page sends nothing automatically.</p>
+ <div class="pair"><button class="go" id="sharePin">Copy game link</button><button class="line" id="download">Save report</button></div>
+ <label hidden id="manual">Copy this link<input readonly id="url"></label>
+ <p role="status" id="receipt"></p>
+</dialog>
+<div id="snack" role="status" hidden></div>
+</body>
+</html>

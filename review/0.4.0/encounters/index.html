@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare two walks across Gare de Kénitra. See both driver reactions and follow a search on the map in eight free-roam encounters.">
+<title>Movement and street encounters · Kenitra GTA</title>
+<link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../release.css">
+<link rel="stylesheet" href="screen.css">
+<script type="module" src="screen.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the films</a>
+<header>
+ <div class="mast">
+  <a href="../" class="brand"><img src="../city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+  <nav aria-label="Field guide"><a href="#controls">Controls</a><a href="#reference">References</a><a href="#testing">How we checked</a></nav>
+  <a class="action play" id="open" href="../../../play-0.4.0.html?start=bench">Play here ↗</a>
+ </div>
+</header>
+<main id="main">
+ <section class="theatre" aria-labelledby="films">
+  <div class="wrapper">
+   <div class="film-title">
+    <h1 id="films">Street encounters</h1>
+    <p>Gare de Kénitra &nbsp; / &nbsp; v0.4.0</p>
+   </div>
+   <div class="choices" aria-label="Choose a clip" role="group">
+    <div><span>Movement</span>
+     <a href="back.mp4" data-film="back">Rear</a>
+     <a href="side.mp4" data-film="side">Side</a>
+    </div>
+    <div><span>On foot</span>
+     <a href="fight.mp4" data-film="fight">Dodge</a>
+     <a href="call.mp4" data-film="call">Five stars</a>
+     <a href="cover.mp4" data-film="cover">Hide</a>
+     <a href="win.mp4" data-film="win">Win</a>
+     <a href="down.mp4" data-film="down">Defeat</a>
+    </div>
+    <div><span>Driving</span>
+     <a href="compact.mp4" data-film="compact">Compact</a>
+     <a href="taxi.mp4" data-film="taxi">Taxi</a>
+     <a href="stop.mp4" data-film="stop">Arrest</a>
+    </div>
+   </div>
+   <div id="loading" role="status">Choose a film above to open its MP4. The first two show the old movement on the left and the new movement on the right.</div>
+   <article id="player" hidden>
+    <div id="monitor">
+     <div id="screen">
+      <video id="movie" playsinline muted preload="none" aria-label="Game recording"></video>
+      <div id="angles" hidden>
+       <div>
+        <canvas width="960" height="540" id="before" aria-label="Before"></canvas><span>Before</span>
+        <div class="contact" aria-label="Before · foot contact" role="group" hidden><b>Left</b><b>Right</b></div>
+       </div>
+       <div>
+        <canvas width="960" height="540" id="after" aria-label="Now"></canvas><span>Now</span>
+        <div class="contact" aria-label="Now · foot contact" role="group" hidden><b>Left</b><b>Right</b></div>
+       </div>
+      </div>
+      <button id="surface" type="button" aria-label="Play"></button>
+     </div>
+     <div class="transport" aria-label="Playback" role="group">
+      <input id="scrub" aria-label="Recording frame" type="range" min="0" value="0" step="1">
+      <button id="play" type="button">Play</button>
+      <div class="step">
+       <button id="earlier" aria-label="Previous frame" title="Previous frame">−1</button>
+       <button id="later" aria-label="Next frame" title="Next frame">+1</button>
+      </div>
+      <span id="clock"></span>
+      <select id="speed" aria-label="Playback speed">
+       <option value="1">1×</option><option value="0.5">½×</option><option value="0.25">¼×</option>
+      </select>
+      <button id="detail" aria-pressed="false">Closer</button>
+      <button id="footwork" aria-pressed="false" aria-controls="legend">Foot contact</button>
+      <button id="repeat" aria-pressed="false">Loop</button>
+      <button id="full" aria-label="Full screen" title="Full screen" hidden>
+       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M9 4H4V9M15 4H20V9M20 15V20H15M4 15V20H9"/>
+        <path d="M4 9H9V4M15 4V9H20M4 15H9V20M15 20V15H20"/>
+       </svg>
+      </button>
+     </div>
+     <p id="legend" hidden>Underlined shoes are within 12 mm of the ground. When neither is underlined both feet are in the air.</p>
+    </div>
+    <div class="notes">
+     <div class="writeup">
+      <h2 id="title"></h2>
+      <p id="copy"></p>
+     </div>
+     <div class="marks">
+      <div id="cuts" role="group" aria-label="Jump to an event"></div>
+      <p class="film-links"><a id="link" href="?clip=back">Link to frame</a> <a id="file" href="back.mp4">Open MP4 ↗</a></p>
+     </div>
+    </div>
+   </article>
+   <p id="error" role="alert" hidden></p>
+  </div>
+ </section>
+ <section id="controls" class="notes-band wrapper">
+  <p class="label">Solo free roam</p>
+  <h2>Try it in the street</h2>
+  <div class="columns">
+   <div>
+    <h3>Footwork</h3>
+    <p>Use the arrows to run. Hold <kbd>Z</kbd> to walk or <kbd>Shift</kbd> to sprint. Drag to turn the camera.</p>
+    <p>Near a passerby, <kbd>J</kbd> throws a punch. A raised fist warns you to move. <kbd>X</kbd> dodges to the right. Hold <kbd>A</kbd> with it for the left.</p>
+    <a href="../../../play-0.4.0.html?start=foot">Walk at the station ↗</a>
+   </div>
+   <div>
+    <h3>Taking the wheel</h3>
+    <p>Wait for a compact or a red petit taxi to stop or slow to a crawl. Stand beside its left front door. When the prompt appears, press <kbd>F</kbd>. Both people need clear pavement beside the door.</p>
+    <p>Watch the driver. Some return to the window. Others run to get help.</p>
+    <a href="../../../play-0.4.0.html?start=qadissia">Go to Al Qadissia ↗</a>
+   </div>
+   <div>
+    <h3>The search</h3>
+    <p>Each star calls another unit. Circles mark officers, rectangles mark cars and the blue areas show where police are looking. A wall can cut off their view. Wait until the stars disappear.</p>
+    <p>At one star, staying stopped for five seconds can lead to arrest. At any level, stop and press <kbd>Backspace</kbd> to surrender. Defeat, surrender and arrest take you to <bdi lang="ar">سجن عكاشة</bdi>. Your money stays with you. Press <kbd>E</kbd> inside to serve your time and leave.</p>
+    <p>You and each officer start with 100 health. Slip away for a few seconds to recover. Officers recover too. At zero, they stay down. Knock out the last officer to walk away.</p>
+    <a href="../#controls">All controls ↗</a>
+   </div>
+  </div>
+  <p class="gamepad">On a standard controller, use LB to punch, D-pad left to dodge and D-pad down to surrender. On the keyboard, press <kbd>O</kbd> to reassign controls.</p>
+ </section>
+ <section id="reference" class="paper">
+  <div class="notes-band wrapper">
+   <p class="label">Movement study</p>
+   <h2>Watch the supporting foot</h2>
+   <p class="lede">Look for the moment the hips pass over the shoe, then watch the opposite arm. For the turn, compare how the character’s chest follows the change in direction. These are the three GTA VI videos used for visual reference.</p>
+   <div class="columns references">
+    <a href="https://www.youtube.com/watch?v=mjYJIHLWzs8&amp;t=291s" target="_blank" rel="noopener"><span>4:51–5:03 · Lil McQueen 2.0</span><strong>The hotel entrance ↗</strong>From stepping out of the car to the first relaxed strides.</a>
+    <a href="https://www.youtube.com/watch?v=YF_Wv7TRMhM&amp;t=391s" target="_blank" rel="noopener"><span>6:31–6:55 · Swagg</span><strong>The shopping plaza ↗</strong>Look at the forward lean, heel lift and change of direction before the cut.</a>
+    <a href="https://www.youtube.com/watch?v=5Jh7Qm_qICU&amp;t=140s" target="_blank" rel="noopener"><span>2:20 · Downtown Vice City</span><strong>A steady walk ↗</strong>Follow the shoulders and the small differences between left and right.</a>
+   </div>
+   <p>Kenitra GTA uses its own character and procedural motion. The feet keep a contact point in the street until lift-off. At a stop they settle one at a time. The arm swing is more regular than the reference, and the player can change direction faster. Abrupt reversals can still pivot a shoe. The timings and animation are original.</p>
+   <p class="footnote">The first two links follow the <a href="https://openclip.app/tools/gta-6-footage-library/places/ocean-beach-west">OpenClip index</a>. The clips stay on their original channels.</p>
+  </div>
+ </section>
+ <section id="testing" class="notes-band wrapper">
+  <p class="label">Recording notes</p>
+  <h2>How we checked</h2>
+  <div class="columns">
+   <div>
+    <h3>Same route, two builds</h3>
+    <p>The same character starts beside a bench. Each camera follows the same 276 positions on the square at a distance of 4.10 m. Both takes turn on the first frame of steering. <strong>Closer</strong> crops both images equally. <strong>Foot contact</strong> marks when each shoe reaches the ground.</p>
+    <p id="measured"></p>
+    <p id="feet"></p>
+   </div>
+   <div>
+    <h3>One car, one driver</h3>
+    <p>The car keeps its model and traffic identity. The test checks that it leaves the traffic simulation, that the driver remains outside and that the car is still driveable after restoring a save.</p>
+    <p id="saves"></p>
+   </div>
+   <div>
+    <h3>Where the view ends</h3>
+    <p>The map and police use the same outline. Its edges stop at walls. During a search, a second check removes the walls from the sight calculation alone to identify moments where the building hid the player.</p>
+    <p id="cones"></p>
+   </div>
+  </div>
+  <p class="method">Silent recordings at 24 frames per second with scripted keyboard and pointer input. The release build ran in an offscreen WebGL context. The movement takes use Balanced graphics and the encounters use Low. The encounter films show the live minimap at a larger size, along with the game’s messages, wanted level, speed and wallet. Key presses are added for the films. Test measurements come from separate runs with the same inputs.</p>
+  <p class="film-links"><a href="../data/encounters.json">Measurements and event times</a> <a href="../report.html#check-18">Playtest notebook</a> <a href="../session.html">Share a playtest</a></p>
+ </section>
+</main>
+<footer><div class="wrapper"><span>Kenitra GTA &nbsp; / &nbsp; v0.4.0</span><a href="../">Field guide</a><a href="../#privacy">Privacy</a><a href="https://www.openstreetmap.org/copyright">Map © OpenStreetMap contributors</a></div></footer>
+</body>
+</html>
