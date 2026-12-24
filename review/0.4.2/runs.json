@@ -1,0 +1,94 @@
+{
+  "version": "0.4.2",
+  "build": "8cdd2f306d0c7de81e7dbe47fb064498927a616900275210a73ddb93ffca0bf3",
+  "replay": "fc7d3f9c43225590e927baf326a07050e07ce4aed612066b0844ed659b8cc83f",
+  "runs": [
+    {
+      "control": "W",
+      "seconds": 5,
+      "metres": 208.336,
+      "kmh": 150.002,
+      "metresToStop": 113.909,
+      "tree": {
+        "kmh": 150,
+        "contacts": 1
+      }
+    },
+    {
+      "control": "Simulated R2",
+      "seconds": 5,
+      "metres": 208.336,
+      "kmh": 150.002,
+      "metresToStop": 113.909,
+      "tree": {
+        "kmh": 150,
+        "contacts": 1
+      }
+    }
+  ],
+  "crossings": [
+    {
+      "result": "miss",
+      "seconds": 16,
+      "stars": 0,
+      "maxPatrols": 0,
+      "hits": 0
+    },
+    {
+      "result": "injured",
+      "seconds": 16,
+      "stars": 2,
+      "maxPatrols": 2,
+      "hits": 1
+    },
+    {
+      "result": "fatal",
+      "seconds": 16,
+      "stars": 4,
+      "maxPatrols": 4,
+      "hits": 1
+    }
+  ],
+  "stars": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "drives": [
+    {
+      "start": "station",
+      "displacementMetres": 76.18,
+      "contacts": 0
+    },
+    {
+      "start": "achabab",
+      "displacementMetres": 86.621,
+      "contacts": 0
+    },
+    {
+      "start": "haouzia",
+      "displacementMetres": 121.814,
+      "contacts": 0
+    }
+  ],
+  "media": {
+    "film": {
+      "frames": 1080,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seconds": 45,
+      "bytes": 2874516,
+      "audio": false
+    },
+    "files": {
+      "drive.mp4": "f5dc7bd4e23e254cafc132a3bcc7c3116a511ce4cf2cd8d85d911f8c5bb7cfd2",
+      "rabat.webp": "bb96d182366708abdd8f9b58b506b1bc5595ffc86b37063967e28e55a1ed9e08",
+      "driving.webp": "528526ba35993b499c7a52a491dba3b29b0a2bb4214cf6a56b76f05d5f23a03b",
+      "driving-focus.webp": "e44fc8f9c77fa84b5a8c3d9ff551e2b18c786b9615bc0376a70f057152c9ed5d",
+      "walking.webp": "059a90bbcbc0479af7b67e6dc80fe3fabb2e89f60d56aab24e2d8db6632d28b7",
+      "walking-focus.webp": "454efdaba7ddebe252b40090ab0c2dfa3bb4a9608e32a00913b17b0989fbfe50"
+    }
+  }
+}

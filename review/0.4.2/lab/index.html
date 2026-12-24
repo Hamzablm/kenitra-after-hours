@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d2129">
+  <meta name="description" content="Time a station drive, six city scenes or an hour to the coast. Kenitra GTA v0.4.2.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Test your computer · Kenitra GTA</title>
+  <link rel="icon" href="../city/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../release.css">
+  <link rel="stylesheet" href="../report.css">
+  <link rel="stylesheet" href="display.css">
+  <script type="module" src="display.js"></script>
+</head>
+<body>
+<a href="#setup" class="skip">Skip to test settings</a>
+<header>
+  <div class="mast">
+    <a href="../" class="brand"><img src="../city/sun.svg" alt="" width="42" height="42"><span>Kenitra <small>GTA</small></span></a>
+    <nav aria-label="Tests"><a href="../#performance">Results</a><a href="#method">Method</a><a href="../../0.4.0/#privacy">Privacy</a></nav>
+    <a class="action play" href="../../../play-0.4.2.html">Play now <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+  <div class="cover">
+    <div class="wrapper board">
+      <div class="setup" id="setup">
+        <p class="label">Performance &nbsp; / &nbsp; v0.4.2</p>
+        <h1>Test your <em>computer.</em></h1>
+        <p>Watch the game drive itself. Your saves and settings stay separate. Results stay in this tab until you download them.</p>
+        <fieldset id="choices">
+          <legend>Test settings</legend>
+          <label for="suite">Route</label>
+          <select id="suite">
+            <option value="short">First drive · 45 seconds</option>
+            <option value="city">Six scenes · 3 minutes plus loads</option>
+            <option value="hour">Back and forth to Mehdia · 1 hour</option>
+          </select>
+          <label for="screen">Graphics</label>
+          <select id="screen">
+            <option value="low">Low · 1280 × 720</option>
+            <option value="balanced">Balanced · 1920 × 1080</option>
+            <option value="high">High · 1080p with display scaling</option>
+          </select>
+        </fieldset>
+        <div class="buttons">
+          <button class="action play" id="run">Start test</button>
+          <button class="action stop" id="stop" hidden>Stop test</button>
+          <button class="action save" id="save" disabled>Save results</button>
+        </div>
+        <p id="cost">Keep the tab visible. Close other games and unplug controllers. The longer test uses substantial battery power.</p>
+        <noscript>Enable JavaScript to run the game.</noscript>
+      </div>
+      <div class="preview">
+        <div id="stage"><img id="still" src="../media/station.webp" alt="Station drive in Kénitra" width="1280" height="720"></div>
+        <div class="readout">
+          <span id="now" role="status">Ready when you are</span>
+          <span id="timer">00:00</span>
+        </div>
+        <progress id="bar" value="0" max="1" aria-label="Test progress"></progress>
+        <dl>
+          <div><dt>Frames / s</dt><dd id="rate">—</dd></div>
+          <div><dt>95th percentile</dt><dd id="high">—</dd></div>
+          <div><dt>Longest frame</dt><dd id="worst">—</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <section class="wrapper band" id="summary" hidden>
+    <div class="folio"><p class="label">On this computer</p><a href="#method">How to read this ↓</a></div>
+    <h2>Frame times.</h2>
+    <p id="verdict" class="lead"></p>
+    <div class="results" role="region" tabindex="0" aria-label="Measured scenes">
+      <table>
+        <caption>Animation intervals, including spikes. Movement is measured from the start of each scene load.</caption>
+        <thead><tr><th>Scene</th><th>Pixels</th><th>Movement</th><th>Frames/s</th><th>95th</th><th>Peak</th><th>Over 50 ms</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="plotHead">
+      <label for="scene">Scene</label><select id="scene"></select>
+      <label for="value">Plot</label>
+      <select id="value"><option value="fps">Frames / second</option><option value="p95">95th percentile · ms</option><option value="peak">Longest frame · ms</option><option value="jsHeapMiB">JavaScript heap · MiB</option><option value="geometries">Geometry objects</option><option value="textures">Textures</option></select>
+    </div>
+    <div class="chart"><svg viewBox="0 0 800 146" preserveAspectRatio="none" role="img" aria-labelledby="range"><path id="line" d="M0 0"/></svg></div>
+    <p id="range"></p>
+    <label class="note" for="device">Optional test notes to include with the download</label>
+    <textarea id="device" maxlength="400" rows="3" placeholder="Computer model, graphics card, operating system, browser version, network or power mode. Leave out your name."></textarea>
+    <p id="receipt" role="status"></p>
+    <button class="action play" id="download">Download this test</button>
+  </section>
+  <section class="wrapper band" id="method">
+    <div class="folio"><p class="label">Method</p><a href="../../0.4.1/#performance">Previous runs ↗</a></div>
+    <h2>One trip at a time.</h2>
+    <div class="notes">
+      <article>
+        <h3>The route</h3>
+        <p>First drive starts on Al Qadissia and heads towards the Sebou. Six scenes adds the souk, an apartment, the rooftop stairs, rain and football. Each scene loads separately and runs for 30 seconds.</p>
+        <p>The hour follows the guide from the station to the river, the coast and back. It repeats that route until time runs out. A collision, hidden tab or context loss interrupts the measurement.</p>
+      </article>
+      <article>
+        <h3>The numbers</h3>
+        <p>The goals are 30 frames a second at 720p on an integrated laptop and 60 at 1080p on a gaming PC. A slow frame can interrupt a smooth average. The 95th percentile tells you how quickly 95% of frames arrived.</p>
+        <p>The live display updates every five seconds. The table uses the entire scene. Browser animation callbacks include display limits and measurement overhead. High can draw more pixels on a high-density display.</p>
+      </article>
+      <article>
+        <h3>The limits</h3>
+        <p>These runs use your current connection and cache. They do not simulate a cold 25 Mbps download. The timer records the first movement or match action. A memory sample covers the JavaScript heap where available. Graphics memory is separate.</p>
+        <p>The test uses a fresh temporary game in this page. No result is sent. Saving creates a JSON file with the game build identifier, scene measurements, resolution and any notes you entered. Review it before you share it.</p>
+      </article>
+    </div>
+    <a class="action play" href="#setup">Back to the start ↑</a>
+  </section>
+</main>
+</body>
+</html>
