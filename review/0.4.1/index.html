@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Drive past Rue Ibn Tammam and compare two chase cameras over the same stretch of Avenue Al Qadissia in Kenitra GTA.">
+<title>Passing Rue Ibn Tammam · Kenitra GTA</title>
+<link rel="icon" href="city/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="camera.css">
+<script type="module" src="camera.js"></script>
+</head>
+<body>
+<a class="skip" href="#screen">Skip to the replay</a>
+<header><div class="bar">
+ <a class="brand" href="../../play-0.4.1.html"><img width="42" height="42" alt="" src="city/sun.svg">Kenitra <b>GTA</b></a>
+ <nav aria-label="Game and tests"><a href="../0.4.0/">Field guide</a><a href="../0.4.0/encounters/">Street encounters</a><a href="lab/">Test your device</a></nav>
+ <a class="play" href="../../play-0.4.1.html">Play 0.4.1 ↗</a>
+</div></header>
+<main>
+ <div class="caption"><div>
+  <p class="overline">Gare de Kénitra &nbsp; / &nbsp; Avenue Al Qadissia</p>
+  <h1>Passing Rue Ibn Tammam</h1>
+ </div><p>Compare two chase cameras on the return leg. Watch the red hatchback as the sign crosses the frame.</p></div>
+ <section aria-label="Camera comparison" id="screen" tabindex="-1">
+  <div class="film" id="film" data-mode="both">
+    <video muted playsinline preload="metadata" id="movie" poster="passing.jpg" src="passing.mp4" aria-label="Before and after. The unmodified camera passes behind the sign. The revised view keeps the car in sight."></video>
+    <span class="tag before">0.4.0 <span>· Original</span></span>
+    <span class="tag after">0.4.1 <span>· New camera</span></span>
+    <button id="surface" type="button" aria-label="Play comparison"></button>
+  </div>
+  <div class="tools">
+   <div class="buttons"><button id="run" class="play" title="Play the whole pass">Play</button><button id="prev" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button><button id="slow" aria-pressed="false">¼ speed</button></div>
+   <output id="clock" aria-label="Lap frame">Frame 2280</output>
+   <div id="views" class="buttons" role="group" aria-label="View size"><button data-view="before" aria-pressed="false">Before</button><button data-view="both" aria-pressed="true">Both</button><button data-view="after" aria-pressed="false">After</button></div>
+  </div>
+  <div class="rail">
+    <div class="legend"><span><i></i>Obstructed in 0.4.0</span><span id="spot"></span><a id="share" href="?frame=2280&amp;view=both">Link to this frame</a></div>
+    <div class="time"><div id="bands" aria-hidden="true"></div><input type="range" min="2160" max="2424" step="1" value="2280" aria-label="Lap frame" id="seek"></div>
+    <div class="marks" role="group" aria-label="Jump to a moment">
+      <button data-at="2160">Approach</button>
+      <button data-at="2192">First lamp</button>
+      <button data-at="2280">Street sign</button>
+      <button data-at="2381">Last lamp</button>
+      <button data-at="2424">Departure</button>
+    </div>
+  </div>
+  <p class="fallback" id="notice" role="status">You can also <a href="passing.mp4">open the paired video</a> directly.</p>
+ </section>
+ <div class="facts">
+  <section><p class="overline">01 &nbsp; / &nbsp; Sight lines</p><h2>Seven frames to check</h2>
+    <p>The original view clips two lamps and the station road sign. In frame 2280, the sign blocks all six points we checked on the car. The new camera keeps each one visible through the pass.</p>
+    <p>We traced a line from the lens to the body, roof and four wheel corners in 265 frames. The orange ticks mark every frame where a lamp or sign crosses at least one line.</p>
+  </section>
+  <section><p class="overline">02 &nbsp; / &nbsp; Camera movement</p><h2>Following the kerb</h2>
+    <p>The camera eases closer along this side of the street. While the driver holds the angle, its horizontal distance to the car varies by <strong id="span">0.17 m</strong>. Stepping through the replay shows how the pole passes the lens.</p>
+    <p>Both runs used the same driving and camera inputs at 24 fps in offscreen WebGL. The car followed the same path for 2,522 samples and had no collisions. The test covers this approach.</p>
+  </section>
+  <section><p class="overline">03 &nbsp; / &nbsp; Try it</p><h2>Look across the road</h2>
+    <p>On the return trip along Avenue Al Qadissia, keep the station on your left. Drag left and hold the mouse button when the car is side-on. You can also turn the view with the right stick. Check both lamp posts and the blue street sign.</p>
+    <ul>
+      <li><a href="../0.4.0/#lap">Full earlier lap ↗</a></li>
+      <li><a href="measurements.json">Every frame and camera distance ↗</a></li>
+      <li><a href="passing.mp4">Open the video ↗</a></li>
+    </ul>
+  </section>
+ </div>
+ <section class="release" id="performance">
+<p class="overline">Chrome 159 &nbsp; / &nbsp; Apple M4 Pro &nbsp; / &nbsp; macOS</p>
+<h2>From first movement to the coast</h2>
+<div class="times"><p><b>9.68 s</b> to move on a fresh local connection</p>
+<p><b>59.96 fps</b> over an hour at 720p</p>
+<p><b>450 ms</b> longest frame in that hour</p></div>
+<p>The startup test limited the download to 25 Mbps and delayed each response by 42 ms. It used a fresh local address and a warm graphics driver. Time on the public site will vary.</p>
+<details><summary>See the full hour and compare six scenes</summary>
+<p>The automatic drive covered 43.18 km in 215,858 frames with 0 collisions. 18 frames took over 50 ms. The bars show the longest frame per minute, grouped by when each five-second sample ended. Amber marks a pause over 50 ms.</p>
+<svg class="minutes" viewBox="0 0 600 102" aria-label="The longest frame per minute, with a peak of 450 milliseconds" role="img"><rect class="late" x="0" y="75" width="8" height="26"><title>Minute 1 · 116.4 ms</title></rect><rect class="late" x="10" y="83" width="8" height="18"><title>Minute 2 · 83.2 ms</title></rect><rect class="late" x="20" y="57" width="8" height="44"><title>Minute 3 · 199.9 ms</title></rect><rect class="quick" x="30" y="94" width="8" height="7"><title>Minute 4 · 32.7 ms</title></rect><rect class="quick" x="40" y="94" width="8" height="7"><title>Minute 5 · 33.2 ms</title></rect><rect class="quick" x="50" y="94" width="8" height="7"><title>Minute 6 · 33.2 ms</title></rect><rect class="quick" x="60" y="94" width="8" height="7"><title>Minute 7 · 33.7 ms</title></rect><rect class="quick" x="70" y="97" width="8" height="4"><title>Minute 8 · 17.7 ms</title></rect><rect class="quick" x="80" y="97" width="8" height="4"><title>Minute 9 · 17.8 ms</title></rect><rect class="late" x="90" y="82" width="8" height="19"><title>Minute 10 · 83.5 ms</title></rect><rect class="late" x="100" y="1" width="8" height="100"><title>Minute 11 · 450 ms</title></rect><rect class="late" x="110" y="53" width="8" height="48"><title>Minute 12 · 216.7 ms</title></rect><rect class="late" x="120" y="71" width="8" height="30"><title>Minute 13 · 133.7 ms</title></rect><rect class="late" x="130" y="82" width="8" height="19"><title>Minute 14 · 83.3 ms</title></rect><rect class="late" x="140" y="86" width="8" height="15"><title>Minute 15 · 66.7 ms</title></rect><rect class="quick" x="150" y="97" width="8" height="4"><title>Minute 16 · 17.8 ms</title></rect><rect class="quick" x="160" y="97" width="8" height="4"><title>Minute 17 · 17.7 ms</title></rect><rect class="quick" x="170" y="97" width="8" height="4"><title>Minute 18 · 17.7 ms</title></rect><rect class="quick" x="180" y="97" width="8" height="4"><title>Minute 19 · 17.7 ms</title></rect><rect class="quick" x="190" y="97" width="8" height="4"><title>Minute 20 · 17.7 ms</title></rect><rect class="quick" x="200" y="97" width="8" height="4"><title>Minute 21 · 17.8 ms</title></rect><rect class="quick" x="210" y="97" width="8" height="4"><title>Minute 22 · 18.7 ms</title></rect><rect class="quick" x="220" y="97" width="8" height="4"><title>Minute 23 · 17.7 ms</title></rect><rect class="quick" x="230" y="97" width="8" height="4"><title>Minute 24 · 17.7 ms</title></rect><rect class="quick" x="240" y="97" width="8" height="4"><title>Minute 25 · 17.7 ms</title></rect><rect class="quick" x="250" y="97" width="8" height="4"><title>Minute 26 · 17.7 ms</title></rect><rect class="quick" x="260" y="97" width="8" height="4"><title>Minute 27 · 17.8 ms</title></rect><rect class="late" x="270" y="86" width="8" height="15"><title>Minute 28 · 66.7 ms</title></rect><rect class="quick" x="280" y="97" width="8" height="4"><title>Minute 29 · 17.7 ms</title></rect><rect class="quick" x="290" y="94" width="8" height="7"><title>Minute 30 · 33.4 ms</title></rect><rect class="quick" x="300" y="97" width="8" height="4"><title>Minute 31 · 17.8 ms</title></rect><rect class="quick" x="310" y="97" width="8" height="4"><title>Minute 32 · 17.8 ms</title></rect><rect class="quick" x="320" y="97" width="8" height="4"><title>Minute 33 · 17.7 ms</title></rect><rect class="quick" x="330" y="97" width="8" height="4"><title>Minute 34 · 17.7 ms</title></rect><rect class="quick" x="340" y="97" width="8" height="4"><title>Minute 35 · 17.8 ms</title></rect><rect class="quick" x="350" y="94" width="8" height="7"><title>Minute 36 · 33.3 ms</title></rect><rect class="quick" x="360" y="97" width="8" height="4"><title>Minute 37 · 17.7 ms</title></rect><rect class="quick" x="370" y="94" width="8" height="7"><title>Minute 38 · 33.3 ms</title></rect><rect class="quick" x="380" y="97" width="8" height="4"><title>Minute 39 · 17.7 ms</title></rect><rect class="quick" x="390" y="97" width="8" height="4"><title>Minute 40 · 17.8 ms</title></rect><rect class="quick" x="400" y="97" width="8" height="4"><title>Minute 41 · 17.7 ms</title></rect><rect class="quick" x="410" y="97" width="8" height="4"><title>Minute 42 · 17.7 ms</title></rect><rect class="quick" x="420" y="97" width="8" height="4"><title>Minute 43 · 17.7 ms</title></rect><rect class="quick" x="430" y="97" width="8" height="4"><title>Minute 44 · 17.8 ms</title></rect><rect class="quick" x="440" y="97" width="8" height="4"><title>Minute 45 · 17.7 ms</title></rect><rect class="quick" x="450" y="97" width="8" height="4"><title>Minute 46 · 17.7 ms</title></rect><rect class="quick" x="460" y="97" width="8" height="4"><title>Minute 47 · 17.8 ms</title></rect><rect class="quick" x="470" y="97" width="8" height="4"><title>Minute 48 · 17.8 ms</title></rect><rect class="quick" x="480" y="90" width="8" height="11"><title>Minute 49 · 50 ms</title></rect><rect class="quick" x="490" y="97" width="8" height="4"><title>Minute 50 · 17.7 ms</title></rect><rect class="quick" x="500" y="97" width="8" height="4"><title>Minute 51 · 17.7 ms</title></rect><rect class="quick" x="510" y="97" width="8" height="4"><title>Minute 52 · 17.7 ms</title></rect><rect class="quick" x="520" y="90" width="8" height="11"><title>Minute 53 · 49.2 ms</title></rect><rect class="quick" x="530" y="97" width="8" height="4"><title>Minute 54 · 17.7 ms</title></rect><rect class="quick" x="540" y="94" width="8" height="7"><title>Minute 55 · 33 ms</title></rect><rect class="late" x="550" y="64" width="8" height="37"><title>Minute 56 · 167.3 ms</title></rect><rect class="quick" x="560" y="97" width="8" height="4"><title>Minute 57 · 17.7 ms</title></rect><rect class="quick" x="570" y="97" width="8" height="4"><title>Minute 58 · 17.7 ms</title></rect><rect class="quick" x="580" y="97" width="8" height="4"><title>Minute 59 · 17.8 ms</title></rect><rect class="quick" x="590" y="94" width="8" height="7"><title>Minute 60 · 33.4 ms</title></rect></svg>
+<div class="axis"><span>Start</span><span>30 min</span><span>60 min</span></div>
+<p id="pauses">15 of 18 frames over 50 ms occurred in the first 15 minutes. The longest frame fell in the sample from 10:05.88 to 10:10.88. The car ended that sample within 150 m of Kasbat el Mehdia. Across 3 later passes, the longest frame in samples ending that close was 17.8 ms. The samples alone cannot identify the cause.</p>
+<p>The six shorter runs lasted 30 seconds each per setting. FPS is the average frame rate. Peak is the longest frame in milliseconds. Late counts frames over 50 ms.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Compare 720p and 1080p frame times">
+<table><thead><tr><th rowspan="2" scope="col">Scene</th><th colspan="3" scope="colgroup">720p · Low</th><th colspan="3" scope="colgroup">1080p · Balanced</th></tr>
+<tr><th scope="col">FPS</th><th scope="col">Peak</th><th scope="col">Late</th><th scope="col">FPS</th><th scope="col">Peak</th><th scope="col">Late</th></tr></thead><tbody><tr><th scope="row">Station drive</th><td>59.77</td><td>116.6</td><td>1</td><td>59.37</td><td>250</td><td>1</td></tr><tr><th scope="row">The souk</th><td>59.67</td><td>99.8</td><td>2</td><td>59.63</td><td>116.6</td><td>2</td></tr><tr><th scope="row">Apartment</th><td>59.50</td><td>183.4</td><td>2</td><td>59.80</td><td>116.7</td><td>1</td></tr><tr><th scope="row">Rooftop stairs</th><td>59.77</td><td>115.7</td><td>1</td><td>59.70</td><td>133.3</td><td>1</td></tr><tr><th scope="row">Drive in the rain</th><td>59.37</td><td>149.5</td><td>2</td><td>57.23</td><td>216.7</td><td>4</td></tr><tr><th scope="row">Football</th><td>59.80</td><td>100</td><td>1</td><td>59.53</td><td>100</td><td>1</td></tr></tbody></table></div>
+<p><a href="timing.json">Download the measured results</a> · <a href="lab/">Test your device</a></p>
+</details></section>
+ <section class="release"><h2>What carries over</h2>
+  <p>Continue an existing save on this browser. New games still start with Salmalicious. Use <kbd>U</kbd> or <b>Create → Switch character</b> to change protagonist.</p>
+  <p>This update also lets the browser reuse textures, clothing, vehicles and city data. <a href="lab/">Time a drive on this device</a> or revisit the <a href="../0.4.0/report.html#issues">0.4.0 issue list</a>.</p>
+ </section>
+</main>
+<footer><span>Kenitra GTA &nbsp; / &nbsp; 0.4.1</span><a href="../0.4.0/#sources">Credits</a><a href="../0.4.0/#privacy">Privacy</a><a href="https://www.openstreetmap.org/copyright">Map © OpenStreetMap contributors</a></footer>
+</body>
+</html>
